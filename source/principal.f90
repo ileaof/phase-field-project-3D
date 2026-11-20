@@ -60,8 +60,11 @@ end if
 if (use_gpu) then
 !$omp target enter data map(to: phase_field_old, phase_field_new, &
 !$omp                          conc_soluto_old,  conc_soluto_new,  &
-!$omp                          TOLD, TNEW, DPP)
+!$omp                          TOLD, TNEW, DPP, conc2_old, conc2_new, tmp_cl, tmp_cs)
+! Tabelas CALPHAD do ternario (declare target): copia os valores lidos no host.
+!$omp target update to(nT1,nT2,nk1,nk2,xT1,yT1,xT2,yT2,xk1,yk1,xk2,yk2,Tshift)
 end if
+if (ternario == 1) call auxiliar_ternario
 
 
 time=0.d0
@@ -151,11 +154,16 @@ Do it=1, it_max
               call equacao_campo_fase
             end do
 
+            if (ternario == 1) then
+              ! Ternario: dois solutos; M0 fixo (calculado uma vez em auxiliar_ternario).
+              call concentracao_ternario
+            else
             call concentracao_soluto
             
             !IF(1.0d+13>=IT>=1) THEN
             call auxiliar
             !END IF
+            end if
 
 
             if(E_R >= WriteFileD_timeCounter) then
@@ -179,7 +187,7 @@ Do it=1, it_max
             ! disk from the HOST, so refresh the host copies from the device first.
             ! This runs only at write checkpoints (rare), not every iteration.
             if (use_gpu) then
-!$omp target update from(phase_field_new, conc_soluto_new)
+!$omp target update from(phase_field_new, conc_soluto_new, conc2_new)
             end if
             call saida
             call print_timing        ! performance summary for this output event
@@ -245,7 +253,7 @@ Do it=1, it_max
                       WRITE(*,2000)
                       if(E_R < WriteFileD_timeCounter ) then
                         if (use_gpu) then
-!$omp target update from(phase_field_new, conc_soluto_new)
+!$omp target update from(phase_field_new, conc_soluto_new, conc2_new)
                         end if
                         call saida
                       end if
@@ -268,7 +276,7 @@ end do
 if (use_gpu) then
 !$omp target exit data map(delete: phase_field_old, phase_field_new, &
 !$omp                             conc_soluto_old,  conc_soluto_new,  &
-!$omp                             TOLD, TNEW, DPP)
+!$omp                             TOLD, TNEW, DPP, conc2_old, conc2_new, tmp_cl, tmp_cs)
 end if
 
 deallocate(phase_field_old,phase_field_new)

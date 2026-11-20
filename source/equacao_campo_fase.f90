@@ -66,6 +66,7 @@ if (use_gpu) then
   !$omp private(phix_B,phiy_B,phiz_B,Q_B,S4_B,eps_B,eyz_B,ezx_B) &
   !$omp private(AA,Cross_xy,Cross_yz,Cross_zx) &
   !$omp private(g_linha,h_linha,CPP,h,CLP,CSP,GG) &
+  !$omp private(C2P,CL2P,TLP) &
   !$omp private(ran,ruidos)
   Do K=3, Nz-2
   Do J=3, Ny-2
@@ -122,6 +123,7 @@ else
 !$omp shared(nx,ny,nz,dx,dy,dz,E0,DELTA_EPSLON,DELTA_T,M0,w0,Tm,Me,Vm,R,Ke,AAA,TP,it) &
 !$omp shared(h_quintico,ruido_tipo) &
 !$omp shared(Cs_eq,Cl_eq) &
+!$omp shared(ternario,conc2_old,dS_v,G_z) &
 !$omp private(i,j,k) &
 !$omp private(PP,PN,PS,PE,PW,PT,PB) &
 !$omp private(PNE,PSE,PNW,PSW,PNT,PNB,PST,PSB,PET,PEB,PWT,PWB) &
@@ -134,6 +136,7 @@ else
 !$omp private(phix_B,phiy_B,phiz_B,Q_B,S4_B,eps_B,eyz_B,ezx_B) &
 !$omp private(AA,Cross_xy,Cross_yz,Cross_zx) &
 !$omp private(g_linha,h_linha,CPP,h,CLP,CSP,GG) &
+!$omp private(C2P,CL2P,TLP) &
 !$omp private(ran,ruidos)
 !$omp do collapse(2) schedule(static)
 Do K=3, Nz-2

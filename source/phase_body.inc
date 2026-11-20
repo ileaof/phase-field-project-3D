@@ -164,6 +164,15 @@ else
   h       = PP*PP*(3.d0-2.d0*PP)
 end if
 
+if (ternario == 1) then
+  ! Ternario nao diluido: liquido KKS de cada soluto e forca motriz dS_v*(T_L(cl) - T).
+  C2P  = conc2_old(i,j,k)
+  CLP  = cl_ter(CPP, h, 1)
+  CL2P = cl_ter(C2P, h, 2)
+  TLP  = T_liq(CLP, CL2P)
+  GG   = (-w0*g_linha) + dS_v*h_linha*(TLP-(TP+G_z*dble(k-1)*dz))
+else
+
 CLP  = CPP/(Ke*h+(1.d0-h))
 
 CSP  = Ke*CPP/(Ke*h+(1.d0-h))
@@ -172,6 +181,8 @@ CSP  = Ke*CPP/(Ke*h+(1.d0-h))
 ! recomputed per-point here.
 
 GG  = (-w0*g_linha )+ (R*TP/Vm)*h_linha*Log(abs(((1.d0-CS_eq)*(1.d0-CLP))/((1.d0-CL_eq)*(1.d0-CSP))))
+
+end if
 
 
 !========================================Geracao de ruidos===========================================
