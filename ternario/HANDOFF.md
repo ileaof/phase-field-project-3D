@@ -1,10 +1,15 @@
-# Passagem: ramo `ternario` (atualizado em 20/11/2026, 19h50)
+# Passagem: ramo `ternario` (atualizado em 21/11/2026, 13h30)
 
 Este arquivo descreve o estado atual e o que falta fazer. O modelo, os dados e o uso estão no [README.md](README.md).
 
 ## Estado do repositório
 
-- **Ramo `ternario`:** criado a partir do `main`. Tudo **ainda não commitado**: fontes alteradas, `source/ternario.f90`, `ter_part.inc`, `ter_body.inc` e a pasta `ternario/`. Fazer commit só com o pedido do usuário, e confirmar antes de qualquer push.
+- **Ramo `ternario`:** commit 808157f, sem push.
+- **Ramo `energia`:** criado a partir do 808157f, **sem commit**. Contém:
+  - o balanço global de energia (linha 45);
+  - o contorno periódico e o topo nominal (linha 46);
+  - os scripts novos em `ternario/` e `energia/`.
+- Fazer commit só com o pedido do usuário, e confirmar antes de qualquer push.
 - **Tag `v1-binario-3d`:** marca no `main` o estado binário de partida. É local, não foi enviada.
 - **`main` intocado.** O eutético fica só no ramo `eutetico`. O código 2D não é alterado.
 - **Compatibilidade:** sem a linha 44 no `entrada.dat`, o código é idêntico bit a bit ao `main`, na CPU e na GPU.
@@ -13,10 +18,13 @@ Este arquivo descreve o estado atual e o que falta fazer. O modelo, os dados e o
 
 - **Pasta de trabalho:** `~/pf_ter`, com os executáveis `pf_omp` e `pf_gpu`, os runs e os scripts.
 - **Scripts:** `sync.sh` copia os `*.sh` de `ternario/` para lá, já sem CR.
-- **Compilar:** `bash ~/pf_ter/build_test.sh omp|gpu`.
+- **Compilar:**
+  - `bash ~/pf_ter/build_test.sh omp|gpu` gera os binários do ramo `ternario`;
+  - `bash ~/pf_ter/build_per.sh omp|gpu` compila o fonte atual em `~/pf_per`. Os runs periódicos usam `PF_BIN=~/pf_per`.
 - **Rodar:** `bash ~/pf_ter/roda.sh <pasta> <entrada> omp|gpu [threads]`.
 - **GPU:** precisa de `gpu_env.sh`, senão cai na CPU sem avisar. Conferir no log a linha `GPU offload ENABLED`.
 - **Acompanhar e copiar:** `bash ~/pf_ter/progresso.sh <runs…>` mostra o andamento. `bash ~/pf_ter/copia.sh <runs…>` copia para `C:\Users\ileao\pf_resultados\ternario\`.
+- **Não rodar `sync.sh` enquanto `slab_per.sh` ou `dir3p.sh` estiverem rodando.** O bash lê o `cadeia.sh` aos poucos durante a execução. As versões do repositório (`roda.sh`, `cadeia.sh`, `copia.sh`) já usam `PF_REPO`, `PF_WORK` e `PF_RES` para o Mac (ver `mac/LEIAME.md`), com os padrões do WSL.
 - **Cuidado com o Git Bash:** ele expande `$var` dentro de `wsl -- bash -lc '...'`. Usar scripts em arquivo.
 
 ## Runs
@@ -31,7 +39,9 @@ Este arquivo descreve o estado atual e o que falta fazer. O modelo, os dados e o
 | Run | Estado |
 |---|---|
 | `dir_slab` (fatia, CPU) | **Terminado até 0,95 s**, trechos c1 a c8. A ponta reacelera até 0,17–0,18 mm/s |
-| `dir_3d` (GPU) | Trechos c1 a c4 prontos (0,55 s). A continuação c5 a c8 começou às 17h20 de 20/11 e termina por volta de 9h de 21/11 |
+| `dir_3d` (GPU) | **Terminado até 0,95 s**, trechos c1 a c8. A ponta está a 0,13–0,15 mm/s, e cabe uma célula só (15 µm) |
+| `dir_slab_per` (fatia 600×6×400, periódica, CPU 12 threads) | Lançado às 12h50 de 21/11 (`slab_per.sh`): 0,15 s e depois 8 trechos. Estimativa: ~13 min por saída |
+| `dir3p` (3D 200×200×320, periódico, GPU) | Lançado às 12h58 de 21/11 (`dir3p.sh`): 3 trechos de 0,1 s, ~16 h cada. Parte do ladrilho 2×2 do fim do c8. t real = 0,85 s + t do log |
 
 **Para continuar mais:** rodar de novo `bash cadeia.sh ~/pf_ter/<run> <omp|gpu> <threads> <n> 0.1`. O script retoma do último trecho registrado no log.
 
@@ -42,14 +52,11 @@ Este arquivo descreve o estado atual e o que falta fazer. O modelo, os dados e o
 
 ## Próximos passos
 
-1. **Quando o 3D c8 terminar:**
-   - `copia.sh dir_3d dir_3d_c5 … dir_3d_c8`;
-   - `historia.py` para o 3D;
-   - `cortaponta.py` e `alt3d.py` no trecho final.
-2. **Correções propostas, aguardando aprovação do usuário.** Fazer as duas como opção só do ternário, para o binário continuar idêntico ao `main`:
-   - **topo na composição nominal x0** ao deslocar o referencial, em `ler_restart` (`entrada.f90`). Hoje o topo recebe o último plano, e isso enriquece o líquido;
-   - **contorno periódico em x e y:** células fantasmas vindas do lado oposto, sem zerar fluxos laterais em `ter_body.inc` e sem a cópia de duas camadas da fase.
-3. **Depois das correções:** uma fatia mais larga (~60–90 µm) e, se der certo, um 3D mais largo.
+1. **Feito em 21/11:** figuras do 3D até 0,95 s; contorno periódico e topo nominal implementados e verificados (README, seção "Correções de contorno").
+2. **Acompanhar `dir_slab_per` e `dir3p`:**
+   - `copia.sh`, depois `historia.py`, `fig_slab.py`, `cortaponta.py` e `alt3d.py`;
+   - contar células com `conexo.py` e medir o espaçamento.
+3. **Se o `dir3p` mostrar competição entre as quatro células:** estender a cadeia com `bash dir3p.sh <n>`. O script retoma do log.
 4. **Dados a confirmar:**
    - D_l,Nb = 2·10⁻⁹ m²/s é um valor assumido;
    - a liquidus aditiva fica 10–15 K mais quente que o Scheil do TCMP2 depois de f_s ≈ 0,5;

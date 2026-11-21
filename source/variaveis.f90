@@ -73,6 +73,18 @@ integer, parameter :: LR_RUIDO = 6, TR_RUIDO = 20
 integer :: ternario = 0
 ! G_z: gradiente termico congelado (K/m) no modo ternario, T(z) = TP + G_z*z.
 double precision :: G_z = 0.d0
+! Equacao da energia por balanco global (linha opcional 45 do entrada.dat):
+! energia = 1 -> T uniforme no dominio, cp dT/dt = -cp*taxa + L d<h>/dt
+! (extracao de calor rho*cp*taxa; calor latente delta_H liberado pela solidificacao).
+integer :: energia = 0
+double precision :: hm_ant = 0.d0
+! energia = 2: equacao de onda (relativistica, fonte sem tau*dS/dt) no balanco global,
+! tau_T Tddot + Tdot = -taxa + (L/cp) d<h>/dt ; dTdt_en = Tdot (variavel auxiliar).
+double precision :: tau_T = 0.d0, dTdt_en = 0.d0
+! Linha opcional 46 (ternario): periodico = 1 -> contorno periodico em x e y (fase e
+! solutos, periodo n-4 nos dois campos); topo_nominal = 1 -> no restart com deslocamento,
+! as camadas novas do topo recebem a composicao nominal (x0_1, x0_2) em vez da ultima camada.
+integer :: periodico = 0, topo_nominal = 0
 integer, parameter :: NTAB = 32
 integer :: nT1 = 0, nT2 = 0, nk1 = 0, nk2 = 0
 double precision :: xT1(NTAB), yT1(NTAB), xT2(NTAB), yT2(NTAB)

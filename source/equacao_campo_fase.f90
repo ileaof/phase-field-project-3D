@@ -84,6 +84,17 @@ if (use_gpu) then
   ! are O(N^2) -- negligible next to the O(N^3) stencil.
   ! -------------------------------------------------------------------------
   !$omp target
+  if (periodico == 1) then
+  ! periodico em x e y: interior 3..n-2 (periodo n-4), duas camadas fantasma de cada lado
+  Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,ny-3,1:NZ)
+  Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,ny-2,1:NZ)
+  Phase_Field_new(1:NX,ny-1,1:NZ)  = Phase_Field_new(1:NX,3,1:NZ)
+  Phase_Field_new(1:NX,ny,1:NZ)    = Phase_Field_new(1:NX,4,1:NZ)
+  Phase_Field_new(1,1:NY,1:NZ)     = Phase_Field_new(nx-3,1:NY,1:NZ)
+  Phase_Field_new(2,1:NY,1:NZ)     = Phase_Field_new(nx-2,1:NY,1:NZ)
+  Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(3,1:NY,1:NZ)
+  Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(4,1:NY,1:NZ)
+  else
   Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,2,1:NZ)
   Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,3,1:NZ)
   Phase_Field_new(1:NX,ny,1:NZ)    = Phase_Field_new(1:NX,ny-1,1:NZ)
@@ -92,6 +103,7 @@ if (use_gpu) then
   Phase_Field_new(2,1:NY,1:NZ)     = Phase_Field_new(3,1:NY,1:NZ)
   Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(nx-1,1:NY,1:NZ)
   Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(nx-2,1:NY,1:NZ)
+  end if
   Phase_Field_new(1:NX,1:NY,1)     = Phase_Field_new(1:NX,1:NY,2)
   Phase_Field_new(1:NX,1:NY,2)     = Phase_Field_new(1:NX,1:NY,3)
   Phase_Field_new(1:NX,1:NY,nz)    = Phase_Field_new(1:NX,1:NY,nz-1)
@@ -151,6 +163,16 @@ end do
 !$omp end parallel
 
 !=========  Decora��o do Contorno Inclu�do no C�lculo ==============================
+  if (periodico == 1) then
+     Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,ny-3,1:NZ)
+     Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,ny-2,1:NZ)
+     Phase_Field_new(1:NX,ny-1,1:NZ)  = Phase_Field_new(1:NX,3,1:NZ)
+     Phase_Field_new(1:NX,ny,1:NZ)    = Phase_Field_new(1:NX,4,1:NZ)
+     Phase_Field_new(1,1:NY,1:NZ)     = Phase_Field_new(nx-3,1:NY,1:NZ)
+     Phase_Field_new(2,1:NY,1:NZ)     = Phase_Field_new(nx-2,1:NY,1:NZ)
+     Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(3,1:NY,1:NZ)
+     Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(4,1:NY,1:NZ)
+  else
 	 Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,2,1:NZ)
 	 Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,3,1:NZ)
 
@@ -162,6 +184,7 @@ end do
 
      Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(nx-1,1:NY,1:NZ)
      Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(nx-2,1:NY,1:NZ)
+  end if
 
      Phase_Field_new(1:NX,1:NY,1)     = Phase_Field_new(1:NX,1:NY,2)
      Phase_Field_new(1:NX,1:NY,2)     = Phase_Field_new(1:NX,1:NY,3)

@@ -101,6 +101,30 @@ if (ios_tp /= 0) then
   if (ios_tp /= 0) ternario = 0
 end if
 if (ternario /= 1) G_z = 0.d0
+! Linha opcional 45: energia (1 = balanco global de energia com calor latente;
+! 0 ou ausente = TP imposto, TP = T0 - taxa*t, como no main).
+read (1,'(A)',iostat=ios_tp) linha44
+if (ios_tp /= 0) linha44 = '0'
+read (linha44,*,iostat=ios_tp) energia, tau_T
+if (ios_tp /= 0) then
+  tau_T = 0.d0
+  read (linha44,*,iostat=ios_tp) energia
+  if (ios_tp /= 0) energia = 0
+end if
+! Linha opcional 46: periodico topo_nominal (so ternario; ausente = paredes espelhadas
+! e topo com a ultima camada, como antes).
+read (1,'(A)',iostat=ios_tp) linha44
+if (ios_tp /= 0) linha44 = '0 0'
+read (linha44,*,iostat=ios_tp) periodico, topo_nominal
+if (ios_tp /= 0) then
+  topo_nominal = 0
+  read (linha44,*,iostat=ios_tp) periodico
+  if (ios_tp /= 0) periodico = 0
+  topo_nominal = periodico
+end if
+if (ternario /= 1) then
+  periodico = 0 ; topo_nominal = 0
+end if
 
 
 close (unit=1)
@@ -199,6 +223,11 @@ write(*,"(/,'### Fim Leitura de Entrada de Dados ###',/)")
         write(*,"('AAA efetivo (escalado com sqrt(dt)) = ',F10.5)") AAA
     end if
     write(*,"('h(phi) quintico = ',I0,'   tipo de ruido = ',I0)") h_quintico, ruido_tipo
+    if (periodico == 1) write(*,"('Contorno: periodico em x e y (periodo nx-4, ny-4)')")
+    if (topo_nominal == 1) write(*,"('Restart: topo novo com a composicao nominal')")
+    if (energia == 2) write(*,"('Energia: onda (relativistica), tau = ',ES10.3,' s')") tau_T
+    if (energia >= 1) write(*,"('Energia: balanco global, L/cp = ',F8.2,' K (cp liquido), extracao = ',F8.3,' K/s')") &
+        delta_H/Cp_l, taxa_resfr
    
 
 
@@ -360,6 +389,9 @@ do kk = 1, Nz
         end if
       end if
       if (kk == Nz .and. k_desl > 0) then
+        if (topo_nominal == 1) then
+          cr = x0_1 ; cr2 = x0_2
+        end if
         phase_field_old(ii,jj,Nz-k_desl+1:Nz) = 0.d0
         conc_soluto_old(ii,jj,Nz-k_desl+1:Nz) = cr
         conc_soluto_new(ii,jj,Nz-k_desl+1:Nz) = cr

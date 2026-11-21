@@ -6,8 +6,11 @@
 # (a origem de z sobe K*dz e o gradiente esta congelado em T = T0 - taxa t + G z).
 # Trechos em <pasta>_c1, _c2, ...; historico em <pasta>/cadeia.log (t e z acumulados).
 set -e
+# Caminhos (WSL por padrao; no Mac exporte PF_REPO, PF_WORK e PF_RES, ver mac/LEIAME.md)
+PF_REPO=${PF_REPO:-/mnt/c/Users/ileao/OneDrive/Documentos/phasefield}
+PF_WORK=${PF_WORK:-$HOME/pf_ter}
 orig=$1; modo=$2; thr=$3; n=$4; dtt=$5; kalvo=${6:-60}
-mk=/mnt/c/Users/ileao/OneDrive/Documentos/phasefield/ternario/mk_entrada.py
+mk=$PF_REPO/ternario/mk_entrada.py
 val() { grep "$1" "$2" | awk '{print $1}' | sed 's/[dD]/e/'; }
 log=$orig/cadeia.log
 [ -f $log ] || echo "trecho t_ini_s z_desloc_um T0 K k_frente" > $log
@@ -36,6 +39,6 @@ for s in $(seq $((n0+1)) $((n0+n))); do
   echo "$s $t_acc $z_acc $T0n $K $kf" >> $log
   echo "trecho $s: $d  t0 = $t_acc s, frente k = $kf, K = $K, T0 = $T0n  ($(date +%H:%M))"
   [ -n "$DRY" ] && { cat $d/entrada_novo.dat | sed -n "5p;38p;41p;44p"; ls -l $d/restart.dat; exit 0; }
-  bash ~/pf_ter/roda.sh $d $d/entrada_novo.dat $modo $thr | tail -2
+  bash $PF_WORK/roda.sh $d $d/entrada_novo.dat $modo $thr | tail -2
   prev=$d
 done

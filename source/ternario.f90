@@ -167,12 +167,29 @@ if (use_gpu) then
   !$omp end target teams distribute parallel do
 
   !$omp target
+  if (periodico == 1) then
+  ! mesmo periodo da fase (interior 3..n-2): as celulas 2 e n-1 viram fantasmas. O fluxo
+  ! entre n-2 e n-1 e o mesmo que entre 2 e 3 (mesmo phi e cl), logo conserva o soluto.
+  cn(1:NX,1,1:NZ)    = co(1:NX,ny-3,1:NZ)
+  cn(1:NX,2,1:NZ)    = co(1:NX,ny-2,1:NZ)
+  cn(1:NX,ny-1,1:NZ) = co(1:NX,3,1:NZ)
+  cn(1:NX,ny,1:NZ)   = co(1:NX,4,1:NZ)
+  cn(1,1:NY,1:NZ)    = cn(nx-3,1:NY,1:NZ)
+  cn(2,1:NY,1:NZ)    = cn(nx-2,1:NY,1:NZ)
+  cn(nx-1,1:NY,1:NZ) = cn(3,1:NY,1:NZ)
+  cn(nx,1:NY,1:NZ)   = cn(4,1:NY,1:NZ)
+  else
   cn(1:NX,1,1:NZ)  = co(1:NX,2,1:NZ)
   cn(1:NX,ny,1:NZ) = co(1:NX,ny-1,1:NZ)
   cn(1,1:NY,1:NZ)  = co(2,1:NY,1:NZ)
   cn(nx,1:NY,1:NZ) = co(nx-1,1:NY,1:NZ)
+  end if
   cn(1:NX,1:NY,1)  = co(1:NX,1:NY,2)
   cn(1:NX,1:NY,nz) = co(1:NX,1:NY,nz-1)
+  if (periodico == 1) then
+    cn(1:NX,1:NY,1)  = cn(1:NX,1:NY,2)
+    cn(1:NX,1:NY,nz) = cn(1:NX,1:NY,nz-1)
+  end if
   !$omp end target
 
 else
@@ -202,12 +219,27 @@ else
   end do
   !$omp end parallel do
   co = cn
+  if (periodico == 1) then
+  cn(1:NX,1,1:NZ)    = co(1:NX,ny-3,1:NZ)
+  cn(1:NX,2,1:NZ)    = co(1:NX,ny-2,1:NZ)
+  cn(1:NX,ny-1,1:NZ) = co(1:NX,3,1:NZ)
+  cn(1:NX,ny,1:NZ)   = co(1:NX,4,1:NZ)
+  cn(1,1:NY,1:NZ)    = cn(nx-3,1:NY,1:NZ)
+  cn(2,1:NY,1:NZ)    = cn(nx-2,1:NY,1:NZ)
+  cn(nx-1,1:NY,1:NZ) = cn(3,1:NY,1:NZ)
+  cn(nx,1:NY,1:NZ)   = cn(4,1:NY,1:NZ)
+  else
   cn(1:NX,1,1:NZ)  = co(1:NX,2,1:NZ)
   cn(1:NX,ny,1:NZ) = co(1:NX,ny-1,1:NZ)
   cn(1,1:NY,1:NZ)  = co(2,1:NY,1:NZ)
   cn(nx,1:NY,1:NZ) = co(nx-1,1:NY,1:NZ)
+  end if
   cn(1:NX,1:NY,1)  = co(1:NX,1:NY,2)
   cn(1:NX,1:NY,nz) = co(1:NX,1:NY,nz-1)
+  if (periodico == 1) then
+    cn(1:NX,1:NY,1)  = cn(1:NX,1:NY,2)
+    cn(1:NX,1:NY,nz) = cn(1:NX,1:NY,nz-1)
+  end if
 
 end if
 end subroutine difusao_comp

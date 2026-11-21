@@ -107,6 +107,27 @@ Arquivos novos em `source/`:
 
 Para copiar do WSL: `bash ~/pf_ter/copia.sh <runs…>`.
 
+### Correções de contorno (21/11/2026, ramo `energia`, ainda sem commit)
+
+Linha opcional 46 do `entrada.dat`: `periodico topo_nominal` (só no ternário; ausente = `0 0`, comportamento antigo, bit a bit).
+- **`periodico = 1`:** fase e solutos periódicos em x e y. O interior é 3..n−2 nos dois campos (período n−4); na concentração, as células 2 e n−1 viram fantasmas. O fluxo entre n−2 e n−1 é o mesmo que entre 2 e 3, então o soluto se conserva. Em z continuam as paredes espelhadas.
+- **`topo_nominal = 1`:** no restart com deslocamento, as camadas novas do topo recebem x0 (Cu e Nb nominais), e não mais a composição do último plano. Em regime estacionário, isso fecha o balanço: sai sólido com ≈ k·x0 na base e entra líquido com x0 no topo.
+
+**Verificação** (48×48×96, 1 ms):
+- as médias de Cu e Nb no interior batem com as do caso espelhado até 10⁻¹¹;
+- as fantasmas periódicas são exatamente iguais às imagens;
+- GPU e CPU dão resultados idênticos bit a bit.
+
+**Scripts:**
+- `build_per.sh`: compila o fonte atual em `~/pf_per`, sem tocar em `~/pf_ter`;
+- `teste_per.sh` e `teste_per_gpu.sh`: testes acima;
+- `roda.sh`: aceita `PF_BIN=~/pf_per`;
+- `ladrilha.py`: espelha uma saída com paredes espelhadas em 2×2, gerando um estado periódico com o dobro da largura.
+
+**Runs lançados em 21/11/2026:**
+- **`dir_slab_per`** (`slab_per.sh`): fatia quase-2D com 600×6×400, ~89 µm de período, partindo do zero. Run inicial de 0,15 s e depois 8 trechos de 0,1 s, na CPU com 12 threads.
+- **`dir3p`** (`dir3p.sh`): 3D com 200×200×320, 29,4 µm de período, ladrilhado 2×2 do fim do `dir_3d_c8` (t real = 0,95 s). São 3 trechos de 0,1 s na GPU, ~16 h por trecho. O t do `dir3p/cadeia.log` conta a partir do início do c8, então t real = 0,85 s + t.
+
 ## Limitação importante (vale também para o binário)
 
 Com a interface alargada para λ = 4Δx = 0,6 µm, a altura do poço é só w = 2·10⁶ J/m³. Quando o líquido fica super-resfriado mais que cerca de 4 K, a força motriz ΔS_v ΔT passa a ser comparável a w.
