@@ -156,6 +156,7 @@ GG  = (-w0*g_linha )+ (R*TP/Vm)*h_linha*Log(abs(((1.d0-CS_eq)*(1.d0-CLP))/((1.d0
 
  call random_number(ran)   ! casoE: padrao Fortran (random e extensao Intel)
 
+ if (ruido_tipo == 1) ran = 2.d0*ran - 1.d0   ! casoE: media zero
  ruidos= ran*AAA*16.d0*(PP**2)*(1-PP)**2.d0
 
 

@@ -192,6 +192,9 @@ seguintes ficam ao lado como histórico de runs anteriores, e o original fica em
 | 41 | `tipo_inicial  R_semente` | `3  0` | 0 = frente plana (j≤4), 1 = semente esférica central, 2 = 1/8 de semente no canto, 3 = frente plana na base crescendo em +z, 4 = continuação de `restart.dat` (o 2º valor é então o deslocamento em camadas, veja abaixo); nas sementes, o 2º valor é o raio em células |
 | 42 | `taxa  varreduras` | `19.84  2` | resfriamento contínuo TP = T0 − taxa·t (K/s), como no 2D; 2 varreduras da fase por passo, como no 2D |
 | 43 | `h_quintico  ruido_tipo` | `0  0` | h(φ): 1 = quíntico, 0 = cúbico (2D); ruído: 0 = célula a célula de média positiva (2D), 1 = média zero, 2 = suave |
+| 44 *(opcional)* | `ternario  G_z` | ausente | ramo `ternario`: 1 = liga ternária não diluída (`ternario.dat`), com gradiente G_z (K/m). Ver [ternario/README.md](ternario/README.md) |
+| 45 *(opcional)* | `energia  [tau]` | ausente | ramo `energia`: 1 = balanço global de energia (calor latente), 2 = onda relativística com τ (s). Ver [energia/README.md](energia/README.md) |
+| 46 *(opcional)* | `periodico  topo_nominal` | ausente | só no ternário: 1 = contorno periódico em x e y; 1 = topo do restart com a composição nominal |
 
 Os `entrada.dat` das continuações do run6 (run6b, run6c) estão em `docs/run6/`; deles
 só mudam as linhas 5, 38 e 41.

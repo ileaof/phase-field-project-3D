@@ -202,7 +202,7 @@ end if
 
 
 
-PPNEW = PP + (M0*DELTA_T)*(AA+GG) + ruidos
+PPNEW = PP + (M0*DELTA_T*fator_fase)*(AA+GG) + ruidos
 
 DPP(i,j,k)=(PPNEW-phase_field_old(i,j,k))
 

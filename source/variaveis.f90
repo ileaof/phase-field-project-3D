@@ -85,6 +85,10 @@ double precision :: tau_T = 0.d0, dTdt_en = 0.d0
 ! solutos, periodo n-4 nos dois campos); topo_nominal = 1 -> no restart com deslocamento,
 ! as camadas novas do topo recebem a composicao nominal (x0_1, x0_2) em vez da ultima camada.
 integer :: periodico = 0, topo_nominal = 0
+! Linha opcional 47: fator_fase -> a fase avanca M0*DELTA_T*fator_fase por varredura e o ruido
+! escala com sqrt(fator_fase). "1 varredura com fator 2" equivale a "2 varreduras com fator 1"
+! (mesma mobilidade efetiva e mesma variancia do ruido por passo), pela metade do custo.
+double precision :: fator_fase = 1.d0
 integer, parameter :: NTAB = 32
 integer :: nT1 = 0, nT2 = 0, nk1 = 0, nk2 = 0
 double precision :: xT1(NTAB), yT1(NTAB), xT2(NTAB), yT2(NTAB)

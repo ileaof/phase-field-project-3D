@@ -1,0 +1,3662 @@
+{
+ "mullins1963": {
+  "doi": "10.1063/1.1702607",
+  "title": "Morphological Stability of a Particle Growing by Diffusion or Heat Flow",
+  "authors": [
+   {
+    "family": "Mullins",
+    "given": "W. W."
+   },
+   {
+    "family": "Sekerka",
+    "given": "R. F."
+   }
+  ],
+  "year": 1963,
+  "container": "Journal of Applied Physics",
+  "volume": "34",
+  "issue": "2",
+  "page": "323-329",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "mullins1964": {
+  "doi": "10.1063/1.1713333",
+  "title": "Stability of a Planar Interface During Solidification of a Dilute Binary Alloy",
+  "authors": [
+   {
+    "family": "Mullins",
+    "given": "W. W."
+   },
+   {
+    "family": "Sekerka",
+    "given": "R. F."
+   }
+  ],
+  "year": 1964,
+  "container": "Journal of Applied Physics",
+  "volume": "35",
+  "issue": "2",
+  "page": "444-451",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "langer1980": {
+  "doi": "10.1103/revmodphys.52.1",
+  "title": "Instabilities and pattern formation in crystal growth",
+  "authors": [
+   {
+    "family": "Langer",
+    "given": "J. S."
+   }
+  ],
+  "year": 1980,
+  "container": "Reviews of Modern Physics",
+  "volume": "52",
+  "issue": "1",
+  "page": "1-28",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "glicksman1976": {
+  "doi": "10.1007/bf03186673",
+  "title": "Dendritic growth-A test of theory",
+  "authors": [
+   {
+    "family": "Glicksman",
+    "given": "M. E."
+   },
+   {
+    "family": "Schaefer",
+    "given": "R. J."
+   },
+   {
+    "family": "Ayers",
+    "given": "J. D."
+   }
+  ],
+  "year": 1976,
+  "container": "Metallurgical Transactions A",
+  "volume": "7",
+  "issue": "11",
+  "page": "1747-1759",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "kurz1981": {
+  "doi": "10.1016/0001-6160(81)90082-1",
+  "title": "Dendrite growth at the limit of stability: tip radius and spacing",
+  "authors": [
+   {
+    "family": "Kurz",
+    "given": "W."
+   },
+   {
+    "family": "Fisher",
+    "given": "D.J."
+   }
+  ],
+  "year": 1981,
+  "container": "Acta Metallurgica",
+  "volume": "29",
+  "issue": "1",
+  "page": "11-20",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "hunt1984": {
+  "doi": "10.1016/0025-5416(84)90201-5",
+  "title": "Steady state columnar and equiaxed growth of dendrites and eutectic",
+  "authors": [
+   {
+    "family": "Hunt",
+    "given": "J.D."
+   }
+  ],
+  "year": 1984,
+  "container": "Materials Science and Engineering",
+  "volume": "65",
+  "issue": "1",
+  "page": "75-83",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "lipton1984": {
+  "doi": "10.1016/0025-5416(84)90199-x",
+  "title": "Dendritic growth into undercooled alloy metals",
+  "authors": [
+   {
+    "family": "Lipton",
+    "given": "J."
+   },
+   {
+    "family": "Glicksman",
+    "given": "M.E."
+   },
+   {
+    "family": "Kurz",
+    "given": "W."
+   }
+  ],
+  "year": 1984,
+  "container": "Materials Science and Engineering",
+  "volume": "65",
+  "issue": "1",
+  "page": "57-63",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "kgt1986": {
+  "doi": "10.1016/0001-6160(86)90056-8",
+  "title": "Theory of microstructural development during rapid solidification",
+  "authors": [
+   {
+    "family": "Kurz",
+    "given": "W."
+   },
+   {
+    "family": "Giovanola",
+    "given": "B."
+   },
+   {
+    "family": "Trivedi",
+    "given": "R."
+   }
+  ],
+  "year": 1986,
+  "container": "Acta Metallurgica",
+  "volume": "34",
+  "issue": "5",
+  "page": "823-830",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "trivedi1994": {
+  "doi": "10.1179/imr.1994.39.2.49",
+  "title": "Dendritic growth",
+  "authors": [
+   {
+    "family": "Trivedi",
+    "given": "R."
+   },
+   {
+    "family": "Kurz",
+    "given": "W."
+   }
+  ],
+  "year": 1994,
+  "container": "International Materials Reviews",
+  "volume": "39",
+  "issue": "2",
+  "page": "49-74",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "score": 1.0
+ },
+ "hunt1996": {
+  "doi": "10.1007/bf02648950",
+  "title": "Numerical modeling of cellular/dendritic array growth: spacing and structure predictions",
+  "authors": [
+   {
+    "family": "Hunt",
+    "given": "J. D."
+   },
+   {
+    "family": "Lu",
+    "given": "S. Z."
+   }
+  ],
+  "year": 1996,
+  "container": "Metallurgical and Materials Transactions A",
+  "volume": "27",
+  "issue": "3",
+  "page": "611-623",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "asta2009": {
+  "doi": "10.1016/j.actamat.2008.10.020",
+  "title": "Solidification microstructures and solid-state parallels: Recent developments, future directions",
+  "authors": [
+   {
+    "family": "Asta",
+    "given": "M."
+   },
+   {
+    "family": "Beckermann",
+    "given": "C."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   },
+   {
+    "family": "Kurz",
+    "given": "W."
+   },
+   {
+    "family": "Napolitano",
+    "given": "R."
+   },
+   {
+    "family": "Plapp",
+    "given": "M."
+   },
+   {
+    "family": "Purdy",
+    "given": "G."
+   },
+   {
+    "family": "Rappaz",
+    "given": "M."
+   },
+   {
+    "family": "Trivedi",
+    "given": "R."
+   }
+  ],
+  "year": 2009,
+  "container": "Acta Materialia",
+  "volume": "57",
+  "issue": "4",
+  "page": "941-971",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "kurz2019": {
+  "doi": "10.1080/09506608.2018.1537090",
+  "title": "Progress in modelling solidification microstructures in metals and alloys: dendrites and cells from 1700 to 2000",
+  "authors": [
+   {
+    "family": "Kurz",
+    "given": "Wilfried"
+   },
+   {
+    "family": "Fisher",
+    "given": "David J."
+   },
+   {
+    "family": "Trivedi",
+    "given": "Rohit"
+   }
+  ],
+  "year": 2018,
+  "container": "International Materials Reviews",
+  "volume": "64",
+  "issue": "6",
+  "page": "311-354",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "score": 1.0
+ },
+ "kurz2021": {
+  "doi": "10.1080/09506608.2020.1757894",
+  "title": "Progress in modelling solidification microstructures in metals and alloys. Part II: dendrites from 2001 to 2018",
+  "authors": [
+   {
+    "family": "Kurz",
+    "given": "Wilfried"
+   },
+   {
+    "family": "Rappaz",
+    "given": "Michel"
+   },
+   {
+    "family": "Trivedi",
+    "given": "Rohit"
+   }
+  ],
+  "year": 2020,
+  "container": "International Materials Reviews",
+  "volume": "66",
+  "issue": "1",
+  "page": "30-76",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "score": 1.0
+ },
+ "rappaz1993": {
+  "doi": "10.1016/0956-7151(93)90065-z",
+  "title": "Probabilistic modelling of microstructure formation in solidification processes",
+  "authors": [
+   {
+    "family": "Rappaz",
+    "given": "M."
+   },
+   {
+    "family": "Gandin",
+    "given": "Ch.-A."
+   }
+  ],
+  "year": 1993,
+  "container": "Acta Metallurgica et Materialia",
+  "volume": "41",
+  "issue": "2",
+  "page": "345-360",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "gandin1994": {
+  "doi": "10.1016/0956-7151(94)90302-6",
+  "title": "A coupled finite element-cellular automaton model for the prediction of dendritic grain structures in solidification processes",
+  "authors": [
+   {
+    "family": "Gandin",
+    "given": "Ch.-A."
+   },
+   {
+    "family": "Rappaz",
+    "given": "M."
+   }
+  ],
+  "year": 1994,
+  "container": "Acta Metallurgica et Materialia",
+  "volume": "42",
+  "issue": "7",
+  "page": "2233-2246",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "cahn1958": {
+  "doi": "10.1063/1.1744102",
+  "title": "Free Energy of a Nonuniform System. I. Interfacial Free Energy",
+  "authors": [
+   {
+    "family": "Cahn",
+    "given": "John W."
+   },
+   {
+    "family": "Hilliard",
+    "given": "John E."
+   }
+  ],
+  "year": 1958,
+  "container": "The Journal of Chemical Physics",
+  "volume": "28",
+  "issue": "2",
+  "page": "258-267",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "allen1979": {
+  "doi": "10.1016/0001-6160(79)90196-2",
+  "title": "A microscopic theory for antiphase boundary motion and its application to antiphase domain coarsening",
+  "authors": [
+   {
+    "family": "Allen",
+    "given": "Samuel M."
+   },
+   {
+    "family": "Cahn",
+    "given": "John W."
+   }
+  ],
+  "year": 1979,
+  "container": "Acta Metallurgica",
+  "volume": "27",
+  "issue": "6",
+  "page": "1085-1095",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "collins1985": {
+  "doi": "10.1103/physrevb.31.6119",
+  "title": "Diffuse interface model of diffusion-limited crystal growth",
+  "authors": [
+   {
+    "family": "Collins",
+    "given": "Joseph B."
+   },
+   {
+    "family": "Levine",
+    "given": "Herbert"
+   }
+  ],
+  "year": 1985,
+  "container": "Physical Review B",
+  "volume": "31",
+  "issue": "9",
+  "page": "6119-6122",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "caginalp1986": {
+  "doi": "10.1007/bf00254827",
+  "title": "An analysis of a phase field model of a free boundary",
+  "authors": [
+   {
+    "family": "Caginalp",
+    "given": "Gunduz"
+   }
+  ],
+  "year": 1986,
+  "container": "Archive for Rational Mechanics and Analysis",
+  "volume": "92",
+  "issue": "3",
+  "page": "205-245",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "penrose1990": {
+  "doi": "10.1016/0167-2789(90)90015-h",
+  "title": "Thermodynamically consistent models of phase-field type for the kinetic of phase transitions",
+  "authors": [
+   {
+    "family": "Penrose",
+    "given": "Oliver"
+   },
+   {
+    "family": "Fife",
+    "given": "Paul C."
+   }
+  ],
+  "year": 1990,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "43",
+  "issue": "1",
+  "page": "44-62",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "wang1993": {
+  "doi": "10.1016/0167-2789(93)90189-8",
+  "title": "Thermodynamically-consistent phase-field models for solidification",
+  "authors": [
+   {
+    "family": "Wang",
+    "given": "S.-L."
+   },
+   {
+    "family": "Sekerka",
+    "given": "R.F."
+   },
+   {
+    "family": "Wheeler",
+    "given": "A.A."
+   },
+   {
+    "family": "Murray",
+    "given": "B.T."
+   },
+   {
+    "family": "Coriell",
+    "given": "S.R."
+   },
+   {
+    "family": "Braun",
+    "given": "R.J."
+   },
+   {
+    "family": "McFadden",
+    "given": "G.B."
+   }
+  ],
+  "year": 1993,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "69",
+  "issue": "1-2",
+  "page": "189-200",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "kobayashi1993": {
+  "doi": "10.1016/0167-2789(93)90120-p",
+  "title": "Modeling and numerical simulations of dendritic crystal growth",
+  "authors": [
+   {
+    "family": "Kobayashi",
+    "given": "Ryo"
+   }
+  ],
+  "year": 1993,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "63",
+  "issue": "3-4",
+  "page": "410-423",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "wheeler1993dend": {
+  "doi": "10.1016/0167-2789(93)90242-s",
+  "title": "Computation of dendrites using a phase field model",
+  "authors": [
+   {
+    "family": "Wheeler",
+    "given": "A.A."
+   },
+   {
+    "family": "Murray",
+    "given": "B.T."
+   },
+   {
+    "family": "Schaefer",
+    "given": "R.J."
+   }
+  ],
+  "year": 1993,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "66",
+  "issue": "1-2",
+  "page": "243-262",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "mcfadden1993": {
+  "doi": "10.1103/physreve.48.2016",
+  "title": "Phase-field models for anisotropic interfaces",
+  "authors": [
+   {
+    "family": "McFadden",
+    "given": "G. B."
+   },
+   {
+    "family": "Wheeler",
+    "given": "A. A."
+   },
+   {
+    "family": "Braun",
+    "given": "R. J."
+   },
+   {
+    "family": "Coriell",
+    "given": "S. R."
+   },
+   {
+    "family": "Sekerka",
+    "given": "R. F."
+   }
+  ],
+  "year": 1993,
+  "container": "Physical Review E",
+  "volume": "48",
+  "issue": "3",
+  "page": "2016-2024",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "wheeler1992": {
+  "doi": "10.1103/physreva.45.7424",
+  "title": "Phase-field model for isothermal phase transitions in binary alloys",
+  "authors": [
+   {
+    "family": "Wheeler",
+    "given": "A. A."
+   },
+   {
+    "family": "Boettinger",
+    "given": "W. J."
+   },
+   {
+    "family": "McFadden",
+    "given": "G. B."
+   }
+  ],
+  "year": 1992,
+  "container": "Physical Review A",
+  "volume": "45",
+  "issue": "10",
+  "page": "7424-7439",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "wheeler1993trap": {
+  "doi": "10.1103/physreve.47.1893",
+  "title": "Phase-field model of solute trapping during solidification",
+  "authors": [
+   {
+    "family": "Wheeler",
+    "given": "A. A."
+   },
+   {
+    "family": "Boettinger",
+    "given": "W. J."
+   },
+   {
+    "family": "McFadden",
+    "given": "G. B."
+   }
+  ],
+  "year": 1993,
+  "container": "Physical Review E",
+  "volume": "47",
+  "issue": "3",
+  "page": "1893-1909",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "warren1995": {
+  "doi": "10.1016/0956-7151(94)00285-p",
+  "title": "Prediction of dendritic growth and microsegregation patterns in a binary alloy using the phase-field method",
+  "authors": [
+   {
+    "family": "Warren",
+    "given": "J.A."
+   },
+   {
+    "family": "Boettinger",
+    "given": "W.J."
+   }
+  ],
+  "year": 1995,
+  "container": "Acta Metallurgica et Materialia",
+  "volume": "43",
+  "issue": "2",
+  "page": "689-703",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "kim1999": {
+  "doi": "10.1103/physreve.60.7186",
+  "title": "Phase-field model for binary alloys",
+  "authors": [
+   {
+    "family": "Kim",
+    "given": "Seong Gyoon"
+   },
+   {
+    "family": "Kim",
+    "given": "Won Tae"
+   },
+   {
+    "family": "Suzuki",
+    "given": "Toshio"
+   }
+  ],
+  "year": 1999,
+  "container": "Physical Review E",
+  "volume": "60",
+  "issue": "6",
+  "page": "7186-7197",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "karma1996": {
+  "doi": "10.1103/physreve.53.r3017",
+  "title": "Phase-field method for computationally efficient modeling of solidification with arbitrary interface kinetics",
+  "authors": [
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Rappel",
+    "given": "Wouter-Jan"
+   }
+  ],
+  "year": 1996,
+  "container": "Physical Review E",
+  "volume": "53",
+  "issue": "4",
+  "page": "R3017-R3020",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "karma1998": {
+  "doi": "10.1103/physreve.57.4323",
+  "title": "Quantitative phase-field modeling of dendritic growth in two and three dimensions",
+  "authors": [
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Rappel",
+    "given": "Wouter-Jan"
+   }
+  ],
+  "year": 1998,
+  "container": "Physical Review E",
+  "volume": "57",
+  "issue": "4",
+  "page": "4323-4349",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "almgren1999": {
+  "doi": "10.1137/s0036139997330027",
+  "title": "Second-Order Phase Field Asymptotics for Unequal Conductivities",
+  "authors": [
+   {
+    "family": "Almgren",
+    "given": "Robert F."
+   }
+  ],
+  "year": 1999,
+  "container": "SIAM Journal on Applied Mathematics",
+  "volume": "59",
+  "issue": "6",
+  "page": "2086-2107",
+  "type": "journal-article",
+  "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+  "score": 1.0
+ },
+ "elder2001": {
+  "doi": "10.1103/physreve.64.021604",
+  "title": "Sharp interface limits of phase-field models",
+  "authors": [
+   {
+    "family": "Elder",
+    "given": "K. R."
+   },
+   {
+    "family": "Grant",
+    "given": "Martin"
+   },
+   {
+    "family": "Provatas",
+    "given": "Nikolas"
+   },
+   {
+    "family": "Kosterlitz",
+    "given": "J. M."
+   }
+  ],
+  "year": 2001,
+  "container": "Physical Review E",
+  "volume": "64",
+  "issue": "2",
+  "page": "021604",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "karma2001": {
+  "doi": "10.1103/physrevlett.87.115701",
+  "title": "Phase-Field Formulation for Quantitative Modeling of Alloy Solidification",
+  "authors": [
+   {
+    "family": "Karma",
+    "given": "Alain"
+   }
+  ],
+  "year": 2001,
+  "container": "Physical Review Letters",
+  "volume": "87",
+  "issue": "11",
+  "page": "115701",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "echebarria2004": {
+  "doi": "10.1103/physreve.70.061604",
+  "title": "Quantitative phase-field model of alloy solidification",
+  "authors": [
+   {
+    "family": "Echebarria",
+    "given": "Blas"
+   },
+   {
+    "family": "Folch",
+    "given": "Roger"
+   },
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Plapp",
+    "given": "Mathis"
+   }
+  ],
+  "year": 2004,
+  "container": "Physical Review E",
+  "volume": "70",
+  "issue": "6",
+  "page": "061604",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "ramirez2004": {
+  "doi": "10.1103/physreve.69.051607",
+  "title": "Phase-field modeling of binary alloy solidification with coupled heat and solute diffusion",
+  "authors": [
+   {
+    "family": "Ramirez",
+    "given": "J. C."
+   },
+   {
+    "family": "Beckermann",
+    "given": "C."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   },
+   {
+    "family": "Diepers",
+    "given": "H.-J."
+   }
+  ],
+  "year": 2004,
+  "container": "Physical Review E",
+  "volume": "69",
+  "issue": "5",
+  "page": "051607",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "ramirez2005": {
+  "doi": "10.1016/j.actamat.2004.12.021",
+  "title": "Examination of binary alloy free dendritic growth theories with a phase-field model",
+  "authors": [
+   {
+    "family": "Ramirez",
+    "given": "J.C."
+   },
+   {
+    "family": "Beckermann",
+    "given": "C."
+   }
+  ],
+  "year": 2005,
+  "container": "Acta Materialia",
+  "volume": "53",
+  "issue": "6",
+  "page": "1721-1736",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "kim2007": {
+  "doi": "10.1016/j.actamat.2007.04.004",
+  "title": "A phase-field model with antitrapping current for multicomponent alloys with arbitrary thermodynamic properties",
+  "authors": [
+   {
+    "family": "Kim",
+    "given": "Seong Gyoon"
+   }
+  ],
+  "year": 2007,
+  "container": "Acta Materialia",
+  "volume": "55",
+  "issue": "13",
+  "page": "4391-4399",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "ohno2009": {
+  "doi": "10.1103/physreve.79.031603",
+  "title": "Quantitative phase-field modeling for dilute alloy solidification involving diffusion in the solid",
+  "authors": [
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Matsuura",
+    "given": "Kiyotaka"
+   }
+  ],
+  "year": 2009,
+  "container": "Physical Review E",
+  "volume": "79",
+  "issue": "3",
+  "page": "031603",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "plapp2011": {
+  "doi": "10.1103/physreve.84.031601",
+  "title": "Unified derivation of phase-field models for alloy solidification from a grand-potential functional",
+  "authors": [
+   {
+    "family": "Plapp",
+    "given": "Mathis"
+   }
+  ],
+  "year": 2011,
+  "container": "Physical Review E",
+  "volume": "84",
+  "issue": "3",
+  "page": "031601",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "ohno2012": {
+  "doi": "10.1103/physreve.86.051603",
+  "title": "Quantitative phase-field modeling of nonisothermal solidification in dilute multicomponent alloys with arbitrary diffusivities",
+  "authors": [
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   }
+  ],
+  "year": 2012,
+  "container": "Physical Review E",
+  "volume": "86",
+  "issue": "5",
+  "page": "051603",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "ohno2016": {
+  "doi": "10.1103/physreve.93.012802",
+  "title": "Variational formulation and numerical accuracy of a quantitative phase-field model for binary alloy solidification with two-sided diffusion",
+  "authors": [
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Shibuta",
+    "given": "Yasushi"
+   }
+  ],
+  "year": 2016,
+  "container": "Physical Review E",
+  "volume": "93",
+  "issue": "1",
+  "page": "012802",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "choudhury2012gp": {
+  "doi": "10.1103/physreve.85.021602",
+  "title": "Grand-potential formulation for multicomponent phase transformations combined with thin-interface asymptotics of the double-obstacle potential",
+  "authors": [
+   {
+    "family": "Choudhury",
+    "given": "Abhik"
+   },
+   {
+    "family": "Nestler",
+    "given": "Britta"
+   }
+  ],
+  "year": 2012,
+  "container": "Physical Review E",
+  "volume": "85",
+  "issue": "2",
+  "page": "021602",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "sun2007": {
+  "doi": "10.1016/j.jcp.2006.05.025",
+  "title": "Sharp interface tracking using the phase-field equation",
+  "authors": [
+   {
+    "family": "Sun",
+    "given": "Y."
+   },
+   {
+    "family": "Beckermann",
+    "given": "C."
+   }
+  ],
+  "year": 2007,
+  "container": "Journal of Computational Physics",
+  "volume": "220",
+  "issue": "2",
+  "page": "626-653",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "boettinger2002": {
+  "doi": "10.1146/annurev.matsci.32.101901.155803",
+  "title": "Phase-Field Simulation of Solidification",
+  "authors": [
+   {
+    "family": "Boettinger",
+    "given": "W. J."
+   },
+   {
+    "family": "Warren",
+    "given": "J. A."
+   },
+   {
+    "family": "Beckermann",
+    "given": "C."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   }
+  ],
+  "year": 2002,
+  "container": "Annual Review of Materials Research",
+  "volume": "32",
+  "issue": "1",
+  "page": "163-194",
+  "type": "journal-article",
+  "publisher": "Annual Reviews",
+  "score": 1.0
+ },
+ "chen2002": {
+  "doi": "10.1146/annurev.matsci.32.112001.132041",
+  "title": "Phase-Field Models for Microstructure Evolution",
+  "authors": [
+   {
+    "family": "Chen",
+    "given": "Long-Qing"
+   }
+  ],
+  "year": 2002,
+  "container": "Annual Review of Materials Research",
+  "volume": "32",
+  "issue": "1",
+  "page": "113-140",
+  "type": "journal-article",
+  "publisher": "Annual Reviews",
+  "score": 1.0
+ },
+ "emmerich2008": {
+  "doi": "10.1080/00018730701822522",
+  "title": "Advances of and by phase-field modelling in condensed-matter physics",
+  "authors": [
+   {
+    "family": "Emmerich",
+    "given": "Heike"
+   }
+  ],
+  "year": 2008,
+  "container": "Advances in Physics",
+  "volume": "57",
+  "issue": "1",
+  "page": "1-87",
+  "type": "journal-article",
+  "publisher": "Informa UK Limited",
+  "score": 1.0
+ },
+ "singer2008": {
+  "doi": "10.1088/0034-4885/71/10/106501",
+  "title": "The phase field technique for modeling multiphase materials",
+  "authors": [
+   {
+    "family": "Singer-Loginova",
+    "given": "I"
+   },
+   {
+    "family": "Singer",
+    "given": "H M"
+   }
+  ],
+  "year": 2008,
+  "container": "Reports on Progress in Physics",
+  "volume": "71",
+  "issue": "10",
+  "page": "106501",
+  "type": "journal-article",
+  "publisher": "IOP Publishing",
+  "score": 1.0
+ },
+ "moelans2008": {
+  "doi": "10.1016/j.calphad.2007.11.003",
+  "title": "An introduction to phase-field modeling of microstructure evolution",
+  "authors": [
+   {
+    "family": "Moelans",
+    "given": "Nele"
+   },
+   {
+    "family": "Blanpain",
+    "given": "Bart"
+   },
+   {
+    "family": "Wollants",
+    "given": "Patrick"
+   }
+  ],
+  "year": 2008,
+  "container": "Calphad",
+  "volume": "32",
+  "issue": "2",
+  "page": "268-294",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "steinbach2009": {
+  "doi": "10.1088/0965-0393/17/7/073001",
+  "title": "Phase-field models in materials science",
+  "authors": [
+   {
+    "family": "Steinbach",
+    "given": "Ingo"
+   }
+  ],
+  "year": 2009,
+  "container": "Modelling and Simulation in Materials Science and Engineering",
+  "volume": "17",
+  "issue": "7",
+  "page": "073001",
+  "type": "journal-article",
+  "publisher": "IOP Publishing",
+  "score": 1.0
+ },
+ "qin2010": {
+  "doi": "10.1179/174328409x453190",
+  "title": "Phase field method",
+  "authors": [
+   {
+    "family": "Qin",
+    "given": "R. S."
+   },
+   {
+    "family": "Bhadeshia",
+    "given": "H. K."
+   }
+  ],
+  "year": 2010,
+  "container": "Materials Science and Technology",
+  "volume": "26",
+  "issue": "7",
+  "page": "803-811",
+  "type": "journal-article",
+  "publisher": "SAGE Publications",
+  "score": 1.0
+ },
+ "nestler2011": {
+  "doi": "10.1016/j.cossms.2011.01.003",
+  "title": "Phase-field modeling of multi-component systems",
+  "authors": [
+   {
+    "family": "Nestler",
+    "given": "Britta"
+   },
+   {
+    "family": "Choudhury",
+    "given": "Abhik"
+   }
+  ],
+  "year": 2011,
+  "container": "Current Opinion in Solid State and Materials Science",
+  "volume": "15",
+  "issue": "3",
+  "page": "93-105",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "takaki2014": {
+  "doi": "10.2355/isijinternational.54.437",
+  "title": "Phase-field Modeling and Simulations of Dendrite Growth",
+  "authors": [
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   }
+  ],
+  "year": 2014,
+  "container": "ISIJ International",
+  "volume": "54",
+  "issue": "2",
+  "page": "437-444",
+  "type": "journal-article",
+  "publisher": "Iron and Steel Institute of Japan",
+  "score": 1.0
+ },
+ "karma2016": {
+  "doi": "10.1016/j.cossms.2015.09.001",
+  "title": "Atomistic to continuum modeling of solidification microstructures",
+  "authors": [
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Tourret",
+    "given": "Damien"
+   }
+  ],
+  "year": 2016,
+  "container": "Current Opinion in Solid State and Materials Science",
+  "volume": "20",
+  "issue": "1",
+  "page": "25-36",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "tourret2022": {
+  "doi": "10.1016/j.pmatsci.2021.100810",
+  "title": "Phase-field modeling of microstructure evolution: Recent applications, perspectives and challenges",
+  "authors": [
+   {
+    "family": "Tourret",
+    "given": "Damien"
+   },
+   {
+    "family": "Liu",
+    "given": "Hong"
+   },
+   {
+    "family": "LLorca",
+    "given": "Javier"
+   }
+  ],
+  "year": 2022,
+  "container": "Progress in Materials Science",
+  "volume": "123",
+  "issue": "",
+  "page": "100810",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "steinbach1996": {
+  "doi": "10.1016/0167-2789(95)00298-7",
+  "title": "A phase field concept for multiphase systems",
+  "authors": [
+   {
+    "family": "Steinbach",
+    "given": "I."
+   },
+   {
+    "family": "Pezzolla",
+    "given": "F."
+   },
+   {
+    "family": "Nestler",
+    "given": "B."
+   },
+   {
+    "family": "Seeßelberg",
+    "given": "M."
+   },
+   {
+    "family": "Prieler",
+    "given": "R."
+   },
+   {
+    "family": "Schmitz",
+    "given": "G.J."
+   },
+   {
+    "family": "Rezende",
+    "given": "J.L.L."
+   }
+  ],
+  "year": 1996,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "94",
+  "issue": "3",
+  "page": "135-147",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "tiaden1998": {
+  "doi": "10.1016/s0167-2789(97)00226-1",
+  "title": "The multiphase-field model with an integrated concept for modelling solute diffusion",
+  "authors": [
+   {
+    "family": "Tiaden",
+    "given": "J."
+   },
+   {
+    "family": "Nestler",
+    "given": "B."
+   },
+   {
+    "family": "Diepers",
+    "given": "H.J."
+   },
+   {
+    "family": "Steinbach",
+    "given": "I."
+   }
+  ],
+  "year": 1998,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "115",
+  "issue": "1-2",
+  "page": "73-86",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "steinbach1999": {
+  "doi": "10.1016/s0167-2789(99)00129-3",
+  "title": "A generalized field method for multiphase transformations using interface fields",
+  "authors": [
+   {
+    "family": "Steinbach",
+    "given": "I."
+   },
+   {
+    "family": "Pezzolla",
+    "given": "F."
+   }
+  ],
+  "year": 1999,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "134",
+  "issue": "4",
+  "page": "385-393",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "nestler2005": {
+  "doi": "10.1103/physreve.71.041609",
+  "title": "Multicomponent alloy solidification: Phase-field modeling and simulations",
+  "authors": [
+   {
+    "family": "Nestler",
+    "given": "Britta"
+   },
+   {
+    "family": "Garcke",
+    "given": "Harald"
+   },
+   {
+    "family": "Stinner",
+    "given": "Björn"
+   }
+  ],
+  "year": 2005,
+  "container": "Physical Review E",
+  "volume": "71",
+  "issue": "4",
+  "page": "041609",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "eiken2006": {
+  "doi": "10.1103/physreve.73.066122",
+  "title": "Multiphase-field approach for multicomponent alloys with extrapolation scheme for numerical application",
+  "authors": [
+   {
+    "family": "Eiken",
+    "given": "J."
+   },
+   {
+    "family": "Böttger",
+    "given": "B."
+   },
+   {
+    "family": "Steinbach",
+    "given": "I."
+   }
+  ],
+  "year": 2006,
+  "container": "Physical Review E",
+  "volume": "73",
+  "issue": "6",
+  "page": "066122",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "bottger2006": {
+  "doi": "10.1016/j.actamat.2006.02.008",
+  "title": "Phase field simulation of equiaxed solidification in technical alloys",
+  "authors": [
+   {
+    "family": "BOTTGER",
+    "given": "B"
+   },
+   {
+    "family": "EIKEN",
+    "given": "J"
+   },
+   {
+    "family": "STEINBACH",
+    "given": "I"
+   }
+  ],
+  "year": 2006,
+  "container": "Acta Materialia",
+  "volume": "54",
+  "issue": "10",
+  "page": "2697-2704",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "bottger2015": {
+  "doi": "10.1016/j.commatsci.2015.03.003",
+  "title": "Multi-ternary extrapolation scheme for efficient coupling of thermodynamic data to a multi-phase-field model",
+  "authors": [
+   {
+    "family": "Böttger",
+    "given": "B."
+   },
+   {
+    "family": "Eiken",
+    "given": "J."
+   },
+   {
+    "family": "Apel",
+    "given": "M."
+   }
+  ],
+  "year": 2015,
+  "container": "Computational Materials Science",
+  "volume": "108",
+  "issue": "",
+  "page": "283-292",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "andersson2002": {
+  "doi": "10.1016/s0364-5916(02)00037-8",
+  "title": "Thermo-Calc &amp; DICTRA, computational tools for materials science",
+  "authors": [
+   {
+    "family": "Andersson",
+    "given": "J-O"
+   },
+   {
+    "family": "Helander",
+    "given": "Thomas"
+   },
+   {
+    "family": "Höglund",
+    "given": "Lars"
+   },
+   {
+    "family": "Shi",
+    "given": "Pingfang"
+   },
+   {
+    "family": "Sundman",
+    "given": "Bo"
+   }
+  ],
+  "year": 2002,
+  "container": "Calphad",
+  "volume": "26",
+  "issue": "2",
+  "page": "273-312",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 0.89
+ },
+ "otis2017": {
+  "doi": "10.5334/jors.140",
+  "title": "pycalphad: CALPHAD-based Computational Thermodynamics in Python",
+  "authors": [
+   {
+    "family": "Otis",
+    "given": "Richard"
+   },
+   {
+    "family": "Liu",
+    "given": "Zi-Kui"
+   }
+  ],
+  "year": 2017,
+  "container": "Journal of Open Research Software",
+  "volume": "5",
+  "issue": "1",
+  "page": "1",
+  "type": "journal-article",
+  "publisher": "Ubiquity Press, Ltd.",
+  "score": 1.0
+ },
+ "karma1994": {
+  "doi": "10.1103/physreve.49.2245",
+  "title": "Phase-field model of eutectic growth",
+  "authors": [
+   {
+    "family": "Karma",
+    "given": "Alain"
+   }
+  ],
+  "year": 1994,
+  "container": "Physical Review E",
+  "volume": "49",
+  "issue": "3",
+  "page": "2245-2250",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "nestler2000": {
+  "doi": "10.1016/s0167-2789(99)00184-0",
+  "title": "A multi-phase-field model of eutectic and peritectic alloys: numerical simulation of growth structures",
+  "authors": [
+   {
+    "family": "Nestler",
+    "given": "B."
+   },
+   {
+    "family": "Wheeler",
+    "given": "A.A."
+   }
+  ],
+  "year": 2000,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "138",
+  "issue": "1-2",
+  "page": "114-133",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "plapp2002": {
+  "doi": "10.1103/physreve.66.061608",
+  "title": "Eutectic colony formation: A phase-field study",
+  "authors": [
+   {
+    "family": "Plapp",
+    "given": "Mathis"
+   },
+   {
+    "family": "Karma",
+    "given": "Alain"
+   }
+  ],
+  "year": 2002,
+  "container": "Physical Review E",
+  "volume": "66",
+  "issue": "6",
+  "page": "061608",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "folch2005": {
+  "doi": "10.1103/physreve.72.011602",
+  "title": "Quantitative phase-field modeling of two-phase growth",
+  "authors": [
+   {
+    "family": "Folch",
+    "given": "R."
+   },
+   {
+    "family": "Plapp",
+    "given": "M."
+   }
+  ],
+  "year": 2005,
+  "container": "Physical Review E",
+  "volume": "72",
+  "issue": "1",
+  "page": "011602",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "hotzer2015": {
+  "doi": "10.1016/j.actamat.2015.03.051",
+  "title": "Large scale phase-field simulations of directional ternary eutectic solidification",
+  "authors": [
+   {
+    "family": "Hötzer",
+    "given": "Johannes"
+   },
+   {
+    "family": "Jainta",
+    "given": "Marcus"
+   },
+   {
+    "family": "Steinmetz",
+    "given": "Philipp"
+   },
+   {
+    "family": "Nestler",
+    "given": "Britta"
+   },
+   {
+    "family": "Dennstedt",
+    "given": "Anne"
+   },
+   {
+    "family": "Genau",
+    "given": "Amber"
+   },
+   {
+    "family": "Bauer",
+    "given": "Martin"
+   },
+   {
+    "family": "Köstler",
+    "given": "Harald"
+   },
+   {
+    "family": "Rüde",
+    "given": "Ulrich"
+   }
+  ],
+  "year": 2015,
+  "container": "Acta Materialia",
+  "volume": "93",
+  "issue": "",
+  "page": "194-204",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "kobayashi2000": {
+  "doi": "10.1016/s0167-2789(00)00023-3",
+  "title": "A continuum model of grain boundaries",
+  "authors": [
+   {
+    "family": "Kobayashi",
+    "given": "Ryo"
+   },
+   {
+    "family": "Warren",
+    "given": "James A."
+   },
+   {
+    "family": "Craig Carter",
+    "given": "W."
+   }
+  ],
+  "year": 2000,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "140",
+  "issue": "1-2",
+  "page": "141-150",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "warren2003": {
+  "doi": "10.1016/s1359-6454(03)00388-4",
+  "title": "Extending phase field models of solidification to polycrystalline materials",
+  "authors": [
+   {
+    "family": "Warren",
+    "given": "James A."
+   },
+   {
+    "family": "Kobayashi",
+    "given": "Ryo"
+   },
+   {
+    "family": "Lobkovsky",
+    "given": "Alexander E."
+   },
+   {
+    "family": "Craig Carter",
+    "given": "W."
+   }
+  ],
+  "year": 2003,
+  "container": "Acta Materialia",
+  "volume": "51",
+  "issue": "20",
+  "page": "6035-6058",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "granasy2004nm": {
+  "doi": "10.1038/nmat1190",
+  "title": "A general mechanism of polycrystalline growth",
+  "authors": [
+   {
+    "family": "Gránásy",
+    "given": "László"
+   },
+   {
+    "family": "Pusztai",
+    "given": "Tamás"
+   },
+   {
+    "family": "Börzsönyi",
+    "given": "Tamás"
+   },
+   {
+    "family": "Warren",
+    "given": "James A."
+   },
+   {
+    "family": "Douglas",
+    "given": "Jack F."
+   }
+  ],
+  "year": 2004,
+  "container": "Nature Materials",
+  "volume": "3",
+  "issue": "9",
+  "page": "645-650",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "granasy2004jpcm": {
+  "doi": "10.1088/0953-8984/16/41/r01",
+  "title": "Modelling polycrystalline solidification using phase field theory",
+  "authors": [
+   {
+    "family": "Gránásy",
+    "given": "László"
+   },
+   {
+    "family": "Pusztai",
+    "given": "Tamás"
+   },
+   {
+    "family": "Warren",
+    "given": "James A"
+   }
+  ],
+  "year": 2004,
+  "container": "Journal of Physics: Condensed Matter",
+  "volume": "16",
+  "issue": "41",
+  "page": "R1205-R1235",
+  "type": "journal-article",
+  "publisher": "IOP Publishing",
+  "score": 1.0
+ },
+ "simmons2000": {
+  "doi": "10.1016/s1359-6462(00)00517-0",
+  "title": "Phase field modeling of simultaneous nucleation and growth by explicitly incorporating nucleation events",
+  "authors": [
+   {
+    "family": "Simmons",
+    "given": "J.P"
+   },
+   {
+    "family": "Shen",
+    "given": "C"
+   },
+   {
+    "family": "Wang",
+    "given": "Y"
+   }
+  ],
+  "year": 2000,
+  "container": "Scripta Materialia",
+  "volume": "43",
+  "issue": "10",
+  "page": "935-942",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "granasy2019": {
+  "doi": "10.1016/j.pmatsci.2019.05.002",
+  "title": "Phase-field modeling of crystal nucleation in undercooled liquids – A review",
+  "authors": [
+   {
+    "family": "Gránásy",
+    "given": "László"
+   },
+   {
+    "family": "Tóth",
+    "given": "Gyula I."
+   },
+   {
+    "family": "Warren",
+    "given": "James A."
+   },
+   {
+    "family": "Podmaniczky",
+    "given": "Frigyes"
+   },
+   {
+    "family": "Tegze",
+    "given": "György"
+   },
+   {
+    "family": "Rátkai",
+    "given": "László"
+   },
+   {
+    "family": "Pusztai",
+    "given": "Tamás"
+   }
+  ],
+  "year": 2019,
+  "container": "Progress in Materials Science",
+  "volume": "106",
+  "issue": "",
+  "page": "100569",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "shibuta2017": {
+  "doi": "10.1038/s41467-017-00017-5",
+  "title": "Heterogeneity in homogeneous nucleation from billion-atom molecular dynamics simulation of solidification of pure metal",
+  "authors": [
+   {
+    "family": "Shibuta",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Sakane",
+    "given": "Shinji"
+   },
+   {
+    "family": "Miyoshi",
+    "given": "Eisuke"
+   },
+   {
+    "family": "Okita",
+    "given": "Shin"
+   },
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   }
+  ],
+  "year": 2017,
+  "container": "Nature Communications",
+  "volume": "8",
+  "issue": "1",
+  "page": "10",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "badillo2006": {
+  "doi": "10.1016/j.actamat.2005.12.025",
+  "title": "Phase-field simulation of the columnar-to-equiaxed transition in alloy solidification",
+  "authors": [
+   {
+    "family": "Badillo",
+    "given": "Arnoldo"
+   },
+   {
+    "family": "Beckermann",
+    "given": "Christoph"
+   }
+  ],
+  "year": 2006,
+  "container": "Acta Materialia",
+  "volume": "54",
+  "issue": "8",
+  "page": "2015-2026",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "hoyt2001": {
+  "doi": "10.1103/physrevlett.86.5530",
+  "title": "Method for Computing the Anisotropy of the Solid-Liquid Interfacial Free Energy",
+  "authors": [
+   {
+    "family": "Hoyt",
+    "given": "J. J."
+   },
+   {
+    "family": "Asta",
+    "given": "Mark"
+   },
+   {
+    "family": "Karma",
+    "given": "Alain"
+   }
+  ],
+  "year": 2001,
+  "container": "Physical Review Letters",
+  "volume": "86",
+  "issue": "24",
+  "page": "5530-5533",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "bragard2002": {
+  "doi": "10.1023/a:1015815928191",
+  "title": "Linking Phase-Field and Atomistic Simulations to Model Dendritic Solidification in Highly Undercooled Melts",
+  "authors": [
+   {
+    "family": "Bragard",
+    "given": "Jean"
+   },
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Lee",
+    "given": "Youngyih H."
+   },
+   {
+    "family": "Plapp",
+    "given": "Mathis"
+   }
+  ],
+  "year": 2002,
+  "container": "Interface Science",
+  "volume": "10",
+  "issue": "2-3",
+  "page": "121-136",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "haxhimali2006": {
+  "doi": "10.1038/nmat1693",
+  "title": "Orientation selection in dendritic evolution",
+  "authors": [
+   {
+    "family": "Haxhimali",
+    "given": "Tomorr"
+   },
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Gonzales",
+    "given": "Frédéric"
+   },
+   {
+    "family": "Rappaz",
+    "given": "Michel"
+   }
+  ],
+  "year": 2006,
+  "container": "Nature Materials",
+  "volume": "5",
+  "issue": "8",
+  "page": "660-664",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "karma2000": {
+  "doi": "10.1103/physreve.61.3996",
+  "title": "Three-dimensional dendrite-tip morphology at low undercooling",
+  "authors": [
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Lee",
+    "given": "Youngyih H."
+   },
+   {
+    "family": "Plapp",
+    "given": "Mathis"
+   }
+  ],
+  "year": 2000,
+  "container": "Physical Review E",
+  "volume": "61",
+  "issue": "4",
+  "page": "3996-4006",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "dantzig2013": {
+  "doi": "10.1007/s11661-013-1911-8",
+  "title": "Dendritic Growth Morphologies in Al-Zn Alloys—Part II: Phase-Field Computations",
+  "authors": [
+   {
+    "family": "Dantzig",
+    "given": "J. A."
+   },
+   {
+    "family": "Di Napoli",
+    "given": "Paolo"
+   },
+   {
+    "family": "Friedli",
+    "given": "J."
+   },
+   {
+    "family": "Rappaz",
+    "given": "M."
+   }
+  ],
+  "year": 2013,
+  "container": "Metallurgical and Materials Transactions A",
+  "volume": "44",
+  "issue": "12",
+  "page": "5532-5543",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 0.86
+ },
+ "friedli2013": {
+  "doi": "10.1007/s11661-013-1912-7",
+  "title": "Dendritic Growth Morphologies in Al-Zn Alloys—Part I: X-ray Tomographic Microscopy",
+  "authors": [
+   {
+    "family": "Friedli",
+    "given": "JONATHAN"
+   },
+   {
+    "family": "Fife",
+    "given": "J. L."
+   },
+   {
+    "family": "Di Napoli",
+    "given": "P."
+   },
+   {
+    "family": "Rappaz",
+    "given": "M."
+   }
+  ],
+  "year": 2013,
+  "container": "Metallurgical and Materials Transactions A",
+  "volume": "44",
+  "issue": "12",
+  "page": "5522-5531",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 0.86
+ },
+ "plapp2007": {
+  "doi": "10.1016/j.jcrysgro.2006.12.064",
+  "title": "Three-dimensional phase-field simulations of directional solidification",
+  "authors": [
+   {
+    "family": "Plapp",
+    "given": "Mathis"
+   }
+  ],
+  "year": 2007,
+  "container": "Journal of Crystal Growth",
+  "volume": "303",
+  "issue": "1",
+  "page": "49-57",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "echebarria2010": {
+  "doi": "10.1103/physreve.81.021608",
+  "title": "Onset of sidebranching in directional solidification",
+  "authors": [
+   {
+    "family": "Echebarria",
+    "given": "Blas"
+   },
+   {
+    "family": "Karma",
+    "given": "Alain"
+   },
+   {
+    "family": "Gurevich",
+    "given": "Sebastian"
+   }
+  ],
+  "year": 2010,
+  "container": "Physical Review E",
+  "volume": "81",
+  "issue": "2",
+  "page": "021608",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "bergeon2013": {
+  "doi": "10.1103/physrevlett.110.226102",
+  "title": "Spatiotemporal Dynamics of Oscillatory Cellular Patterns in Three-Dimensional Directional Solidification",
+  "authors": [
+   {
+    "family": "Bergeon",
+    "given": "N."
+   },
+   {
+    "family": "Tourret",
+    "given": "D."
+   },
+   {
+    "family": "Chen",
+    "given": "L."
+   },
+   {
+    "family": "Debierre",
+    "given": "J.-M."
+   },
+   {
+    "family": "Guérin",
+    "given": "R."
+   },
+   {
+    "family": "Ramirez",
+    "given": "A."
+   },
+   {
+    "family": "Billia",
+    "given": "B."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   },
+   {
+    "family": "Trivedi",
+    "given": "R."
+   }
+  ],
+  "year": 2013,
+  "container": "Physical Review Letters",
+  "volume": "110",
+  "issue": "22",
+  "page": "226102",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "ghmadh2014": {
+  "doi": "10.1016/j.actamat.2014.04.023",
+  "title": "Directional solidification of inclined structures in thin samples",
+  "authors": [
+   {
+    "family": "Ghmadh",
+    "given": "Jihene"
+   },
+   {
+    "family": "Debierre",
+    "given": "Jean-Marc"
+   },
+   {
+    "family": "Deschamps",
+    "given": "Julien"
+   },
+   {
+    "family": "Georgelin",
+    "given": "Marc"
+   },
+   {
+    "family": "Guérin",
+    "given": "Rahma"
+   },
+   {
+    "family": "Pocheau",
+    "given": "Alain"
+   }
+  ],
+  "year": 2014,
+  "container": "Acta Materialia",
+  "volume": "74",
+  "issue": "",
+  "page": "255-267",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "tourret2015": {
+  "doi": "10.1016/j.actamat.2014.08.049",
+  "title": "Growth competition of columnar dendritic grains: A phase-field study",
+  "authors": [
+   {
+    "family": "Tourret",
+    "given": "D."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   }
+  ],
+  "year": 2015,
+  "container": "Acta Materialia",
+  "volume": "82",
+  "issue": "",
+  "page": "64-83",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "takaki2016": {
+  "doi": "10.1016/j.actamat.2016.07.049",
+  "title": "Primary arm array during directional solidification of a single-crystal binary alloy: Large-scale phase-field study",
+  "authors": [
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Sakane",
+    "given": "Shinji"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Shibuta",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Shimokawabe",
+    "given": "Takashi"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   }
+  ],
+  "year": 2016,
+  "container": "Acta Materialia",
+  "volume": "118",
+  "issue": "",
+  "page": "230-243",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "takaki2016b": {
+  "doi": "10.1016/j.jcrysgro.2016.01.036",
+  "title": "Two-dimensional phase-field study of competitive grain growth during directional solidification of polycrystalline binary alloy",
+  "authors": [
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Shibuta",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Sakane",
+    "given": "Shinji"
+   },
+   {
+    "family": "Shimokawabe",
+    "given": "Takashi"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   }
+  ],
+  "year": 2016,
+  "container": "Journal of Crystal Growth",
+  "volume": "442",
+  "issue": "",
+  "page": "14-24",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "clarke2017": {
+  "doi": "10.1016/j.actamat.2017.02.047",
+  "title": "Microstructure selection in thin-sample directional solidification of an Al-Cu alloy: In situ X-ray imaging and phase-field simulations",
+  "authors": [
+   {
+    "family": "Clarke",
+    "given": "A.J."
+   },
+   {
+    "family": "Tourret",
+    "given": "D."
+   },
+   {
+    "family": "Song",
+    "given": "Y."
+   },
+   {
+    "family": "Imhoff",
+    "given": "S.D."
+   },
+   {
+    "family": "Gibbs",
+    "given": "P.J."
+   },
+   {
+    "family": "Gibbs",
+    "given": "J.W."
+   },
+   {
+    "family": "Fezzaa",
+    "given": "K."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   }
+  ],
+  "year": 2017,
+  "container": "Acta Materialia",
+  "volume": "129",
+  "issue": "",
+  "page": "203-216",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "song2018": {
+  "doi": "10.1016/j.actamat.2018.03.012",
+  "title": "Thermal-field effects on interface dynamics and microstructure selection during alloy directional solidification",
+  "authors": [
+   {
+    "family": "Song",
+    "given": "Y."
+   },
+   {
+    "family": "Tourret",
+    "given": "D."
+   },
+   {
+    "family": "Mota",
+    "given": "F.L."
+   },
+   {
+    "family": "Pereda",
+    "given": "J."
+   },
+   {
+    "family": "Billia",
+    "given": "B."
+   },
+   {
+    "family": "Bergeon",
+    "given": "N."
+   },
+   {
+    "family": "Trivedi",
+    "given": "R."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   }
+  ],
+  "year": 2018,
+  "container": "Acta Materialia",
+  "volume": "150",
+  "issue": "",
+  "page": "139-152",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "tourret2013": {
+  "doi": "10.1016/j.actamat.2013.07.026",
+  "title": "Multiscale dendritic needle network model of alloy solidification",
+  "authors": [
+   {
+    "family": "Tourret",
+    "given": "D."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   }
+  ],
+  "year": 2013,
+  "container": "Acta Materialia",
+  "volume": "61",
+  "issue": "17",
+  "page": "6474-6491",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "tourret2016": {
+  "doi": "10.1016/j.actamat.2016.08.041",
+  "title": "Three-dimensional dendritic needle network model for alloy solidification",
+  "authors": [
+   {
+    "family": "Tourret",
+    "given": "D."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   }
+  ],
+  "year": 2016,
+  "container": "Acta Materialia",
+  "volume": "120",
+  "issue": "",
+  "page": "240-254",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "choudhury2012": {
+  "doi": "10.1016/j.commatsci.2011.12.019",
+  "title": "Comparison of phase-field and cellular automaton models for dendritic solidification in Al–Cu alloy",
+  "authors": [
+   {
+    "family": "Choudhury",
+    "given": "Abhik"
+   },
+   {
+    "family": "Reuther",
+    "given": "Klemens"
+   },
+   {
+    "family": "Wesner",
+    "given": "Eugenia"
+   },
+   {
+    "family": "August",
+    "given": "Anastasia"
+   },
+   {
+    "family": "Nestler",
+    "given": "Britta"
+   },
+   {
+    "family": "Rettenmayr",
+    "given": "Markus"
+   }
+  ],
+  "year": 2012,
+  "container": "Computational Materials Science",
+  "volume": "55",
+  "issue": "",
+  "page": "263-268",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 0.92
+ },
+ "zaeem2012": {
+  "doi": "10.1016/s1005-0302(12)60034-6",
+  "title": "Comparison of Cellular Automaton and Phase Field Models to Simulate Dendrite Growth in Hexagonal Crystals",
+  "authors": [
+   {
+    "family": "Zaeem",
+    "given": "Mohsen Asle"
+   },
+   {
+    "family": "Yin",
+    "given": "Hebi"
+   },
+   {
+    "family": "Felicelli",
+    "given": "Sergio D."
+   }
+  ],
+  "year": 2012,
+  "container": "Journal of Materials Science &amp; Technology",
+  "volume": "28",
+  "issue": "2",
+  "page": "137-146",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "beckermann1999": {
+  "doi": "10.1006/jcph.1999.6323",
+  "title": "Modeling Melt Convection in Phase-Field Simulations of Solidification",
+  "authors": [
+   {
+    "family": "Beckermann",
+    "given": "C"
+   },
+   {
+    "family": "Diepers",
+    "given": "H.-J"
+   },
+   {
+    "family": "Steinbach",
+    "given": "I"
+   },
+   {
+    "family": "Karma",
+    "given": "A"
+   },
+   {
+    "family": "Tong",
+    "given": "X"
+   }
+  ],
+  "year": 1999,
+  "container": "Journal of Computational Physics",
+  "volume": "154",
+  "issue": "2",
+  "page": "468-496",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "anderson2000": {
+  "doi": "10.1016/s0167-2789(99)00109-8",
+  "title": "A phase-field model of solidification with convection",
+  "authors": [
+   {
+    "family": "Anderson",
+    "given": "D.M."
+   },
+   {
+    "family": "McFadden",
+    "given": "G.B."
+   },
+   {
+    "family": "Wheeler",
+    "given": "A.A."
+   }
+  ],
+  "year": 2000,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "135",
+  "issue": "1-2",
+  "page": "175-194",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "nestler2000mono": {
+  "doi": "10.1016/s0167-2789(00)00035-x",
+  "title": "Phase-field model for solidification of a monotectic alloy with convection",
+  "authors": [
+   {
+    "family": "Nestler",
+    "given": "B."
+   },
+   {
+    "family": "Wheeler",
+    "given": "A.A."
+   },
+   {
+    "family": "Ratke",
+    "given": "L."
+   },
+   {
+    "family": "Stöcker",
+    "given": "C."
+   }
+  ],
+  "year": 2000,
+  "container": "Physica D: Nonlinear Phenomena",
+  "volume": "141",
+  "issue": "1-2",
+  "page": "133-154",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "tong2001": {
+  "doi": "10.1103/physreve.63.061601",
+  "title": "Phase-field simulations of dendritic crystal growth in a forced flow",
+  "authors": [
+   {
+    "family": "Tong",
+    "given": "X."
+   },
+   {
+    "family": "Beckermann",
+    "given": "C."
+   },
+   {
+    "family": "Karma",
+    "given": "A."
+   },
+   {
+    "family": "Li",
+    "given": "Q."
+   }
+  ],
+  "year": 2001,
+  "container": "Physical Review E",
+  "volume": "63",
+  "issue": "6",
+  "page": "061601",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "jeong2001": {
+  "doi": "10.1103/physreve.64.041602",
+  "title": "Phase field model for three-dimensional dendritic growth with fluid flow",
+  "authors": [
+   {
+    "family": "Jeong",
+    "given": "Jun-Ho"
+   },
+   {
+    "family": "Goldenfeld",
+    "given": "Nigel"
+   },
+   {
+    "family": "Dantzig",
+    "given": "Jonathan A."
+   }
+  ],
+  "year": 2001,
+  "container": "Physical Review E",
+  "volume": "64",
+  "issue": "4",
+  "page": "041602",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "lu2005": {
+  "doi": "10.1016/j.jcrysgro.2005.03.063",
+  "title": "Three-dimensional phase-field simulations of the effect of convection on free dendritic growth",
+  "authors": [
+   {
+    "family": "Lu",
+    "given": "Y."
+   },
+   {
+    "family": "Beckermann",
+    "given": "C."
+   },
+   {
+    "family": "Ramirez",
+    "given": "J.C."
+   }
+  ],
+  "year": 2005,
+  "container": "Journal of Crystal Growth",
+  "volume": "280",
+  "issue": "1-2",
+  "page": "320-334",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "medvedev2005": {
+  "doi": "10.1103/physreve.72.056703",
+  "title": "Lattice Boltzmann scheme for crystal growth in external flows",
+  "authors": [
+   {
+    "family": "Medvedev",
+    "given": "Dmitry"
+   },
+   {
+    "family": "Kassner",
+    "given": "Klaus"
+   }
+  ],
+  "year": 2005,
+  "container": "Physical Review E",
+  "volume": "72",
+  "issue": "5",
+  "page": "056703",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "steinbach2009conv": {
+  "doi": "10.1016/j.actamat.2009.02.004",
+  "title": "Pattern formation in constrained dendritic growth with solutal buoyancy",
+  "authors": [
+   {
+    "family": "Steinbach",
+    "given": "I."
+   }
+  ],
+  "year": 2009,
+  "container": "Acta Materialia",
+  "volume": "57",
+  "issue": "9",
+  "page": "2640-2645",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "rojas2015": {
+  "doi": "10.1016/j.jcp.2015.05.045",
+  "title": "A phase-field-lattice Boltzmann method for modeling motion and growth of a dendrite for binary alloy solidification in the presence of melt convection",
+  "authors": [
+   {
+    "family": "Rojas",
+    "given": "Roberto"
+   },
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   }
+  ],
+  "year": 2015,
+  "container": "Journal of Computational Physics",
+  "volume": "298",
+  "issue": "",
+  "page": "29-40",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "takaki2017": {
+  "doi": "10.1016/j.jcrysgro.2016.11.099",
+  "title": "Phase-field-lattice Boltzmann studies for dendritic growth with natural convection",
+  "authors": [
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Rojas",
+    "given": "Roberto"
+   },
+   {
+    "family": "Sakane",
+    "given": "Shinji"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Shibuta",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Shimokawabe",
+    "given": "Takashi"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   }
+  ],
+  "year": 2017,
+  "container": "Journal of Crystal Growth",
+  "volume": "474",
+  "issue": "",
+  "page": "146-153",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "sakane2017": {
+  "doi": "10.1016/j.jcrysgro.2016.11.103",
+  "title": "Multi-GPUs parallel computation of dendrite growth in forced convection using the phase-field-lattice Boltzmann model",
+  "authors": [
+   {
+    "family": "Sakane",
+    "given": "Shinji"
+   },
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Rojas",
+    "given": "Roberto"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Shibuta",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Shimokawabe",
+    "given": "Takashi"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   }
+  ],
+  "year": 2017,
+  "container": "Journal of Crystal Growth",
+  "volume": "474",
+  "issue": "",
+  "page": "154-159",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "sakane2018": {
+  "doi": "10.1016/j.jcrysgro.2017.11.029",
+  "title": "Three-dimensional morphologies of inclined equiaxed dendrites growing under forced convection by phase-field-lattice Boltzmann method",
+  "authors": [
+   {
+    "family": "Sakane",
+    "given": "Shinji"
+   },
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Shibuta",
+    "given": "Yasushi"
+   },
+   {
+    "family": "Shimokawabe",
+    "given": "Takashi"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   }
+  ],
+  "year": 2018,
+  "container": "Journal of Crystal Growth",
+  "volume": "483",
+  "issue": "",
+  "page": "147-155",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "provatas1998": {
+  "doi": "10.1103/physrevlett.80.3308",
+  "title": "Efficient Computation of Dendritic Microstructures Using Adaptive Mesh Refinement",
+  "authors": [
+   {
+    "family": "Provatas",
+    "given": "Nikolas"
+   },
+   {
+    "family": "Goldenfeld",
+    "given": "Nigel"
+   },
+   {
+    "family": "Dantzig",
+    "given": "Jonathan"
+   }
+  ],
+  "year": 1998,
+  "container": "Physical Review Letters",
+  "volume": "80",
+  "issue": "15",
+  "page": "3308-3311",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "provatas1999": {
+  "doi": "10.1006/jcph.1998.6122",
+  "title": "Adaptive Mesh Refinement Computation of Solidification Microstructures Using Dynamic Data Structures",
+  "authors": [
+   {
+    "family": "Provatas",
+    "given": "Nikolas"
+   },
+   {
+    "family": "Goldenfeld",
+    "given": "Nigel"
+   },
+   {
+    "family": "Dantzig",
+    "given": "Jonathan"
+   }
+  ],
+  "year": 1999,
+  "container": "Journal of Computational Physics",
+  "volume": "148",
+  "issue": "1",
+  "page": "265-290",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "plapp2000": {
+  "doi": "10.1006/jcph.2000.6634",
+  "title": "Multiscale Finite-Difference-Diffusion-Monte-Carlo Method for Simulating Dendritic Solidification",
+  "authors": [
+   {
+    "family": "Plapp",
+    "given": "Mathis"
+   },
+   {
+    "family": "Karma",
+    "given": "Alain"
+   }
+  ],
+  "year": 2000,
+  "container": "Journal of Computational Physics",
+  "volume": "165",
+  "issue": "2",
+  "page": "592-619",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "george2002": {
+  "doi": "10.1006/jcph.2002.7005",
+  "title": "A Parallel 3D Dendritic Growth Simulator Using the Phase-Field Method",
+  "authors": [
+   {
+    "family": "George",
+    "given": "William L."
+   },
+   {
+    "family": "Warren",
+    "given": "James A."
+   }
+  ],
+  "year": 2002,
+  "container": "Journal of Computational Physics",
+  "volume": "177",
+  "issue": "2",
+  "page": "264-283",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "rosam2008": {
+  "doi": "10.1016/j.actamat.2008.05.029",
+  "title": "An adaptive, fully implicit multigrid phase-field model for the quantitative simulation of non-isothermal binary alloy solidification",
+  "authors": [
+   {
+    "family": "Rosam",
+    "given": "J."
+   },
+   {
+    "family": "Jimack",
+    "given": "P.K."
+   },
+   {
+    "family": "Mullis",
+    "given": "A.M."
+   }
+  ],
+  "year": 2008,
+  "container": "Acta Materialia",
+  "volume": "56",
+  "issue": "17",
+  "page": "4559-4569",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "greenwood2018": {
+  "doi": "10.1016/j.commatsci.2017.09.029",
+  "title": "Quantitative 3D phase field modelling of solidification using next-generation adaptive mesh refinement",
+  "authors": [
+   {
+    "family": "Greenwood",
+    "given": "Michael"
+   },
+   {
+    "family": "Shampur",
+    "given": "K.N."
+   },
+   {
+    "family": "Ofori-Opoku",
+    "given": "Nana"
+   },
+   {
+    "family": "Pinomaa",
+    "given": "Tatu"
+   },
+   {
+    "family": "Wang",
+    "given": "Lei"
+   },
+   {
+    "family": "Gurevich",
+    "given": "Sebastian"
+   },
+   {
+    "family": "Provatas",
+    "given": "Nikolas"
+   }
+  ],
+  "year": 2018,
+  "container": "Computational Materials Science",
+  "volume": "142",
+  "issue": "",
+  "page": "153-171",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "yamanaka2011": {
+  "doi": "10.1016/j.jcrysgro.2010.10.096",
+  "title": "GPU-accelerated phase-field simulation of dendritic solidification in a binary alloy",
+  "authors": [
+   {
+    "family": "Yamanaka",
+    "given": "Akinori"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   },
+   {
+    "family": "Ogawa",
+    "given": "Satoi"
+   },
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   }
+  ],
+  "year": 2011,
+  "container": "Journal of Crystal Growth",
+  "volume": "318",
+  "issue": "1",
+  "page": "40-45",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "shimokawabe2011": {
+  "doi": "10.1145/2063384.2063388",
+  "title": "Peta-scale phase-field simulation for dendritic solidification on the TSUBAME 2.0 supercomputer",
+  "authors": [
+   {
+    "family": "Shimokawabe",
+    "given": "Takashi"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   },
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Endo",
+    "given": "Toshio"
+   },
+   {
+    "family": "Yamanaka",
+    "given": "Akinori"
+   },
+   {
+    "family": "Maruyama",
+    "given": "Naoya"
+   },
+   {
+    "family": "Nukada",
+    "given": "Akira"
+   },
+   {
+    "family": "Matsuoka",
+    "given": "Satoshi"
+   }
+  ],
+  "year": 2011,
+  "container": "Proceedings of 2011 International Conference for High Performance Computing, Networking, Storage and Analysis",
+  "volume": "",
+  "issue": "",
+  "page": "1-11",
+  "type": "proceedings-article",
+  "publisher": "ACM",
+  "score": 1.0
+ },
+ "takaki2013": {
+  "doi": "10.1016/j.jcrysgro.2013.07.028",
+  "title": "Unexpected selection of growing dendrites by very-large-scale phase-field simulation",
+  "authors": [
+   {
+    "family": "Takaki",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "Shimokawabe",
+    "given": "Takashi"
+   },
+   {
+    "family": "Ohno",
+    "given": "Munekazu"
+   },
+   {
+    "family": "Yamanaka",
+    "given": "Akinori"
+   },
+   {
+    "family": "Aoki",
+    "given": "Takayuki"
+   }
+  ],
+  "year": 2013,
+  "container": "Journal of Crystal Growth",
+  "volume": "382",
+  "issue": "",
+  "page": "21-25",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "bauer2015": {
+  "doi": "10.1145/2807591.2807662",
+  "title": "Massively parallel phase-field simulations for ternary eutectic directional solidification",
+  "authors": [
+   {
+    "family": "Bauer",
+    "given": "Martin"
+   },
+   {
+    "family": "Hötzer",
+    "given": "Johannes"
+   },
+   {
+    "family": "Jainta",
+    "given": "Marcus"
+   },
+   {
+    "family": "Steinmetz",
+    "given": "Philipp"
+   },
+   {
+    "family": "Berghoff",
+    "given": "Marco"
+   },
+   {
+    "family": "Schornbaum",
+    "given": "Florian"
+   },
+   {
+    "family": "Godenschwager",
+    "given": "Christian"
+   },
+   {
+    "family": "Köstler",
+    "given": "Harald"
+   },
+   {
+    "family": "Nestler",
+    "given": "Britta"
+   },
+   {
+    "family": "Rüde",
+    "given": "Ulrich"
+   }
+  ],
+  "year": 2015,
+  "container": "Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+  "volume": "",
+  "issue": "",
+  "page": "1-12",
+  "type": "proceedings-article",
+  "publisher": "ACM",
+  "score": 1.0
+ },
+ "hotzer2018": {
+  "doi": "10.1016/j.jocs.2018.02.011",
+  "title": "The parallel multi-physics phase-field framework Pace3D",
+  "authors": [
+   {
+    "family": "Hötzer",
+    "given": "J."
+   },
+   {
+    "family": "Reiter",
+    "given": "A."
+   },
+   {
+    "family": "Hierl",
+    "given": "H."
+   },
+   {
+    "family": "Steinmetz",
+    "given": "P."
+   },
+   {
+    "family": "Selzer",
+    "given": "M."
+   },
+   {
+    "family": "Nestler",
+    "given": "Britta"
+   }
+  ],
+  "year": 2018,
+  "container": "Journal of Computational Science",
+  "volume": "26",
+  "issue": "",
+  "page": "1-12",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "dagum1998": {
+  "doi": "10.1109/99.660313",
+  "title": "OpenMP: an industry standard API for shared-memory programming",
+  "authors": [
+   {
+    "family": "Dagum",
+    "given": "L."
+   },
+   {
+    "family": "Menon",
+    "given": "R."
+   }
+  ],
+  "year": 1998,
+  "container": "IEEE Computational Science and Engineering",
+  "volume": "5",
+  "issue": "1",
+  "page": "46-55",
+  "type": "journal-article",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "score": 1.0
+ },
+ "williams2009": {
+  "doi": "10.1145/1498765.1498785",
+  "title": "Roofline",
+  "authors": [
+   {
+    "family": "Williams",
+    "given": "Samuel"
+   },
+   {
+    "family": "Waterman",
+    "given": "Andrew"
+   },
+   {
+    "family": "Patterson",
+    "given": "David"
+   }
+  ],
+  "year": 2009,
+  "container": "Communications of the ACM",
+  "volume": "52",
+  "issue": "4",
+  "page": "65-76",
+  "type": "journal-article",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "score": 1.0
+ },
+ "salmon2011": {
+  "doi": "10.1145/2063384.2063405",
+  "title": "Parallel random numbers",
+  "authors": [
+   {
+    "family": "Salmon",
+    "given": "John K."
+   },
+   {
+    "family": "Moraes",
+    "given": "Mark A."
+   },
+   {
+    "family": "Dror",
+    "given": "Ron O."
+   },
+   {
+    "family": "Shaw",
+    "given": "David E."
+   }
+  ],
+  "year": 2011,
+  "container": "Proceedings of 2011 International Conference for High Performance Computing, Networking, Storage and Analysis",
+  "volume": "",
+  "issue": "",
+  "page": "1-12",
+  "type": "proceedings-article",
+  "publisher": "ACM",
+  "score": 1.0
+ },
+ "chorin1968": {
+  "doi": "10.1090/s0025-5718-1968-0242392-2",
+  "title": "Numerical solution of the Navier-Stokes equations",
+  "authors": [
+   {
+    "family": "Chorin",
+    "given": "Alexandre Joel"
+   }
+  ],
+  "year": 1968,
+  "container": "Mathematics of Computation",
+  "volume": "22",
+  "issue": "104",
+  "page": "745-762",
+  "type": "journal-article",
+  "publisher": "American Mathematical Society (AMS)",
+  "score": 1.0
+ },
+ "keller2017": {
+  "doi": "10.1016/j.actamat.2017.05.003",
+  "title": "Application of finite element, phase-field, and CALPHAD-based methods to additive manufacturing of Ni-based superalloys",
+  "authors": [
+   {
+    "family": "Keller",
+    "given": "Trevor"
+   },
+   {
+    "family": "Lindwall",
+    "given": "Greta"
+   },
+   {
+    "family": "Ghosh",
+    "given": "Supriyo"
+   },
+   {
+    "family": "Ma",
+    "given": "Li"
+   },
+   {
+    "family": "Lane",
+    "given": "Brandon M."
+   },
+   {
+    "family": "Zhang",
+    "given": "Fan"
+   },
+   {
+    "family": "Kattner",
+    "given": "Ursula R."
+   },
+   {
+    "family": "Lass",
+    "given": "Eric A."
+   },
+   {
+    "family": "Heigel",
+    "given": "Jarred C."
+   },
+   {
+    "family": "Idell",
+    "given": "Yaakov"
+   },
+   {
+    "family": "Williams",
+    "given": "Maureen E."
+   },
+   {
+    "family": "Allen",
+    "given": "Andrew J."
+   },
+   {
+    "family": "Guyer",
+    "given": "Jonathan E."
+   },
+   {
+    "family": "Levine",
+    "given": "Lyle E."
+   }
+  ],
+  "year": 2017,
+  "container": "Acta Materialia",
+  "volume": "139",
+  "issue": "",
+  "page": "244-253",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "ghosh2017": {
+  "doi": "10.1088/1361-651x/aa7369",
+  "title": "On the primary spacing and microsegregation of cellular dendrites in laser deposited Ni–Nb alloys",
+  "authors": [
+   {
+    "family": "Ghosh",
+    "given": "Supriyo"
+   },
+   {
+    "family": "Ma",
+    "given": "Li"
+   },
+   {
+    "family": "Ofori-Opoku",
+    "given": "Nana"
+   },
+   {
+    "family": "Guyer",
+    "given": "Jonathan E"
+   }
+  ],
+  "year": 2017,
+  "container": "Modelling and Simulation in Materials Science and Engineering",
+  "volume": "25",
+  "issue": "6",
+  "page": "065002",
+  "type": "journal-article",
+  "publisher": "IOP Publishing",
+  "score": 0.91
+ },
+ "pinomaa2020": {
+  "doi": "10.1557/mrs.2020.274",
+  "title": "Solute trapping in rapid solidification",
+  "authors": [
+   {
+    "family": "Pinomaa",
+    "given": "Tatu"
+   },
+   {
+    "family": "Laukkanen",
+    "given": "Anssi"
+   },
+   {
+    "family": "Provatas",
+    "given": "Nikolas"
+   }
+  ],
+  "year": 2020,
+  "container": "MRS Bulletin",
+  "volume": "45",
+  "issue": "11",
+  "page": "910-915",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "ali2005": {
+  "doi": "10.1016/j.ijheatmasstransfer.2005.02.003",
+  "title": "Relativistic heat conduction",
+  "authors": [
+   {
+    "family": "Ali",
+    "given": "Y.M."
+   },
+   {
+    "family": "Zhang",
+    "given": "L.C."
+   }
+  ],
+  "year": 2005,
+  "container": "International Journal of Heat and Mass Transfer",
+  "volume": "48",
+  "issue": "12",
+  "page": "2397-2406",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "bezerra2020": {
+  "doi": "10.1590/1980-5373-mr-2020-0198",
+  "title": "Application of a Phase Field Model to Multicomponent Al-Cu-Si alloys",
+  "authors": [
+   {
+    "family": "Bezerra",
+    "given": "Bruna Norat"
+   },
+   {
+    "family": "Ferreira",
+    "given": "Diego José Sacramento"
+   },
+   {
+    "family": "Ferreira",
+    "given": "Alexandre Furtado"
+   },
+   {
+    "family": "Garcia",
+    "given": "Amauri"
+   },
+   {
+    "family": "Ferreira",
+    "given": "Ivaldo Leão"
+   }
+  ],
+  "year": 2020,
+  "container": "Materials Research",
+  "volume": "23",
+  "issue": "4",
+  "page": "e20200198",
+  "type": "journal-article",
+  "publisher": "FapUNIFESP (SciELO)",
+  "score": 1.0
+ },
+ "ferreira2011": {
+  "doi": "10.1590/s1678-58782011000200002",
+  "title": "Numerical simulation of the solidification of pure melt by a phase-field model using an adaptive computation domain",
+  "authors": [
+   {
+    "family": "Ferreira",
+    "given": "Alexandre Furtado"
+   },
+   {
+    "family": "Ferreira",
+    "given": "Leonardo de Olivé"
+   },
+   {
+    "family": "Assis",
+    "given": "Abner da Costa"
+   }
+  ],
+  "year": 2011,
+  "container": "Journal of the Brazilian Society of Mechanical Sciences and Engineering",
+  "volume": "33",
+  "issue": "2",
+  "page": "125-130",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "ferreira2006": {
+  "doi": "10.1590/s1516-14392006000400002",
+  "title": "Simulation of the solidification of pure nickel via the phase-field method",
+  "authors": [
+   {
+    "family": "Ferreira",
+    "given": "Alexandre Furtado"
+   },
+   {
+    "family": "Silva",
+    "given": "Alexandre José da"
+   },
+   {
+    "family": "Castro",
+    "given": "José Adilson de"
+   }
+  ],
+  "year": 2006,
+  "container": "Materials Research",
+  "volume": "9",
+  "issue": "4",
+  "page": "349-356",
+  "type": "journal-article",
+  "publisher": "FapUNIFESP (SciELO)",
+  "score": 1.0
+ },
+ "suzuki2002": {
+  "doi": "10.1016/s0022-0248(01)01891-7",
+  "title": "Phase-field model of dendritic growth",
+  "authors": [
+   {
+    "family": "Suzuki",
+    "given": "Toshio"
+   },
+   {
+    "family": "Ode",
+    "given": "Machiko"
+   },
+   {
+    "family": "Kim",
+    "given": "Seong Gyoon"
+   },
+   {
+    "family": "Kim",
+    "given": "Won Tae"
+   }
+  ],
+  "year": 2002,
+  "container": "Journal of Crystal Growth",
+  "volume": "237-239",
+  "issue": "",
+  "page": "125-131",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "elder2002": {
+  "doi": "10.1103/physrevlett.88.245701",
+  "title": "Modeling Elasticity in Crystal Growth",
+  "authors": [
+   {
+    "family": "Elder",
+    "given": "K. R."
+   },
+   {
+    "family": "Katakowski",
+    "given": "Mark"
+   },
+   {
+    "family": "Haataja",
+    "given": "Mikko"
+   },
+   {
+    "family": "Grant",
+    "given": "Martin"
+   }
+  ],
+  "year": 2002,
+  "container": "Physical Review Letters",
+  "volume": "88",
+  "issue": "24",
+  "page": "245701",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "wang2015": {
+  "doi": "10.1016/j.coche.2014.09.004",
+  "title": "Thermodynamic principles for phase-field modeling of alloy solidification",
+  "authors": [
+   {
+    "family": "Wang",
+    "given": "Haifeng"
+   },
+   {
+    "family": "Zhang",
+    "given": "Xiao"
+   },
+   {
+    "family": "Lai",
+    "given": "Cun"
+   },
+   {
+    "family": "Kuang",
+    "given": "Wangwang"
+   },
+   {
+    "family": "Liu",
+    "given": "Feng"
+   }
+  ],
+  "year": 2015,
+  "container": "Current Opinion in Chemical Engineering",
+  "volume": "7",
+  "issue": "",
+  "page": "6-15",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ }
+}

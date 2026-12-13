@@ -56,6 +56,11 @@ if (ios_en /= 0) then
   read (linha_en,*,iostat=ios_en) energia
   if (ios_en /= 0) energia = 0
 end if
+! casoE: linha opcional seguinte = tipo de ruido (0 = media positiva, original; 1 = media zero)
+read (1,'(A)',iostat=ios_en) linha_en
+if (ios_en /= 0) linha_en = '0'
+read (linha_en,*,iostat=ios_en) ruido_tipo
+if (ios_en /= 0) ruido_tipo = 0
 
 
 close (unit=1)
@@ -96,6 +101,7 @@ write(*,"('ajuste',F12.3,' -')")ajuste
 write(*,"('stoptime',F12.3,' s')")stoptime
 write(*,"('WriteFileD_timeCounter',I4,' -')")WriteFileD_timeCounter
 if (energia == 2) write(*,"('Energia: onda (relativistica), tau = ',ES10.3,' s')") tau_T
+if (ruido_tipo == 1) write(*,"('Ruido da fase: media zero')")
 if (energia >= 1) write(*,"('Energia: balanco global, L/cp = ',F8.2,' K (cp liquido), extracao = 19,84 K/s')") delta_H/Cp_l
 
 write(*,"(/,'### Fim Leitura de Entrada de Dados ###',/)")

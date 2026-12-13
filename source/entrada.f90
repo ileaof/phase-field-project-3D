@@ -125,6 +125,11 @@ end if
 if (ternario /= 1) then
   periodico = 0 ; topo_nominal = 0
 end if
+! Linha opcional 47: fator do passo da fase (ausente = 1).
+read (1,'(A)',iostat=ios_tp) linha44
+if (ios_tp /= 0) linha44 = '1'
+read (linha44,*,iostat=ios_tp) fator_fase
+if (ios_tp /= 0 .or. fator_fase <= 0.d0) fator_fase = 1.d0
 
 
 close (unit=1)
@@ -221,6 +226,10 @@ write(*,"(/,'### Fim Leitura de Entrada de Dados ###',/)")
     else
         AAA = AAA*sqrt(DELTA_T/((DX*DX)/(5.d0*D_LIQ)))
         write(*,"('AAA efetivo (escalado com sqrt(dt)) = ',F10.5)") AAA
+    end if
+    if (fator_fase /= 1.d0) then
+        AAA = AAA*sqrt(fator_fase)
+        write(*,"('Fator do passo da fase = ',F6.3,'  (AAA x sqrt = ',F10.5,')')") fator_fase, AAA
     end if
     write(*,"('h(phi) quintico = ',I0,'   tipo de ruido = ',I0)") h_quintico, ruido_tipo
     if (periodico == 1) write(*,"('Contorno: periodico em x e y (periodo nx-4, ny-4)')")

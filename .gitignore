@@ -33,3 +33,7 @@ performance_log.txt
 .DS_Store
 Thumbs.db
 output_run_anterior/
+
+# Python cache
+__pycache__/
+*.pyc

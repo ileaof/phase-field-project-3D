@@ -133,7 +133,7 @@ else
 !$omp parallel default(none) &
 !$omp shared(phase_field_old,phase_field_new,conc_soluto_old,DPP) &
 !$omp shared(nx,ny,nz,dx,dy,dz,E0,DELTA_EPSLON,DELTA_T,M0,w0,Tm,Me,Vm,R,Ke,AAA,TP,it) &
-!$omp shared(h_quintico,ruido_tipo) &
+!$omp shared(h_quintico,ruido_tipo,fator_fase) &
 !$omp shared(Cs_eq,Cl_eq) &
 !$omp shared(ternario,conc2_old,dS_v,G_z) &
 !$omp private(i,j,k) &

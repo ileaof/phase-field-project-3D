@@ -107,7 +107,7 @@ Arquivos novos em `source/`:
 
 Para copiar do WSL: `bash ~/pf_ter/copia.sh <runs…>`.
 
-### Correções de contorno (21/11/2026, ramo `energia`, ainda sem commit)
+### Correções de contorno (21/11/2026, ramo `energia`, commit 84f9b3e)
 
 Linha opcional 46 do `entrada.dat`: `periodico topo_nominal` (só no ternário; ausente = `0 0`, comportamento antigo, bit a bit).
 - **`periodico = 1`:** fase e solutos periódicos em x e y. O interior é 3..n−2 nos dois campos (período n−4); na concentração, as células 2 e n−1 viram fantasmas. O fluxo entre n−2 e n−1 é o mesmo que entre 2 e 3, então o soluto se conserva. Em z continuam as paredes espelhadas.

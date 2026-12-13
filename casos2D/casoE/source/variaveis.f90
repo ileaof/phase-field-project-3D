@@ -22,6 +22,8 @@ character(len=38) ::             text3
 ! casoE: equacao da energia por balanco global (linha opcional apos a de escrita):
 ! energia = 1 -> T uniforme, cp dT/dt = -cp*19,84 K/s + L d<h>/dt
 integer ::                       energia = 0
+! casoE: ruido da fase, linha opcional apos a da energia: 0 = media positiva (original), 1 = media zero
+integer ::                       ruido_tipo = 0
 double precision ::              hm_ant = 0.d0, hm_novo, cp_m
 ! energia = 2: onda relativistica no balanco global, tau_T T'' + T' = -19,84 + (L/cp) d<h>/dt
 double precision ::              tau_T = 0.d0, dTdt_en = 0.d0, F_en, e_en
