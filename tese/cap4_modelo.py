@@ -5,6 +5,8 @@ from pathlib import Path
 FT = Path(r"C:\Users\ileao\pf_resultados\figuras_tese")
 
 
+from cap_teoria import mod_md
+
 def cap4(d):
     d.capitulo("Modelo numérico", "modelo")
     d.p("Este capítulo apresenta o modelo de campo de fases resolvido na tese. A Seção {sec:hip} lista as hipóteses e o "
@@ -250,10 +252,15 @@ def cap4(d):
     d.p("Para a solidificação direcional, a temperatura é imposta como um campo congelado que se desloca com a "
         "velocidade da isoterma V:")
     d.eq(r"T(z,t)=T_{0}+G\left(z+z_{\mathrm{off}}-V\,t\right)", "Tdir")
-    d.p("em que G é o gradiente térmico e z_{off} o deslocamento acumulado do referencial. A cada 100 passos, o código "
-        "localiza a linha mais alta com φ > 0,5; se ela passar de 60 % da altura do domínio, os campos são deslocados "
-        "para baixo até deixá-la em 40 %, o topo recebe líquido (φ = 0, c = c_{0}) e z_{off} é acumulado. No 3D, o "
-        "mesmo deslocamento é feito em reinícios encadeados.")
+    d.p("em que G é o gradiente térmico e z_{off} o deslocamento acumulado do referencial. No código binário, a cada "
+        "100 passos localiza-se a linha mais alta com φ > 0,5; se ela passar de 60 % da altura do domínio, os campos "
+        "(e, com escoamento, as velocidades e as pressões) são deslocados para baixo até deixá-la em 40 %, o topo "
+        "recebe líquido (φ = 0, c = c_{0}) e z_{off} é acumulado. No código ternário e no 3D não há deslocamento "
+        "durante a execução: a temperatura é T = T_{0} − GVt + Gz, e o referencial avança em reinícios encadeados, nos "
+        "quais as linhas da base são descartadas, o topo recebe líquido com a composição da última linha (ou a "
+        "nominal, c_{i} = c_{i}^{0}) e T_{0} é corrigido de GΔz. Na reprodução dos lingotes posição a posição não se "
+        "usa referencial móvel: a etapa de crescimento tem altura suficiente para a ponta, e a etapa de resfriamento "
+        "recorta uma fatia da zona pastosa.")
     d.subsecao("Balanço global de energia e forma relativística")
     d.p("Como o número de Lewis α/D_{l} é da ordem de 10^{4} e o comprimento térmico α/V (~16 mm) é muito maior que o "
         "domínio (~0,1 mm), a temperatura é praticamente uniforme no domínio. A energia entra, por isso, como um "
@@ -319,6 +326,8 @@ def cap4(d):
         "grão num quadrado de meia-largura r_{0} + 6W — restrição cuja consequência é discutida no Capítulo {cap:res}.")
 
     # ------------------------------------------------------------------ 4.6
+    mod_md(d)   # acoplamento DM -> tensor do campo termico -> SDAS (cap_teoria.py)
+
     d.secao("Verificação da implementação", "verif")
     d.p("A implementação foi verificada antes de qualquer comparação física, com os testes da Tabela {tab:verif}.")
     d.tab(["Teste", "Critério", "Resultado"],

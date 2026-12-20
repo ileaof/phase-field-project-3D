@@ -11,6 +11,7 @@ from cap_outros import pretextuais, cap1, cap3, cap6, referencias, apendice
 from cap2_revisao import cap2
 from cap4_modelo import cap4
 from cap5_resultados import cap5
+from cap_teoria import apendice_b
 
 OUTD = Path(r"C:\Users\ileao\pf_resultados\tese"); OUTD.mkdir(exist_ok=True)
 OUT = OUTD / "Tese_Walter_PhaseField_2D_3D.docx"
@@ -23,6 +24,7 @@ def monta(d):
         c(d)
     referencias(d)
     apendice(d)
+    apendice_b(d)
     return sec
 
 

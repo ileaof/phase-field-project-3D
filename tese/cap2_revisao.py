@@ -2,6 +2,8 @@
 """Capitulo II - Revisao bibliografica (campo de fases aplicado a solidificacao). Todas as referencias citadas
 estao em refs_verificadas.json (confirmadas no Crossref)."""
 
+from cap_teoria import rev_tne, rev_md
+
 
 def cap2(d):
     d.capitulo("Revisão bibliográfica", "rev")
@@ -262,6 +264,10 @@ def cap2(d):
         "fases [@elder2002] incorpora elasticidade e defeitos, ao custo de resolver a periodicidade da rede.")
 
     # ------------------------------------------------------------------ 2.10
+    # ------------------------------------------------------------------ teoria fora do equilibrio e DM (cap_teoria.py)
+    rev_tne(d)
+    rev_md(d)
+
     d.secao("Síntese da revisão e posicionamento da tese", "rev_sint")
     d.p("A Tabela {tab:lacunas} resume as lacunas identificadas e a forma como esta tese as trata.")
     d.tab(["Tema", "Estado da literatura", "Lacuna", "Contribuição desta tese"],
@@ -280,7 +286,15 @@ def cap2(d):
            ["Desempenho", "Ganhos em GPU de centro de dados", "Medição em hardware de consumo",
             "Mesmo fonte em CPU e GPU, bit a bit; FP64 × precisão mista"],
            ["Convecção e grãos", "Dendritas isoladas em escoamento imposto",
-            "Célula direcional horizontal e grãos livres", "Stokes–Brinkman acoplado e grãos livres em 2D"]],
+            "Célula direcional horizontal e grãos livres", "Stokes–Brinkman acoplado e grãos livres em 2D"],
+           ["Espaçamento dendrítico secundário", "Correlações empíricas λ_{2} = A t_{SL}^{n} e modelos analíticos "
+            "de engrossamento (RB, MRB)", "Campo de fases alimentado pelas condições térmicas medidas em cada posição "
+            "do lingote", "Reprodução posição a posição (5–90 mm) de λ_{2} nas ligas Al–3Cu–5Nb–0,1Fe e "
+            "Al–0,8Si–0,6Mg–0,2Fe, com G, V_{L} e t_{SL} experimentais"],
+           ["Escalas atomística e mesoscópica", "Propriedades da interface obtidas por dinâmica molecular e usadas "
+            "isoladamente", "Ligação entre a dinâmica molecular, o tensor do campo térmico e o espaçamento",
+            "Γ_{ef} autoconsistente a partir da dinâmica molecular, confrontado com o experimento e com o campo de "
+            "fases (Seção {sec:mod_md})"]],
           [2.6, 4.2, 4.4, 4.8], "Lacunas identificadas na literatura e contribuição pretendida.", "lacunas")
     d.p("Como modelo conceitual, a tese parte de um modelo de campo de fases WBM–KKS em 2D, já usado pelo grupo, e "
         "pergunta o que muda quando o mesmo modelo é resolvido em 3D, em que condições o 2D pode substituir o 3D e "

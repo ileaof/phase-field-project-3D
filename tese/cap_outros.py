@@ -79,7 +79,7 @@ def pretextuais(d):
         "frente plana e se separam na fase colunar, com o 3D ~1,6 vez mais rápido; acima de ~4 K de super-resfriamento "
         "local o modelo forma um estado pastoso espúrio, que, nas ligas Al–6Cu–xSi, desaparece ao reduzir a largura "
         "da interface de 0,6 para 0,3 µm, revelando braços secundários mais numerosos e irregulares com o aumento do "
-        "Si, tendência que a convecção natural e forçada não altera; um fechamento eutético homogeneizado reproduz a fração de eutético do cálculo de Scheil (0,28 × 0,30 com 3 %p Si). O balanço global de energia, a convecção termossolutal "
+        "Si, tendência que a convecção natural e forçada não altera; um fechamento eutético homogeneizado reproduz a fração de eutético do cálculo de Scheil (0,28 × 0,30 com 3 %p Si). No lingote direcional de Al–3Cu–5Nb–0,1Fe, o 2D reproduz o espaçamento dendrítico secundário de 5 a 90 mm com desvio médio de 8,5 %, e o ajuste λ_{2} = 8,12 t_{SL}^{0,353} µm coincide com a previsão do modelo MRB com Γ da dinâmica molecular. O balanço global de energia, a convecção termossolutal "
         "(Stokes–Brinkman) e grãos equiaxiais livres foram acrescentados ao 2D, acelerado 8,8 vezes em GPU com "
         "precisão mista. Conclui-se que o 2D substitui o 3D para frente plana, camada de soluto e início da "
         "instabilidade, mas não para a cinética de pontas colunares, que exige o 3D ou calibração.", recuo=False, esp=1.0)
@@ -101,7 +101,7 @@ def pretextuais(d):
         "with partition coefficients and liquidus from CALPHAD, 2D and 3D coincide for the planar front and separate in "
         "the columnar stage, the 3D tip being about 1.6 times faster; above ~4 K of local undercooling the model forms "
         "a spurious mushy state, which in Al–6Cu–xSi alloys disappears when the interface width is halved from 0.6 to "
-        "0.3 µm, revealing secondary arms that become more numerous and irregular as Si increases, a trend unaffected by natural or forced convection; a homogenized eutectic closure reproduces the Scheil eutectic fraction (0.28 vs 0.30 with 3 wt% Si). A global energy balance, thermosolutal convection (Stokes–Brinkman) and free-moving "
+        "0.3 µm, revealing secondary arms that become more numerous and irregular as Si increases, a trend unaffected by natural or forced convection; a homogenized eutectic closure reproduces the Scheil eutectic fraction (0.28 vs 0.30 with 3 wt% Si). In the directionally solidified Al–3Cu–5Nb–0.1Fe ingot, the 2D model reproduces the secondary dendrite arm spacing from 5 to 90 mm with a mean deviation of 8.5 %, and its fit, λ_{2} = 8.12 t_{SL}^{0.353} µm, matches the prediction of the MRB model with the molecular-dynamics Γ. A global energy balance, thermosolutal convection (Stokes–Brinkman) and free-moving "
         "equiaxed grains were added to the 2D code, which was accelerated 8.8 times on a GPU with mixed precision. The "
         "2D model can replace the 3D one for the planar front, the solute layer and the onset of instability, but not "
         "for columnar tip kinetics, which require 3D simulation or calibration.", recuo=False, esp=1.0)
@@ -200,7 +200,11 @@ def cap1(d):
                            "estender o modelo para a liga não diluída Al–3Cu–5Nb com dados CALPHAD e repetir a "
                            "comparação 2D × 3D;",
                            "acrescentar balanço de energia, convecção termossolutal e grãos livres ao modelo 2D;",
-                           "medir o desempenho em série, em CPU multinúcleo e em GPU e identificar o fator limitante."], 1):
+                           "medir o desempenho em série, em CPU multinúcleo e em GPU e identificar o fator limitante;",
+                           "reproduzir, posição a posição, o espaçamento dendrítico secundário medido nos lingotes "
+                           "direcionais das ligas Al–3Cu–5Nb–0,1Fe e Al–0,8Si–0,6Mg–0,2Fe, com G, V_{L} e t_{SL} "
+                           "experimentais, e confrontá-lo com o modelo MRB e com a previsão a partir da dinâmica "
+                           "molecular."], 1):
         d.item(t, f"({i}) ")
     d.secao("Hipóteses")
     for t in ["H1: escrita com as componentes da normal, a anisotropia 3D reduz-se exatamente à forma angular 2D, e o "
@@ -212,10 +216,12 @@ def cap1(d):
         d.item(t)
     d.secao("Delimitação, contribuições e organização")
     d.p("A tese trata da solidificação em escala microscópica (domínios de até algumas centenas de micrômetros e tempos "
-        "de até ~1 s) das ligas Al–1,96 %mol Cu e Al–3 %p Cu–5 %p Nb, com temperatura imposta ou balanço global de "
-        "energia, em computador de mesa. As contribuições esperadas são: a extensão 2D → 3D documentada e verificada; "
-        "a comparação 2D × 3D quantificada nas duas ligas; a auditoria do modelo de partida; e as medições de "
-        "desempenho em hardware de consumo. O Capítulo {cap:rev} revisa a literatura; o Capítulo {cap:met} descreve os "
+        "de até ~1 s; na reprodução dos lingotes, até o fim do tempo local de solidificação, ~250 s) das ligas "
+        "Al–1,96 %mol Cu, Al–3 %p Cu–5 %p Nb, Al–6 %p Cu–x %p Si e Al–0,8 %p Si–0,6 %p Mg, com temperatura imposta ou "
+        "balanço global de energia, em computador de mesa. As contribuições esperadas são: a extensão 2D → 3D "
+        "documentada e verificada; a comparação 2D × 3D quantificada nas duas ligas; a auditoria do modelo de "
+        "partida; as medições de desempenho em hardware de consumo; e a reprodução, posição a posição, do "
+        "espaçamento dendrítico secundário de lingotes direcionais. O Capítulo {cap:rev} revisa a literatura; o Capítulo {cap:met} descreve os "
         "materiais e métodos computacionais; o Capítulo {cap:modelo} apresenta o modelo numérico 2D e a sua extensão "
         "para 3D; o Capítulo {cap:res} apresenta e discute os resultados; e o Capítulo {cap:conc} conclui.")
 
@@ -246,7 +252,12 @@ def cap3(d):
            ["Al–3Cu–5Nb (ternária)", "x_{Cu} = 0,013447; x_{Nb} = 0,015329",
             "CALPHAD (TCMP2): T_{L}(x_{0}) = 936,58 K; k_{Cu} = 0,120; k_{Nb} = 2,19", "2D e 3D"],
            ["Al–6Cu–xSi (ternária, x = 1, 2, 3 %p)", "x_{Cu} ≈ 0,0264; x_{Si} = 0,0100–0,0299",
-            "CALPHAD (pycalphad, Hallstedt 2015): T_{L} = 911,1–897,6 K; k_{Cu} ≈ 0,11; k_{Si} ≈ 0,11", "2D"]],
+            "CALPHAD (pycalphad, Hallstedt 2015): T_{L} = 911,1–897,6 K; k_{Cu} ≈ 0,11; k_{Si} ≈ 0,11", "2D"],
+           ["Al–3Cu–5Nb–0,1Fe (lingote direcional; Fe desprezado)", "x_{Cu} = 0,013447; x_{Nb} = 0,015329",
+            "CALPHAD (TCMP2), como acima, mais fechamento eutético pela liquidus do θ (Al–Cu)", "2D (GPU)"],
+           ["Al–0,8Si–0,6Mg–0,2Fe (lingote direcional; Fe desprezado)", "x_{Si} = 0,007683; x_{Mg} = 0,006658",
+            "CALPHAD (pycalphad): T_{L}(x_{0}) = 925,81 K; k_{Si} = 0,099; k_{Mg} = 0,31; fechamento eutético pelas "
+            "liquidus do Si e do Mg_{2}Si", "2D (GPU)"]],
           [3.2, 4.0, 6.4, 2.4], "Ligas simuladas.")
     d.secao("Matriz de casos simulados")
     d.tab(["Grupo", "Casos", "Malha", "Condição", "Objetivo"],
@@ -262,7 +273,11 @@ def cap3(d):
            ["Al–6Cu–xSi", "x = 1, 2, 3; λ = 0,6 e 0,3 µm; sem escoamento, natural e tampa", "600 × 1000",
             "G = 10^{6} K/m; V = 0,5–2 mm/s", "(4), (5)"],
            ["Al–6Cu–xSi com eutético", "x = 1, 2, 3; sem escoamento, natural e tampa; GPU", "1200 × 1800",
-            "G = 10^{6} K/m; V = 1 mm/s; até 115 ms", "(4), (5), (6)"]],
+            "G = 10^{6} K/m; V = 1 mm/s; até 115 ms", "(4), (5), (6)"],
+           ["Reprodução dos lingotes", "Al–3Cu–5Nb–0,1Fe e Al–0,8Si–0,6Mg–0,2Fe; P = 5–90 mm (8 posições por liga); "
+            "etapa 1 (crescimento) e etapa 2 (resfriamento até o fim do eutético); posições de 30–90 mm do Nb "
+            "refeitas com janela maior", "etapa 1: até 1500 × 1600 (dx 0,15–0,2 µm); etapa 2: malha engrossada até "
+            "0,75–2 µm", "G, V_{L} e t_{SL} experimentais de cada posição", "(7)"]],
           [2.6, 4.6, 3.6, 3.4, 1.8], "Casos simulados e objetivos específicos atendidos (numeração do Capítulo I).", "matriz")
     d.secao("Grandezas medidas")
     for t in ["altura da ponta: maior altura com φ ≥ 0,5; altura média: média, nas colunas, da altura da frente φ = 0,5;",
@@ -271,6 +286,8 @@ def cap3(d):
               "espaçamento primário: número de máximos locais da frente (máximo numa parede espelho conta 1/2);",
               "indicador de estado pastoso: fração das células com φ > 0,5 que não chegam a φ = 0,9;",
               "composições: Cu e Nb no líquido à frente da ponta e no líquido interdendrítico, em %mol;",
+              "espaçamento dendrítico secundário λ_{2}: mediana dos espaçamentos entre picos de Cu consecutivos ao longo das "
+              "colunas paralelas aos troncos, no fim da etapa 2 (Seção {sec:r_ling});",
               "desempenho: tempo de parede por passo e nanossegundos por célula e passo, sem gravação de saída."]:
         d.item(t)
     d.secao("Reprodutibilidade, incerteza e tratamento dos dados")
@@ -315,7 +332,14 @@ def cap6(d):
                "obtido é limitado pela folga mínima da semente no código."),
               ("(6) ", "No hardware de consumo, o núcleo da fase é limitado pela aritmética em precisão dupla; a CPU "
                "multinúcleo supera a GPU nas malhas grandes, e a precisão mista na fase acelera o 2D 8,8 vezes sem "
-               "alterar os resultados.")]:
+               "alterar os resultados."),
+              ("(7) ", "Na liga Al–3Cu–5Nb–0,1Fe, o espaçamento dendrítico secundário simulado acompanha o experimental "
+               "nas oito posições do lingote, de 5 a 90 mm (t_{SL} de 20 a 254 s), com desvio médio de 8,5 %: de 5 a 30 mm "
+               "dentro da dispersão experimental e, de 50 a 90 mm, 10–18 % abaixo. O ajuste λ_{2} = 8,12 t_{SL}^{0,353} µm "
+               "coincide com a previsão independente do modelo MRB com Γ da dinâmica molecular (7,61 t_{SL}^{0,358} µm). "
+               "Nos t_{SL} longos foi preciso dividir o resfriamento em trechos com reinício, por uma instabilidade do "
+               "esquema ternário com malha grossa ainda não corrigida "
+               f"{N}: completar com a liga Al–0,8Si–0,6Mg–0,2Fe].")]:
         d.item(t[1], t[0])
     d.p("Em síntese, o código 2D substitui o 3D para a frente plana, a camada de soluto, o início da instabilidade e o "
         "balanço de energia, mas não para a cinética das pontas colunares, que exige simulação 3D ou calibração. As "

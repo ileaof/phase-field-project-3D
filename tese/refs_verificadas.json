@@ -3658,5 +3658,1349 @@
   "type": "journal-article",
   "publisher": "Elsevier BV",
   "score": 1.0
+ },
+ "wheeler1996": {
+  "doi": "10.6028/nist.ir.5523",
+  "title": "Phase-field model for solidification of a eutectic alloy",
+  "authors": [
+   {
+    "family": "Boettinger",
+    "given": "W J"
+   }
+  ],
+  "year": 1994,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "type": "report",
+  "publisher": "National Institute of Standards and Technology",
+  "score": 1.0
+ },
+ "onsager1931a": {
+  "doi": "10.1103/physrev.37.405",
+  "title": "Reciprocal Relations in Irreversible Processes. I.",
+  "authors": [
+   {
+    "family": "Onsager",
+    "given": "Lars"
+   }
+  ],
+  "year": 1931,
+  "container": "Physical Review",
+  "volume": "37",
+  "issue": "4",
+  "page": "405-426",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "onsager1931b": {
+  "doi": "10.1103/physrev.38.2265",
+  "title": "Reciprocal Relations in Irreversible Processes. II.",
+  "authors": [
+   {
+    "family": "Onsager",
+    "given": "Lars"
+   }
+  ],
+  "year": 1931,
+  "container": "Physical Review",
+  "volume": "38",
+  "issue": "12",
+  "page": "2265-2279",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "prigogine1978": {
+  "doi": "10.1126/science.201.4358.777",
+  "title": "Time, Structure, and Fluctuations",
+  "authors": [
+   {
+    "family": "Prigogine",
+    "given": "Ilya"
+   }
+  ],
+  "year": 1978,
+  "container": "Science",
+  "volume": "201",
+  "issue": "4358",
+  "page": "777-785",
+  "type": "journal-article",
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "score": 1.0
+ },
+ "jou1988": {
+  "doi": "10.1088/0034-4885/51/8/002",
+  "title": "Extended irreversible thermodynamics",
+  "authors": [
+   {
+    "family": "Jou",
+    "given": "D"
+   },
+   {
+    "family": "Casas-Vazquez",
+    "given": "J"
+   },
+   {
+    "family": "Lebon",
+    "given": "G"
+   }
+  ],
+  "year": 1988,
+  "container": "Reports on Progress in Physics",
+  "volume": "51",
+  "issue": "8",
+  "page": "1105-1179",
+  "type": "journal-article",
+  "publisher": "IOP Publishing",
+  "score": 1.0
+ },
+ "joseph1989": {
+  "doi": "10.1103/revmodphys.61.41",
+  "title": "Heat waves",
+  "authors": [
+   {
+    "family": "Joseph",
+    "given": "D. D."
+   },
+   {
+    "family": "Preziosi",
+    "given": "Luigi"
+   }
+  ],
+  "year": 1989,
+  "container": "Reviews of Modern Physics",
+  "volume": "61",
+  "issue": "1",
+  "page": "41-73",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "aziz1988": {
+  "doi": "10.1016/0001-6160(88)90333-1",
+  "title": "Continuous growth model for interface motion during alloy solidification",
+  "authors": [
+   {
+    "family": "Aziz",
+    "given": "Michael J"
+   },
+   {
+    "family": "Kaplan",
+    "given": "Theodore"
+   }
+  ],
+  "year": 1988,
+  "container": "Acta Metallurgica",
+  "volume": "36",
+  "issue": "8",
+  "page": "2335-2347",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "galenko1997": {
+  "doi": "10.1016/s0375-9601(97)00562-8",
+  "title": "Local nonequilibrium effect on rapid dendritic growth in a binary alloy melt",
+  "authors": [
+   {
+    "family": "Galenko",
+    "given": "P.K."
+   },
+   {
+    "family": "Danilov",
+    "given": "D.A."
+   }
+  ],
+  "year": 1997,
+  "container": "Physics Letters A",
+  "volume": "235",
+  "issue": "3",
+  "page": "271-280",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "sekerka2004": {
+  "doi": "10.1016/j.jcrysgro.2003.12.033",
+  "title": "Morphology: from sharp interface to phase field models",
+  "authors": [
+   {
+    "family": "Sekerka",
+    "given": "Robert F."
+   }
+  ],
+  "year": 2004,
+  "container": "Journal of Crystal Growth",
+  "volume": "264",
+  "issue": "4",
+  "page": "530-540",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "turnbull1950": {
+  "doi": "10.1063/1.1699435",
+  "title": "Formation of Crystal Nuclei in Liquid Metals",
+  "authors": [
+   {
+    "family": "Turnbull",
+    "given": "D."
+   }
+  ],
+  "year": 1950,
+  "container": "Journal of Applied Physics",
+  "volume": "21",
+  "issue": "10",
+  "page": "1022-1028",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "gurtin1975": {
+  "doi": "10.1007/bf00261375",
+  "title": "A continuum theory of elastic material surfaces",
+  "authors": [
+   {
+    "family": "Gurtin",
+    "given": "Morton E."
+   },
+   {
+    "family": "Murdoch",
+    "given": "A. Ian"
+   }
+  ],
+  "year": 1975,
+  "container": "Archive for Rational Mechanics and Analysis",
+  "volume": "57",
+  "issue": "4",
+  "page": "291-323",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "gurtin1978": {
+  "doi": "10.1016/0020-7683(78)90008-2",
+  "title": "Surface stress in solids",
+  "authors": [
+   {
+    "family": "Gurtin",
+    "given": "Morton E."
+   },
+   {
+    "family": "Murdoch",
+    "given": "A. Ian"
+   }
+  ],
+  "year": 1978,
+  "container": "International Journal of Solids and Structures",
+  "volume": "14",
+  "issue": "6",
+  "page": "431-440",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "rappaz1999": {
+  "doi": "10.1016/s1359-6454(99)00188-3",
+  "title": "On dendritic solidification of multicomponent alloys with unequal liquid diffusion coefficients",
+  "authors": [
+   {
+    "family": "Rappaz",
+    "given": "M."
+   },
+   {
+    "family": "Boettinger",
+    "given": "W.J."
+   }
+  ],
+  "year": 1999,
+  "container": "Acta Materialia",
+  "volume": "47",
+  "issue": "11",
+  "page": "3205-3219",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "voller2001": {
+  "doi": "10.1016/s0022-0248(01)01411-7",
+  "title": "On a general back-diffusion parameter",
+  "authors": [
+   {
+    "family": "Voller",
+    "given": "V.R"
+   }
+  ],
+  "year": 2001,
+  "container": "Journal of Crystal Growth",
+  "volume": "226",
+  "issue": "4",
+  "page": "562-568",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "clyne1981": {
+  "doi": "10.1007/bf02643477",
+  "title": "Solute redistribution during solidification with rapid solid state diffusion",
+  "authors": [
+   {
+    "family": "Clyne",
+    "given": "T. W."
+   },
+   {
+    "family": "Kurz",
+    "given": "W."
+   }
+  ],
+  "year": 1981,
+  "container": "Metallurgical Transactions A",
+  "volume": "12",
+  "issue": "6",
+  "page": "965-971",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "mortensen1991": {
+  "doi": "10.1007/bf02656824",
+  "title": "On the rate of dendrite arm coarsening",
+  "authors": [
+   {
+    "family": "Mortensen",
+    "given": "A."
+   }
+  ],
+  "year": 1991,
+  "container": "Metallurgical Transactions A",
+  "volume": "22",
+  "issue": "2",
+  "page": "569-574",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "ferreira2018": {
+  "doi": "10.1016/j.jmapro.2018.08.010",
+  "title": "On an expression for the growth of secondary dendrite arm spacing during non-equilibrium solidification of multicomponent alloys: Validation against ternary aluminum-based alloys",
+  "authors": [
+   {
+    "family": "Ferreira",
+    "given": "Ivaldo L."
+   },
+   {
+    "family": "Moreira",
+    "given": "Antonio L.S."
+   },
+   {
+    "family": "Aviz",
+    "given": "Julio A.S."
+   },
+   {
+    "family": "Costa",
+    "given": "Thiago A."
+   },
+   {
+    "family": "Rocha",
+    "given": "Otávio L."
+   },
+   {
+    "family": "Barros",
+    "given": "André S."
+   },
+   {
+    "family": "Garcia",
+    "given": "Amauri"
+   }
+  ],
+  "year": 2018,
+  "container": "Journal of Manufacturing Processes",
+  "volume": "35",
+  "issue": "",
+  "page": "634-650",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "ferreira2023": {
+  "doi": "10.1007/s10765-023-03178-2",
+  "title": "On the Continuous Mechanics First and Second-Order Formulations for Nonequilibrium Nucleation: Derivation and Applications",
+  "authors": [
+   {
+    "family": "Ferreira",
+    "given": "I. L."
+   },
+   {
+    "family": "Moreira",
+    "given": "A. L. S."
+   }
+  ],
+  "year": 2023,
+  "container": "International Journal of Thermophysics",
+  "volume": "44",
+  "issue": "5",
+  "page": "72",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "ferreira2024": {
+  "doi": "10.1016/j.physb.2024.416494",
+  "title": "Assessment of Thermodynamic variables affecting phase nucleation",
+  "authors": [
+   {
+    "family": "Ferreira",
+    "given": "I.L."
+   }
+  ],
+  "year": 2024,
+  "container": "Physica B: Condensed Matter",
+  "volume": "695",
+  "issue": "",
+  "page": "416494",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "ferreira2026": {
+  "doi": "10.3390/ma19214676",
+  "title": "Effect of Thermal Gradient on Phase Gibbs Free Energy",
+  "authors": [
+   {
+    "family": "Ferreira",
+    "given": "Ivaldo L."
+   }
+  ],
+  "year": 2026,
+  "container": "Materials",
+  "volume": "19",
+  "issue": "21",
+  "page": "4676",
+  "type": "journal-article",
+  "publisher": "MDPI AG",
+  "score": 0.86
+ },
+ "marques2025": {
+  "doi": "10.1590/1980-5373-mr-2025-0045",
+  "title": "Effect of Cooling Rate on the Secondary Dendritic Spacing of a Horizontally Solidified 6xxx Series Aluminum Alloy",
+  "authors": [
+   {
+    "family": "Marques",
+    "given": "Luane P."
+   },
+   {
+    "family": "Mesquita",
+    "given": "Suanny Q."
+   },
+   {
+    "family": "Maciel",
+    "given": "André C."
+   },
+   {
+    "family": "Costa",
+    "given": "Rogério B."
+   },
+   {
+    "family": "França",
+    "given": "Raquel S."
+   },
+   {
+    "family": "Rocha",
+    "given": "Otavio L."
+   },
+   {
+    "family": "Ferreira",
+    "given": "Ivaldo L."
+   }
+  ],
+  "year": 2025,
+  "container": "Materials Research",
+  "volume": "28",
+  "issue": "suppl 1",
+  "page": "e20250045",
+  "type": "journal-article",
+  "publisher": "FapUNIFESP (SciELO)",
+  "score": 1.0
+ },
+ "alder1959": {
+  "doi": "10.1063/1.1730376",
+  "title": "Studies in Molecular Dynamics. I. General Method",
+  "authors": [
+   {
+    "family": "Alder",
+    "given": "B. J."
+   },
+   {
+    "family": "Wainwright",
+    "given": "T. E."
+   }
+  ],
+  "year": 1959,
+  "container": "The Journal of Chemical Physics",
+  "volume": "31",
+  "issue": "2",
+  "page": "459-466",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "verlet1967": {
+  "doi": "10.1103/physrev.159.98",
+  "title": "Computer \"Experiments\" on Classical Fluids. I. Thermodynamical Properties of Lennard-Jones Molecules",
+  "authors": [
+   {
+    "family": "Verlet",
+    "given": "Loup"
+   }
+  ],
+  "year": 1967,
+  "container": "Physical Review",
+  "volume": "159",
+  "issue": "1",
+  "page": "98-103",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "swope1982": {
+  "doi": "10.1063/1.442716",
+  "title": "A computer simulation method for the calculation of equilibrium constants for the formation of physical clusters of molecules: Application to small water clusters",
+  "authors": [
+   {
+    "family": "Swope",
+    "given": "William C."
+   },
+   {
+    "family": "Andersen",
+    "given": "Hans C."
+   },
+   {
+    "family": "Berens",
+    "given": "Peter H."
+   },
+   {
+    "family": "Wilson",
+    "given": "Kent R."
+   }
+  ],
+  "year": 1982,
+  "container": "The Journal of Chemical Physics",
+  "volume": "76",
+  "issue": "1",
+  "page": "637-649",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "nose1984": {
+  "doi": "10.1063/1.447334",
+  "title": "A unified formulation of the constant temperature molecular dynamics methods",
+  "authors": [
+   {
+    "family": "Nosé",
+    "given": "Shuichi"
+   }
+  ],
+  "year": 1984,
+  "container": "The Journal of Chemical Physics",
+  "volume": "81",
+  "issue": "1",
+  "page": "511-519",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "hoover1985": {
+  "doi": "10.1103/physreva.31.1695",
+  "title": "Canonical dynamics: Equilibrium phase-space distributions",
+  "authors": [
+   {
+    "family": "Hoover",
+    "given": "William G."
+   }
+  ],
+  "year": 1985,
+  "container": "Physical Review A",
+  "volume": "31",
+  "issue": "3",
+  "page": "1695-1697",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "daw1984": {
+  "doi": "10.1103/physrevb.29.6443",
+  "title": "Embedded-atom method: Derivation and application to impurities, surfaces, and other defects in metals",
+  "authors": [
+   {
+    "family": "Daw",
+    "given": "Murray S."
+   },
+   {
+    "family": "Baskes",
+    "given": "M. I."
+   }
+  ],
+  "year": 1984,
+  "container": "Physical Review B",
+  "volume": "29",
+  "issue": "12",
+  "page": "6443-6453",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "finnis1984": {
+  "doi": "10.1080/01418618408244210",
+  "title": "A simple empirical <i>N</i>-body potential for transition metals",
+  "authors": [
+   {
+    "family": "Finnis",
+    "given": "M. W."
+   },
+   {
+    "family": "Sinclair",
+    "given": "J. E."
+   }
+  ],
+  "year": 1984,
+  "container": "Philosophical Magazine A",
+  "volume": "50",
+  "issue": "1",
+  "page": "45-55",
+  "type": "journal-article",
+  "publisher": "Informa UK Limited",
+  "score": 1.0
+ },
+ "mendelev2008": {
+  "doi": "10.1080/14786430802206482",
+  "title": "Analysis of semi-empirical interatomic potentials appropriate for simulation of crystalline and liquid Al and Cu",
+  "authors": [
+   {
+    "family": "Mendelev",
+    "given": "M.I."
+   },
+   {
+    "family": "Kramer",
+    "given": "M.J."
+   },
+   {
+    "family": "Becker",
+    "given": "C.A."
+   },
+   {
+    "family": "Asta",
+    "given": "M."
+   }
+  ],
+  "year": 2008,
+  "container": "Philosophical Magazine",
+  "volume": "88",
+  "issue": "12",
+  "page": "1723-1750",
+  "type": "journal-article",
+  "publisher": "Informa UK Limited",
+  "score": 1.0
+ },
+ "borovikov2024": {
+  "doi": "10.1016/j.ijplas.2024.104004",
+  "title": "Effect of Nb solutes on the Kolbe mechanism for microtwinning in Ni-based superalloys",
+  "authors": [
+   {
+    "family": "Borovikov",
+    "given": "Valery V."
+   },
+   {
+    "family": "Mendelev",
+    "given": "Mikhail I."
+   },
+   {
+    "family": "Zarkevich",
+    "given": "Nikolai A."
+   },
+   {
+    "family": "Smith",
+    "given": "Timothy M."
+   },
+   {
+    "family": "Lawson",
+    "given": "John W."
+   }
+  ],
+  "year": 2024,
+  "container": "International Journal of Plasticity",
+  "volume": "178",
+  "issue": "",
+  "page": "104004",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "fan2021": {
+  "doi": "10.1103/physrevb.104.104309",
+  "title": "Neuroevolution machine learning potentials: Combining high accuracy and low cost in atomistic simulations and application to heat transport",
+  "authors": [
+   {
+    "family": "Fan",
+    "given": "Zheyong"
+   },
+   {
+    "family": "Zeng",
+    "given": "Zezhu"
+   },
+   {
+    "family": "Zhang",
+    "given": "Cunzhi"
+   },
+   {
+    "family": "Wang",
+    "given": "Yanzhou"
+   },
+   {
+    "family": "Song",
+    "given": "Keke"
+   },
+   {
+    "family": "Dong",
+    "given": "Haikuan"
+   },
+   {
+    "family": "Chen",
+    "given": "Yue"
+   },
+   {
+    "family": "Ala-Nissila",
+    "given": "Tapio"
+   }
+  ],
+  "year": 2021,
+  "container": "Physical Review B",
+  "volume": "104",
+  "issue": "10",
+  "page": "104309",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "fan2022": {
+  "doi": "10.1063/5.0106617",
+  "title": "GPUMD: A package for constructing accurate machine-learned potentials and performing highly efficient atomistic simulations",
+  "authors": [
+   {
+    "family": "Fan",
+    "given": "Zheyong"
+   },
+   {
+    "family": "Wang",
+    "given": "Yanzhou"
+   },
+   {
+    "family": "Ying",
+    "given": "Penghua"
+   },
+   {
+    "family": "Song",
+    "given": "Keke"
+   },
+   {
+    "family": "Wang",
+    "given": "Junjie"
+   },
+   {
+    "family": "Wang",
+    "given": "Yong"
+   },
+   {
+    "family": "Zeng",
+    "given": "Zezhu"
+   },
+   {
+    "family": "Xu",
+    "given": "Ke"
+   },
+   {
+    "family": "Lindgren",
+    "given": "Eric"
+   },
+   {
+    "family": "Rahm",
+    "given": "J. Magnus"
+   },
+   {
+    "family": "Gabourie",
+    "given": "Alexander J."
+   },
+   {
+    "family": "Liu",
+    "given": "Jiahui"
+   },
+   {
+    "family": "Dong",
+    "given": "Haikuan"
+   },
+   {
+    "family": "Wu",
+    "given": "Jianyang"
+   },
+   {
+    "family": "Chen",
+    "given": "Yue"
+   },
+   {
+    "family": "Zhong",
+    "given": "Zheng"
+   },
+   {
+    "family": "Sun",
+    "given": "Jian"
+   },
+   {
+    "family": "Erhart",
+    "given": "Paul"
+   },
+   {
+    "family": "Su",
+    "given": "Yanjing"
+   },
+   {
+    "family": "Ala-Nissila",
+    "given": "Tapio"
+   }
+  ],
+  "year": 2022,
+  "container": "The Journal of Chemical Physics",
+  "volume": "157",
+  "issue": "11",
+  "page": "114801",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "liang2025": {
+  "doi": "10.1038/s43588-026-01009-6",
+  "title": "NEP89: universal neuroevolution potential for inorganic and organic materials across 89 elements",
+  "authors": [
+   {
+    "family": "Liang",
+    "given": "Ting"
+   },
+   {
+    "family": "Xu",
+    "given": "Ke"
+   },
+   {
+    "family": "Lindgren",
+    "given": "Eric"
+   },
+   {
+    "family": "Chen",
+    "given": "Zherui"
+   },
+   {
+    "family": "Zhao",
+    "given": "Rui"
+   },
+   {
+    "family": "Liu",
+    "given": "Jiahui"
+   },
+   {
+    "family": "Berger",
+    "given": "Esmée"
+   },
+   {
+    "family": "Tang",
+    "given": "Benrui"
+   },
+   {
+    "family": "Zhang",
+    "given": "Bohan"
+   },
+   {
+    "family": "Wang",
+    "given": "Yanzhou"
+   },
+   {
+    "family": "Song",
+    "given": "Keke"
+   },
+   {
+    "family": "Ying",
+    "given": "Penghua"
+   },
+   {
+    "family": "Xu",
+    "given": "Nan"
+   },
+   {
+    "family": "Dong",
+    "given": "Haikuan"
+   },
+   {
+    "family": "Chen",
+    "given": "Shunda"
+   },
+   {
+    "family": "Erhart",
+    "given": "Paul"
+   },
+   {
+    "family": "Fan",
+    "given": "Zheyong"
+   },
+   {
+    "family": "Ala-Nissila",
+    "given": "Tapio"
+   },
+   {
+    "family": "Xu",
+    "given": "Jianbin"
+   }
+  ],
+  "year": 2026,
+  "container": "Nature Computational Science",
+  "volume": "6",
+  "issue": "7",
+  "page": "789-801",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "thompson2022": {
+  "doi": "10.1016/j.cpc.2021.108171",
+  "title": "LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum scales",
+  "authors": [
+   {
+    "family": "Thompson",
+    "given": "Aidan P."
+   },
+   {
+    "family": "Aktulga",
+    "given": "H. Metin"
+   },
+   {
+    "family": "Berger",
+    "given": "Richard"
+   },
+   {
+    "family": "Bolintineanu",
+    "given": "Dan S."
+   },
+   {
+    "family": "Brown",
+    "given": "W. Michael"
+   },
+   {
+    "family": "Crozier",
+    "given": "Paul S."
+   },
+   {
+    "family": "in 't Veld",
+    "given": "Pieter J."
+   },
+   {
+    "family": "Kohlmeyer",
+    "given": "Axel"
+   },
+   {
+    "family": "Moore",
+    "given": "Stan G."
+   },
+   {
+    "family": "Nguyen",
+    "given": "Trung Dac"
+   },
+   {
+    "family": "Shan",
+    "given": "Ray"
+   },
+   {
+    "family": "Stevens",
+    "given": "Mark J."
+   },
+   {
+    "family": "Tranchida",
+    "given": "Julien"
+   },
+   {
+    "family": "Trott",
+    "given": "Christian"
+   },
+   {
+    "family": "Plimpton",
+    "given": "Steven J."
+   }
+  ],
+  "year": 2022,
+  "container": "Computer Physics Communications",
+  "volume": "271",
+  "issue": "",
+  "page": "108171",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "tribello2014": {
+  "doi": "10.1016/j.cpc.2013.09.018",
+  "title": "PLUMED 2: New feathers for an old bird",
+  "authors": [
+   {
+    "family": "Tribello",
+    "given": "Gareth A."
+   },
+   {
+    "family": "Bonomi",
+    "given": "Massimiliano"
+   },
+   {
+    "family": "Branduardi",
+    "given": "Davide"
+   },
+   {
+    "family": "Camilloni",
+    "given": "Carlo"
+   },
+   {
+    "family": "Bussi",
+    "given": "Giovanni"
+   }
+  ],
+  "year": 2014,
+  "container": "Computer Physics Communications",
+  "volume": "185",
+  "issue": "2",
+  "page": "604-613",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "morris2002": {
+  "doi": "10.1103/physrevb.66.144104",
+  "title": "Complete mapping of the anisotropic free energy of the crystal-melt interface in Al",
+  "authors": [
+   {
+    "family": "Morris",
+    "given": "James R."
+   }
+  ],
+  "year": 2002,
+  "container": "Physical Review B",
+  "volume": "66",
+  "issue": "14",
+  "page": "144104",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "hoyt2003": {
+  "doi": "10.1016/s0927-796x(03)00036-6",
+  "title": "Atomistic and continuum modeling of dendritic solidification",
+  "authors": [
+   {
+    "family": "Hoyt",
+    "given": "J"
+   }
+  ],
+  "year": 2003,
+  "container": "Materials Science and Engineering: R: Reports",
+  "volume": "41",
+  "issue": "6",
+  "page": "121-163",
+  "type": "journal-article",
+  "publisher": "Elsevier BV",
+  "score": 1.0
+ },
+ "bai2006": {
+  "doi": "10.1063/1.2184315",
+  "title": "Calculation of solid-liquid interfacial free energy: A classical nucleation theory based approach",
+  "authors": [
+   {
+    "family": "Bai",
+    "given": "Xian-Ming"
+   },
+   {
+    "family": "Li",
+    "given": "Mo"
+   }
+  ],
+  "year": 2006,
+  "container": "The Journal of Chemical Physics",
+  "volume": "124",
+  "issue": "12",
+  "page": "124707",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "espinosa2016": {
+  "doi": "10.1063/1.4939641",
+  "title": "Seeding approach to crystal nucleation",
+  "authors": [
+   {
+    "family": "Espinosa",
+    "given": "Jorge R."
+   },
+   {
+    "family": "Vega",
+    "given": "Carlos"
+   },
+   {
+    "family": "Valeriani",
+    "given": "Chantal"
+   },
+   {
+    "family": "Sanz",
+    "given": "Eduardo"
+   }
+  ],
+  "year": 2016,
+  "container": "The Journal of Chemical Physics",
+  "volume": "144",
+  "issue": "3",
+  "page": "034501",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "mullerplathe1997": {
+  "doi": "10.1063/1.473271",
+  "title": "A simple nonequilibrium molecular dynamics method for calculating the thermal conductivity",
+  "authors": [
+   {
+    "family": "Müller-Plathe",
+    "given": "Florian"
+   }
+  ],
+  "year": 1997,
+  "container": "The Journal of Chemical Physics",
+  "volume": "106",
+  "issue": "14",
+  "page": "6082-6085",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "sosso2016": {
+  "doi": "10.1021/acs.chemrev.5b00744",
+  "title": "Crystal Nucleation in Liquids: Open Questions and\nFuture Challenges in Molecular Dynamics Simulations",
+  "authors": [
+   {
+    "family": "Sosso",
+    "given": "Gabriele C."
+   },
+   {
+    "family": "Chen",
+    "given": "Ji"
+   },
+   {
+    "family": "Cox",
+    "given": "Stephen J."
+   },
+   {
+    "family": "Fitzner",
+    "given": "Martin"
+   },
+   {
+    "family": "Pedevilla",
+    "given": "Philipp"
+   },
+   {
+    "family": "Zen",
+    "given": "Andrea"
+   },
+   {
+    "family": "Michaelides",
+    "given": "Angelos"
+   }
+  ],
+  "year": 2016,
+  "container": "Chemical Reviews",
+  "volume": "116",
+  "issue": "12",
+  "page": "7078-7116",
+  "type": "journal-article",
+  "publisher": "American Chemical Society (ACS)",
+  "score": 1.0
+ },
+ "steinhardt1983": {
+  "doi": "10.1103/physrevb.28.784",
+  "title": "Bond-orientational order in liquids and glasses",
+  "authors": [
+   {
+    "family": "Steinhardt",
+    "given": "Paul J."
+   },
+   {
+    "family": "Nelson",
+    "given": "David R."
+   },
+   {
+    "family": "Ronchetti",
+    "given": "Marco"
+   }
+  ],
+  "year": 1983,
+  "container": "Physical Review B",
+  "volume": "28",
+  "issue": "2",
+  "page": "784-805",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "honeycutt1987": {
+  "doi": "10.1021/j100303a014",
+  "title": "Molecular dynamics study of melting and freezing of small Lennard-Jones clusters",
+  "authors": [
+   {
+    "family": "Honeycutt",
+    "given": "J. Dana."
+   },
+   {
+    "family": "Andersen",
+    "given": "Hans C."
+   }
+  ],
+  "year": 1987,
+  "container": "The Journal of Physical Chemistry",
+  "volume": "91",
+  "issue": "19",
+  "page": "4950-4963",
+  "type": "journal-article",
+  "publisher": "American Chemical Society (ACS)",
+  "score": 1.0
+ },
+ "sadigh2012": {
+  "doi": "10.1103/physrevb.85.184203",
+  "title": "Scalable parallel Monte Carlo algorithm for atomistic simulations of precipitation in alloys",
+  "authors": [
+   {
+    "family": "Sadigh",
+    "given": "Babak"
+   },
+   {
+    "family": "Erhart",
+    "given": "Paul"
+   },
+   {
+    "family": "Stukowski",
+    "given": "Alexander"
+   },
+   {
+    "family": "Caro",
+    "given": "Alfredo"
+   },
+   {
+    "family": "Martinez",
+    "given": "Enrique"
+   },
+   {
+    "family": "Zepeda-Ruiz",
+    "given": "Luis"
+   }
+  ],
+  "year": 2012,
+  "container": "Physical Review B",
+  "volume": "85",
+  "issue": "18",
+  "page": "184203",
+  "type": "journal-article",
+  "publisher": "American Physical Society (APS)",
+  "score": 1.0
+ },
+ "sundman2015": {
+  "doi": "10.1186/s40192-014-0029-1",
+  "title": "OpenCalphad - a free thermodynamic software",
+  "authors": [
+   {
+    "family": "Sundman",
+    "given": "Bo"
+   },
+   {
+    "family": "Kattner",
+    "given": "Ursula R"
+   },
+   {
+    "family": "Palumbo",
+    "given": "Mauro"
+   },
+   {
+    "family": "Fries",
+    "given": "Suzana G"
+   }
+  ],
+  "year": 2015,
+  "container": "Integrating Materials and Manufacturing Innovation",
+  "volume": "4",
+  "issue": "1",
+  "page": "1-15",
+  "type": "journal-article",
+  "publisher": "Springer Science and Business Media LLC",
+  "score": 1.0
+ },
+ "aziz1982": {
+  "doi": "10.1063/1.329867",
+  "title": "Model for solute redistribution during rapid solidification",
+  "authors": [
+   {
+    "family": "Aziz",
+    "given": "M. J."
+   }
+  ],
+  "year": 1982,
+  "container": "Journal of Applied Physics",
+  "volume": "53",
+  "issue": "2",
+  "page": "1158-1168",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
+ },
+ "sobolev1997": {
+  "doi": "10.1070/pu1997v040n10abeh000292",
+  "title": "Local non-equilibrium transport models",
+  "authors": [
+   {
+    "family": "Sobolev",
+    "given": "Sergei L"
+   }
+  ],
+  "year": 1997,
+  "container": "Physics-Uspekhi",
+  "volume": "40",
+  "issue": "10",
+  "page": "1043-1053",
+  "type": "journal-article",
+  "publisher": "Uspekhi Fizicheskikh Nauk (UFN) Journal",
+  "score": 1.0
+ },
+ "tenwolde1996": {
+  "doi": "10.1063/1.471721",
+  "title": "Numerical calculation of the rate of crystal nucleation in a Lennard-Jones system at moderate undercooling",
+  "authors": [
+   {
+    "family": "Rein ten Wolde",
+    "given": "Pieter"
+   },
+   {
+    "family": "Ruiz-Montero",
+    "given": "Maria J."
+   },
+   {
+    "family": "Frenkel",
+    "given": "Daan"
+   }
+  ],
+  "year": 1996,
+  "container": "The Journal of Chemical Physics",
+  "volume": "104",
+  "issue": "24",
+  "page": "9932-9947",
+  "type": "journal-article",
+  "publisher": "AIP Publishing",
+  "score": 1.0
  }
 }

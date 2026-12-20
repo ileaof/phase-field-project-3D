@@ -11,7 +11,8 @@ def cap5(d):
         "(Seção {sec:r_bin}) e o desempenho computacional (Seção {sec:r_perf}), a revisão física do modelo 2D nas "
         "condições experimentais (Seção {sec:r_fis}), os dados termodinâmicos (Seção {sec:r_calphad}), a liga ternária "
         "(Seção {sec:r_ter}), o balanço de energia (Seção {sec:r_en}), o escoamento com grãos livres (Seção "
-        "{sec:r_esc}) e a liga Al–6Cu–xSi, com o efeito do Si e da largura da interface (Seção {sec:r_cusi}). "
+        "{sec:r_esc}), a liga Al–6Cu–xSi, com o efeito do Si e da largura da interface (Seção {sec:r_cusi}), e a "
+        "reprodução do espaçamento dendrítico secundário dos lingotes (Seção {sec:r_ling}). "
         "A Seção {sec:r_disc} confronta os resultados com a literatura. Todos os resultados são de "
         "simulação; as grandezas experimentais usadas para comparação são indicadas como tal.")
 
@@ -467,6 +468,78 @@ def cap5(d):
         "[@nestler2000; @hotzer2015] e malha ~4 vezes mais fina, viável apenas numa janela de um canal interdendrítico.")
 
     # ------------------------------------------------------------------ 5.10
+    FL = FT / "09_lingotes"
+    d.secao("Reprodução do espaçamento dendrítico secundário nos lingotes", "r_ling")
+    d.p("O último objetivo foi reproduzir, posição a posição, o espaçamento dendrítico secundário λ_{2} medido no "
+        "lingote direcional horizontal da liga Al–3Cu–5Nb–0,1Fe "
+        f"{N}: referência completa de Mendes et al. (2023)], nas posições P = 5, 10, 15, 20, 30, 50, 70 e 90 mm da "
+        "base. Em cada posição foram usados o gradiente térmico G, a velocidade da isoterma liquidus V_{L}, a taxa de "
+        "resfriamento e o tempo local de solidificação t_{SL} experimentais (de 20,2 s a 5 mm a 254,1 s a 90 mm). O Fe "
+        "foi desprezado e a liga foi tratada como Al–Cu–Nb, com os dados CALPHAD da Seção {sec:r_ter}.")
+    d.subsecao("Protocolo em duas etapas")
+    d.p("Simular t_{SL} inteiro com a malha fina do crescimento é inviável (de 10^{6} a 10^{7} passos). Cada posição "
+        "foi, por isso, simulada em duas etapas. Na etapa 1 (crescimento), troncos colunares crescem a partir de "
+        "sementes com G e V_{L} experimentais até a ponta se afastar da base. Na etapa 2 (resfriamento), uma fatia da "
+        "zona pastosa abaixo das pontas é recortada e resfriada à taxa experimental até o fim de t_{SL}. A cada trecho "
+        "da etapa 2 a malha é engrossada 1,5 vez, até Δx = 0,675 µm, porque os braços engrossam e a escala a resolver "
+        "cresce com o tempo. Na etapa 2 o ruído é nulo, para que o engrossamento dos braços resulte só da difusão e "
+        "da capilaridade. Nas posições de 30 a 90 mm, a janela tem 300 µm de largura, cerca de cinco vezes o maior "
+        "λ_{2} medido; nas de 5 a 20 mm, onde λ_{2} é menor, a janela é a da primeira série de simulações.")
+    d.p("Nas posições mais lentas, a etapa 2 foi dividida em trechos de no máximo 10 s, com reinício a partir da "
+        "última saída. Isso foi necessário por uma instabilidade numérica que surgiu entre ~831 e 850 K com "
+        "Δx = 0,675 µm: um padrão alternado de Cu na escala da malha que leva a concentrações negativas ou a NaN. "
+        "Reiniciar a partir de uma saída anterior ao defeito, regravada com a precisão de saída, contornou a "
+        "instabilidade em todos os casos. Reiniciar da mesma saída, sem ruído, repete a mesma conta e o mesmo "
+        "defeito; por isso, quando um trecho falha, recua-se uma saída. Todos os campos usados nas medidas foram "
+        "verificados quanto a NaN e a Cu < 0. A causa da instabilidade não foi corrigida no código; ela é um ponto em "
+        "aberto do esquema ternário com malha grossa.")
+    d.subsecao("Medida de λ₂")
+    d.p("No fim da etapa 2, quase todo o líquido já se converteu e restam bolsas ricas em Cu entre os braços "
+        "(Figura {fig:ling_bracos}). Por isso, λ_{2} foi medido no campo de Cu, como na metalografia: em cada coluna "
+        "do domínio, paralela aos troncos, localizam-se os picos de Cu do líquido interdendrítico e calcula-se o "
+        "espaçamento entre picos vizinhos; λ_{2} é a mediana desses espaçamentos em todas as colunas. Uma medida "
+        "alternativa, pelo espaçamento entre bolsas de líquido (φ < 0,8), foi abandonada: nos t_{SL} longos as bolsas "
+        "coalescem e restam poucas (três a 90 mm), o que tornava a medida instável.")
+    d.fig(FL / "bracos_Nb_P90.png",
+          "Al–3Cu–5Nb–0,1Fe na posição de 90 mm (G = 866 K/m, V_{L} = 0,274 mm/s, t_{SL} = 254,1 s): etapa 1 aos "
+          "0,91 s e etapa 2 aos 2,9, 7,3 e 253,2 s (tempo da etapa 2), janela de 300 µm. Sólido em vermelho, "
+          "líquido em azul.", "ling_bracos", largura=16.0)
+    d.subsecao("Resultados")
+    d.tab(["P (mm)", "t_{SL} (s)", "λ_{2} exp. (µm)", "λ_{2} PF (µm)", "Desvio (%)", "MRB–DM (µm)"],
+          [["5", "20,2", "21,2", "22,9", "+8,0", "22,3"],
+           ["10", "37,1", "27,7", "26,8", "−3,4", "27,7"],
+           ["15", "52,9", "32,4", "34,8", "+7,3", "31,5"],
+           ["20", "68,0", "36,3", "38,7", "+6,8", "34,5"],
+           ["30", "97,1", "42,4", "44,1", "+3,9", "39,1"],
+           ["50", "151,8", "51,7", "45,9", "−11,3", "45,9"],
+           ["70", "203,9", "59,0", "48,6", "−17,6", "51,1"],
+           ["90", "254,1", "65,0", "58,7", "−9,6", "55,3"]],
+          [2.0, 2.4, 3.0, 3.0, 2.4, 3.0],
+          "Espaçamento dendrítico secundário na liga Al–3Cu–5Nb–0,1Fe: experimental, campo de fases 2D (perfil de "
+          "Cu) e previsão do modelo MRB com Γ_{MD} (λ_{2} = 7,61 t_{SL}^{0,358} µm, Seção {sec:mod_md}). Desvio do "
+          "campo de fases em relação ao experimental.", "ling_nb")
+    d.p("O campo de fases acompanha o experimental em toda a faixa (Tabela {tab:ling_nb} e Figura {fig:ling_sdas}), "
+        "com desvio médio absoluto de 8,5 %. De 5 a 30 mm o desvio fica entre −3,4 e +8,0 %, dentro da dispersão das "
+        "medidas. De 50 a 90 mm o campo de fases fica abaixo, com o maior desvio a 70 mm (−17,6 %). O ajuste das oito "
+        "posições dá λ_{2} = 8,12 t_{SL}^{0,353} µm, praticamente sobre a previsão do modelo MRB com Γ_{MD} "
+        "(7,61 t_{SL}^{0,358} µm), da qual difere em 6,6 % em média. O ajuste dos pontos experimentais, "
+        "5,59 t_{SL}^{0,443} µm, tem expoente maior, e é essa diferença de expoente que separa as curvas nos t_{SL} "
+        "longos.")
+    d.fig(FL / "SDAS_tSL_Nb_PF.png",
+          "λ_{2} em função de t_{SL} na liga Al–3Cu–5Nb–0,1Fe: pontos experimentais com barras de dispersão, campo de "
+          "fases 2D (círculos vermelhos, perfil de Cu) e seu ajuste (pontilhado vermelho), modelo de "
+          "[!rappaz1999] e modelo MRB com Γ de primeira e de segunda ordem e com Γ_{MD}.", "ling_sdas", largura=14.0)
+    d.p("A concordância entre o campo de fases e o MRB com Γ_{MD} é significativa porque os dois cálculos são "
+        "independentes: o campo de fases usa a energia de interface σ e não recebe Γ_{MD} nem Γ(∇T) (Seção "
+        "{sec:mod_md}), e chega ao mesmo expoente (0,353 contra 0,358), próximo de 1/3 do engrossamento controlado "
+        "pela difusão. A diferença para o experimental nas posições lentas tem candidatos conhecidos: o 2D, em que o "
+        "engrossamento pelos braços vizinhos difere do 3D; a janela de 300 µm, que nos t_{SL} longos contém poucas "
+        "bolsas e dá dispersão maior (quartis de 50 a 95 µm a 90 mm); o Fe desprezado; e a difusividade do Nb no "
+        "líquido, que é um valor assumido (Seção {sec:extmod}). Separar esses efeitos exigiria repetir as posições "
+        "lentas com várias realizações do ruído da etapa 1 e com janelas maiores. "
+        f"{N}: resultados da liga Al–0,8Si–0,6Mg–0,2Fe, em simulação nas posições de 50 a 90 mm].")
+
+    # ------------------------------------------------------------------ 5.11
     d.secao("Discussão: o 2D pode substituir o 3D?", "r_disc")
     d.tab(["Aspecto", "2D reproduz o 3D?", "Evidência"],
           [["Frente plana e início das células (binária)", "Sim", "Mesma altura até ~15 ms (Figura {fig:tips})"],
@@ -479,7 +552,8 @@ def cap5(d):
            ["Validade com G = 0 após ~140 ms", "Nenhum dos dois", "Estado pastoso acima de ~4 K"],
            ["Estado pastoso (Al–6Cu–xSi)", "Artefato de λ", "Some com λ = 0,3 µm (Figura {fig:cusi_fina})"],
            ["Efeito do Si × escoamento (Al–6Cu–xSi)", "Si domina", "Ponta muda ≤ 3 % com tampa (Tabela {tab:cusi_80})"],
-           ["Eutético final (Al–6Cu–xSi)", "Fração como no Scheil", "0,28 × 0,30 (3 %p Si); frente ~7 K acima (Tabela {tab:cusi_eut})"]],
+           ["Eutético final (Al–6Cu–xSi)", "Fração como no Scheil", "0,28 × 0,30 (3 %p Si); frente ~7 K acima (Tabela {tab:cusi_eut})"],
+           ["λ_{2} do lingote (Al–3Cu–5Nb–0,1Fe, 2D)", "Sim, como o MRB–DM", "Desvio médio de 8,5 % do experimental (Tabela {tab:ling_nb})"]],
           [5.6, 3.2, 7.2], "Síntese da comparação 2D × 3D.", "sintese")
     d.p("Nas duas ligas o padrão é o mesmo (Tabela {tab:sintese}): o 2D e o 3D coincidem enquanto a frente é plana ou "
         "formada por células rasas e se separam quando as pontas se alongam, com o 3D sempre mais rápido e com camada "
