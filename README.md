@@ -1,3 +1,8 @@
+<p align="right">
+  <img src="https://img.shields.io/badge/Idioma-Portugu%C3%AAs-009C3B?style=for-the-badge" alt="Português (atual)">
+  <a href="README.en.md"><img src="https://img.shields.io/badge/Read%20in-English-1F6FEB?style=for-the-badge" alt="Read in English"></a>
+</p>
+
 # Phase-Field 3D — Solidificação Dendrítica de Ligas (Al–Cu)
 
 ![Fortran](https://img.shields.io/badge/Fortran-90%2F2003-734f96?logo=fortran&logoColor=white)
