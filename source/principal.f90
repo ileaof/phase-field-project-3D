@@ -27,6 +27,8 @@ integer :: n_sw             ! contador das varreduras da fase no passo
 ! file is opened in append mode and closed at each event so every record is
 ! flushed to disk immediately -- nothing is lost if the run is interrupted.
 integer,          parameter :: iu_log       = 77
+integer,          parameter :: iu_en        = 78     ! energia.txt (T(t) e <h>)
+double precision :: hm_novo, cp_m, F_en, e_en
 character(len=*), parameter :: perf_log_file = 'performance_log.txt'
 
 call entrada
@@ -60,7 +62,19 @@ end if
 if (use_gpu) then
 !$omp target enter data map(to: phase_field_old, phase_field_new, &
 !$omp                          conc_soluto_old,  conc_soluto_new,  &
-!$omp                          TOLD, TNEW, DPP)
+!$omp                          TOLD, TNEW, DPP, conc2_old, conc2_new, tmp_cl, tmp_cs)
+! Tabelas CALPHAD do ternario (declare target): copia os valores lidos no host.
+!$omp target update to(nT1,nT2,nk1,nk2,xT1,yT1,xT2,yT2,xk1,yk1,xk2,yk2,Tshift)
+end if
+if (ternario == 1) call auxiliar_ternario
+! Energia: fracao media h(phi) inicial (referencia do balanco) e registro T(t).
+if (energia >= 1) then
+  dTdt_en = -taxa_resfr
+  hm_ant = media_h()
+  open(iu_en, file='energia.txt', status='replace', action='write')
+  write(iu_en,'(A)') '# it  t(s)  T(K)  <h>  (balanco global: cp dT = -cp*taxa*dt + L d<h>)'
+  write(iu_en,'(I10,1X,ES14.6,1X,F12.5,1X,ES14.6)') 0, 0.d0, TP, hm_ant
+  close(iu_en)
 end if
 
 
@@ -95,13 +109,37 @@ Do it=1, it_max
 
             time=delta_T+time
 
-            call temperatura
+            ! Com energia = 1 a sub-rotina temperatura (campo T nao usado pela fase) e pulada.
+            if (energia == 0) call temperatura
             !!call Calc_Temperature  ! Estava comentada
             !!TNEW = T_
 
             ! TP: fixo (lido do entrada.dat) ou resfriamento continuo como no codigo 2D,
             ! TP = T0 - 19.84d0*DELTA_T*IT, com a taxa lida do entrada.dat.
-            if (taxa_resfr > 0.d0) TP = T0 - taxa_resfr*DELTA_T*IT
+            if (energia >= 1) then
+              ! Balanco global: T uniforme; extracao a taxa_resfr (K/s, com cp do liquido)
+              ! e calor latente delta_H liberado pela variacao de <h> no passo anterior.
+              hm_novo = media_h()
+              cp_m    = Cp_l + (Cp_s - Cp_l)*hm_novo
+              if (energia == 1 .or. tau_T <= 0.d0) then
+                TP = TP - taxa_resfr*DELTA_T + delta_H*(hm_novo - hm_ant)/cp_m
+              else
+                ! Onda: tau T'' + T' = F, F constante no passo (fonte latente media no passo).
+                ! Solucao exata no passo -> estavel para qualquer tau/dt (tau -> 0 recai no caso 1).
+                F_en    = -taxa_resfr + delta_H*(hm_novo - hm_ant)/(cp_m*DELTA_T)
+                e_en    = exp(-DELTA_T/tau_T)
+                TP      = TP + F_en*DELTA_T + (dTdt_en - F_en)*tau_T*(1.d0 - e_en)
+                dTdt_en = F_en + (dTdt_en - F_en)*e_en
+              end if
+              hm_ant  = hm_novo
+              if (mod(IT, 100) == 0) then
+                open(iu_en, file='energia.txt', status='old', position='append', action='write')
+                write(iu_en,'(I10,1X,ES14.6,1X,F12.5,1X,ES14.6)') IT, time, TP, hm_novo
+                close(iu_en)
+              end if
+            else if (taxa_resfr > 0.d0) then
+              TP = T0 - taxa_resfr*DELTA_T*IT
+            end if
 
             !========================================================================================
             !DIF_CONC=ABS(C_NEW-C0)
@@ -151,11 +189,16 @@ Do it=1, it_max
               call equacao_campo_fase
             end do
 
+            if (ternario == 1) then
+              ! Ternario: dois solutos; M0 fixo (calculado uma vez em auxiliar_ternario).
+              call concentracao_ternario
+            else
             call concentracao_soluto
             
             !IF(1.0d+13>=IT>=1) THEN
             call auxiliar
             !END IF
+            end if
 
 
             if(E_R >= WriteFileD_timeCounter) then
@@ -179,7 +222,7 @@ Do it=1, it_max
             ! disk from the HOST, so refresh the host copies from the device first.
             ! This runs only at write checkpoints (rare), not every iteration.
             if (use_gpu) then
-!$omp target update from(phase_field_new, conc_soluto_new)
+!$omp target update from(phase_field_new, conc_soluto_new, conc2_new)
             end if
             call saida
             call print_timing        ! performance summary for this output event
@@ -245,7 +288,7 @@ Do it=1, it_max
                       WRITE(*,2000)
                       if(E_R < WriteFileD_timeCounter ) then
                         if (use_gpu) then
-!$omp target update from(phase_field_new, conc_soluto_new)
+!$omp target update from(phase_field_new, conc_soluto_new, conc2_new)
                         end if
                         call saida
                       end if
@@ -268,7 +311,7 @@ end do
 if (use_gpu) then
 !$omp target exit data map(delete: phase_field_old, phase_field_new, &
 !$omp                             conc_soluto_old,  conc_soluto_new,  &
-!$omp                             TOLD, TNEW, DPP)
+!$omp                             TOLD, TNEW, DPP, conc2_old, conc2_new, tmp_cl, tmp_cs)
 end if
 
 deallocate(phase_field_old,phase_field_new)
@@ -288,6 +331,48 @@ deallocate( T_ )
 2050  format ('Intervalo de escrita em arquivo  ==> ', d12.4,' s')
 
 contains
+
+! ===========================================================================
+! Fracao solida media <h(phi)> no interior do dominio (sem as celulas fantasmas).
+! Reducao na GPU quando os campos estao no dispositivo, senao OpenMP na CPU.
+! ===========================================================================
+double precision function media_h()
+  double precision :: s, pp
+  integer :: ii, jj, kk
+  s = 0.d0
+  if (use_gpu) then
+    !$omp target teams distribute parallel do collapse(3) reduction(+:s) map(tofrom:s) private(ii,jj,kk,pp)
+    do kk = 2, nz-1
+      do jj = 2, ny-1
+        do ii = 2, nx-1
+          pp = phase_field_old(ii,jj,kk)
+          if (h_quintico == 1) then
+            s = s + pp**3*(10.d0 - 15.d0*pp + 6.d0*pp*pp)
+          else
+            s = s + pp*pp*(3.d0 - 2.d0*pp)
+          end if
+        end do
+      end do
+    end do
+    !$omp end target teams distribute parallel do
+  else
+    !$omp parallel do collapse(3) reduction(+:s) private(ii,jj,kk,pp)
+    do kk = 2, nz-1
+      do jj = 2, ny-1
+        do ii = 2, nx-1
+          pp = phase_field_old(ii,jj,kk)
+          if (h_quintico == 1) then
+            s = s + pp**3*(10.d0 - 15.d0*pp + 6.d0*pp*pp)
+          else
+            s = s + pp*pp*(3.d0 - 2.d0*pp)
+          end if
+        end do
+      end do
+    end do
+    !$omp end parallel do
+  end if
+  media_h = s / dble((nx-2)*(ny-2)*(nz-2))
+end function media_h
 
 ! ===========================================================================
 ! print_timing -- concise wall-clock performance summary, emitted exactly once

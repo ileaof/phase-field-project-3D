@@ -20,7 +20,7 @@ set -euo pipefail
 EXE=phasefield3d_gpu_wsl
 SRC="source/variaveis.f90 source/auxiliar.f90 source/concentracao_soluto.f90 \
 source/diagnosticos.f90 source/entrada.f90 source/equacao_campo_fase.f90 \
-source/principal.f90 source/saida.f90 source/temperatura.f90 source/W0_E0.f90"
+source/principal.f90 source/saida.f90 source/temperatura.f90 source/W0_E0.f90 source/ternario.f90"
 
 # --- run from the directory the script lives in -----------------------------
 cd "$(dirname "$0")"

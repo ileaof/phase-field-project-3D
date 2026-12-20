@@ -5,6 +5,7 @@ use variaveis
 implicit none
 double precision :: Teta0_inic
 integer :: ios_tp
+character(len=256) :: linha44
 ! Condicao inicial: tipo_inicial = 0 -> frente plana em j<=4 (original);
 !                   tipo_inicial = 1 -> semente esferica no centro do dominio
 !                   tipo_inicial = 2 -> 1/8 de semente no canto
@@ -87,9 +88,52 @@ if (ios_tp /= 0) then
     h_quintico = 1
     ruido_tipo = 2
 end if
+! Linha opcional 44: ternario (1 = liga ternaria nao diluida, dados em ternario.dat;
+! 0 ou ausente = binario do ramo main, sem alteracao).
+! Segundo valor opcional: gradiente termico G_z (K/m), T(z) = TP + G_z*z, com TP do
+! resfriamento continuo (solidificacao direcional, isoterma a V = taxa/G_z).
+read (1,'(A)',iostat=ios_tp) linha44
+if (ios_tp /= 0) linha44 = '0'
+read (linha44,*,iostat=ios_tp) ternario, G_z
+if (ios_tp /= 0) then
+  G_z = 0.d0
+  read (linha44,*,iostat=ios_tp) ternario
+  if (ios_tp /= 0) ternario = 0
+end if
+if (ternario /= 1) G_z = 0.d0
+! Linha opcional 45: energia (1 = balanco global de energia com calor latente;
+! 0 ou ausente = TP imposto, TP = T0 - taxa*t, como no main).
+read (1,'(A)',iostat=ios_tp) linha44
+if (ios_tp /= 0) linha44 = '0'
+read (linha44,*,iostat=ios_tp) energia, tau_T
+if (ios_tp /= 0) then
+  tau_T = 0.d0
+  read (linha44,*,iostat=ios_tp) energia
+  if (ios_tp /= 0) energia = 0
+end if
+! Linha opcional 46: periodico topo_nominal (so ternario; ausente = paredes espelhadas
+! e topo com a ultima camada, como antes).
+read (1,'(A)',iostat=ios_tp) linha44
+if (ios_tp /= 0) linha44 = '0 0'
+read (linha44,*,iostat=ios_tp) periodico, topo_nominal
+if (ios_tp /= 0) then
+  topo_nominal = 0
+  read (linha44,*,iostat=ios_tp) periodico
+  if (ios_tp /= 0) periodico = 0
+  topo_nominal = periodico
+end if
+if (ternario /= 1) then
+  periodico = 0 ; topo_nominal = 0
+end if
+! Linha opcional 47: fator do passo da fase (ausente = 1).
+read (1,'(A)',iostat=ios_tp) linha44
+if (ios_tp /= 0) linha44 = '1'
+read (linha44,*,iostat=ios_tp) fator_fase
+if (ios_tp /= 0 .or. fator_fase <= 0.d0) fator_fase = 1.d0
 
 
 close (unit=1)
+if (ternario == 1) call ler_ternario
 
 write(*,"(/,'### Dados de Entrada ###',/)")
 write(*,"('Tm = ',F14.2,' K')")Tm 
@@ -183,7 +227,16 @@ write(*,"(/,'### Fim Leitura de Entrada de Dados ###',/)")
         AAA = AAA*sqrt(DELTA_T/((DX*DX)/(5.d0*D_LIQ)))
         write(*,"('AAA efetivo (escalado com sqrt(dt)) = ',F10.5)") AAA
     end if
+    if (fator_fase /= 1.d0) then
+        AAA = AAA*sqrt(fator_fase)
+        write(*,"('Fator do passo da fase = ',F6.3,'  (AAA x sqrt = ',F10.5,')')") fator_fase, AAA
+    end if
     write(*,"('h(phi) quintico = ',I0,'   tipo de ruido = ',I0)") h_quintico, ruido_tipo
+    if (periodico == 1) write(*,"('Contorno: periodico em x e y (periodo nx-4, ny-4)')")
+    if (topo_nominal == 1) write(*,"('Restart: topo novo com a composicao nominal')")
+    if (energia == 2) write(*,"('Energia: onda (relativistica), tau = ',ES10.3,' s')") tau_T
+    if (energia >= 1) write(*,"('Energia: balanco global, L/cp = ',F8.2,' K (cp liquido), extracao = ',F8.3,' K/s')") &
+        delta_H/Cp_l, taxa_resfr
    
 
 
@@ -210,6 +263,17 @@ allocate(phase_field_old(1:Nx, 1:Ny, 1:Nz),phase_field_new(1:Nx, 1:Ny, 1:Nz))
 allocate( T_(1:Nx,1:Ny,1:Nz))
 allocate(xc(1:Nx, 1:Ny, 1:Nz),yc(1:Nx, 1:Ny, 1:Nz),zc(1:Nx, 1:Ny, 1:Nz),DPP(1:Nx, 1:Ny, 1:Nz),TOLD(1:Nx, 1:Ny, 1:Nz),TNEW(1:Nx, 1:Ny, 1:Nz))
 allocate(conc_soluto_new(1:Nx, 1:Ny, 1:Nz), conc_soluto_old(1:Nx, 1:Ny, 1:Nz))
+! Segundo soluto: so ocupa memoria no modo ternario (no binario fica 1x1x1, apenas
+! para que os kernels possam referencia-lo sem condicao de compilacao).
+if (ternario == 1) then
+  allocate(conc2_old(1:Nx, 1:Ny, 1:Nz), conc2_new(1:Nx, 1:Ny, 1:Nz))
+  allocate(tmp_cl(1:Nx, 1:Ny, 1:Nz), tmp_cs(1:Nx, 1:Ny, 1:Nz))
+else
+  allocate(conc2_old(1,1,1), conc2_new(1,1,1))
+  allocate(tmp_cl(1,1,1), tmp_cs(1,1,1))
+end if
+tmp_cl = 0.d0 ; tmp_cs = 0.d0
+conc2_old = 0.d0 ; conc2_new = 0.d0
 
 
 
@@ -271,6 +335,24 @@ end do
 
 ! tipo_inicial = 4: continua um run a partir de um arquivo de saida (Tecplot
 ! POINT, mesma malha), copiado para 'restart.dat' na pasta do run.
+if (ternario == 1) then
+  !$omp parallel do collapse(2) schedule(static) default(none) &
+  !$omp shared(phase_field_old,conc2_old,conc2_new,x0_2,Nx,Ny,Nz) private(i,j,k)
+  do k=1,Nz
+    do j=1,Ny
+      do i=1,Nx
+        if (phase_field_old(i,j,k) > 0.5d0) then
+          conc2_old(i,j,k) = k_ter(x0_2,2)*x0_2
+        else
+          conc2_old(i,j,k) = x0_2
+        end if
+        conc2_new(i,j,k) = x0_2
+      end do
+    end do
+  end do
+  !$omp end parallel do
+end if
+
 if (tipo_inicial == 4) call ler_restart
 
 TX = 10
@@ -288,7 +370,7 @@ subroutine ler_restart
 ! com a concentracao da ultima camada do arquivo. Isoterma uniforme (sem gradiente),
 ! entao deslocar o dominio nao muda a fisica; so a origem de z muda.
 integer :: iu_r, ios_r, ii, jj, kk, k_desl, kn
-double precision :: xr, yr, zr, phir, tr, cr
+double precision :: xr, yr, zr, phir, tr, cr, cr2
 k_desl = max(0, nint(R_semente))
 if (k_desl >= Nz) stop 'tipo_inicial = 4: deslocamento >= Nz'
 open(newunit=iu_r, file='restart.dat', status='old', action='read', iostat=ios_r)
@@ -299,18 +381,33 @@ end do
 do kk = 1, Nz
   do jj = 1, Ny
     do ii = 1, Nx
-      read(iu_r,*,iostat=ios_r) xr, yr, zr, phir, tr, cr
+      if (ternario == 1) then
+        read(iu_r,*,iostat=ios_r) xr, yr, zr, phir, tr, cr, cr2
+      else
+        read(iu_r,*,iostat=ios_r) xr, yr, zr, phir, tr, cr
+      end if
       if (ios_r /= 0) stop 'tipo_inicial = 4: restart.dat menor que a malha'
       kn = kk - k_desl
       if (kn >= 1) then
         phase_field_old(ii,jj,kn) = phir
         conc_soluto_old(ii,jj,kn) = cr
         conc_soluto_new(ii,jj,kn) = cr
+        if (ternario == 1) then
+          conc2_old(ii,jj,kn) = cr2
+          conc2_new(ii,jj,kn) = cr2
+        end if
       end if
       if (kk == Nz .and. k_desl > 0) then
+        if (topo_nominal == 1) then
+          cr = x0_1 ; cr2 = x0_2
+        end if
         phase_field_old(ii,jj,Nz-k_desl+1:Nz) = 0.d0
         conc_soluto_old(ii,jj,Nz-k_desl+1:Nz) = cr
         conc_soluto_new(ii,jj,Nz-k_desl+1:Nz) = cr
+        if (ternario == 1) then
+          conc2_old(ii,jj,Nz-k_desl+1:Nz) = cr2
+          conc2_new(ii,jj,Nz-k_desl+1:Nz) = cr2
+        end if
       end if
     end do
   end do

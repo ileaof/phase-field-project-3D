@@ -37,6 +37,64 @@ The code runs on the **CPU (multithreaded OpenMP)** and, transparently, on the
 
 ---
 
+## 🎞️ Gallery
+
+### 2D × 3D with the same parameters
+
+<p align="center">
+  <img src="docs/galeria/2d3d_Cu_45_75ms.jpg" alt="2D and 3D comparison of Al-Cu dendrites at 45, 60 and 75 ms" width="720">
+</p>
+<p align="center"><em>Al–Cu at 45, 60 and 75 ms: Cu in 2D (left), slice of the 3D run (centre) and 3D
+solid, iso-surface &phi; = 0.5 (right). Figure labels in Portuguese.</em></p>
+
+### Ternary eutectic Al–6Cu–3Si
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/galeria/eutetico_AlCuSi_anim.gif" alt="Animation of dendritic growth and the eutectic front in Al-6Cu-3Si" width="330"></td>
+    <td align="center"><img src="docs/galeria/eutetico_AlCuSi_serie.jpg" alt="Time series from 60 to 115 ms of the Al-6Cu-3Si eutectic" width="560"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><em>&alpha;-Al dendrites (red) growing into the liquid (blue) and the eutectic
+    front (yellow) rising through the mushy zone up to 115 ms; 90 × 135 µm domain, GPU.</em></td>
+  </tr>
+</table>
+
+### Flow in the liquid (2D Stokes–Brinkman)
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/galeria/escoamento_AlCu_anim.gif" alt="Animation of an Al-Cu dendrite with and without lid-driven flow" width="460"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Al–Cu: no flow (top), lid moving at 3 mm/s with streamlines (middle)
+    and the Cu difference between the two cases (bottom).</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/galeria/escoamento_AlCuNb_anim.gif" alt="Animation of the Al-3Cu-5Nb phase field with no flow, natural convection and a moving lid" width="900"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Al–3Cu–5Nb (phase field): no flow, natural convection and lid at 3 mm/s.</em></td>
+  </tr>
+</table>
+
+### Secondary dendrite arm spacing in the ingots
+
+<p align="center">
+  <img src="docs/galeria/lingote_Nb_P90_bracos_en.jpg" alt="Evolution of the dendrite arms of Al-3Cu-5Nb-0.1Fe at the 90 mm position" width="900">
+</p>
+<p align="center"><em>Al–3Cu–5Nb–0.1Fe at 90 mm from the mould: stage 1 (growth under the measured G
+and V<sub>L</sub>) and stage 2 (slice cooled until the end of t<sub>SL</sub> = 254 s), in which the arms
+coarsen without any imposed coarsening law.</em></p>
+<p align="center">
+  <img src="docs/galeria/lingote_Nb_lambda2_tSL_en.jpg" alt="Lambda 2 versus local solidification time: phase field, experiment and models" width="560">
+</p>
+<p align="center"><em>&lambda;<sub>2</sub> × t<sub>SL</sub> at the 8 ingot positions: 2D phase field
+(red circles), experiment, and the MRB models with the continuum &Gamma; and with the molecular-dynamics &Gamma;.
+Scripts in <a href="casos2D/escoamento_ter/costa/">casos2D/escoamento_ter/costa</a>.</em></p>
+
+---
+
 ## ✨ Highlights
 
 - **One code, two paths.** The GPU is detected at run time
@@ -196,6 +254,9 @@ in `docs/run6/`, Al-Cu alloy with the 2D code default values):
 | 41 | `tipo_inicial  R_semente` | `3  0` | 0 = planar front (j≤4), 1 = central spherical seed, 2 = 1/8 seed in the corner, 3 = planar front at the base growing in +z, 4 = continuation from `restart.dat` (the 2nd value is then the shift in layers, see below); for seeds, the 2nd value is the radius in cells |
 | 42 | `taxa  varreduras` | `19.84  2` | continuous cooling TP = T0 − rate·t (K/s), as in 2D; 2 phase sweeps per step, as in 2D |
 | 43 | `h_quintico  ruido_tipo` | `0  0` | h(φ): 1 = quintic, 0 = cubic (2D); noise: 0 = cell-by-cell with positive mean (2D), 1 = zero mean, 2 = smooth |
+| 44 *(optional)* | `ternario  G_z` | absent | `ternario` branch: 1 = non-dilute ternary alloy (`ternario.dat`), with gradient G_z (K/m). See [ternario/README.md](ternario/README.md) |
+| 45 *(optional)* | `energia  [tau]` | absent | `energia` branch: 1 = global energy balance (latent heat), 2 = relativistic wave with τ (s). See [energia/README.md](energia/README.md) |
+| 46 *(optional)* | `periodico  topo_nominal` | absent | ternary only: 1 = periodic boundaries in x and y; 1 = restart top with the nominal composition |
 
 The `entrada.dat` files of the run6 continuations (run6b, run6c) are in `docs/run6/`;
 only lines 5, 38 and 41 change.

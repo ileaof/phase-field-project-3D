@@ -38,6 +38,64 @@ a partir de um **único executável**, sem alterar o algoritmo numérico.
 
 ---
 
+## 🎞️ Galeria
+
+### 2D × 3D com os mesmos parâmetros
+
+<p align="center">
+  <img src="docs/galeria/2d3d_Cu_45_75ms.jpg" alt="Comparação 2D e 3D de dendritas Al-Cu a 45, 60 e 75 ms" width="720">
+</p>
+<p align="center"><em>Al–Cu a 45, 60 e 75 ms: Cu no 2D (esquerda), corte do 3D (centro) e sólido
+3D, iso-superfície &phi; = 0,5 (direita).</em></p>
+
+### Eutético ternário Al–6Cu–3Si
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/galeria/eutetico_AlCuSi_anim.gif" alt="Animação do crescimento dendrítico e da frente eutética em Al-6Cu-3Si" width="330"></td>
+    <td align="center"><img src="docs/galeria/eutetico_AlCuSi_serie.jpg" alt="Série temporal de 60 a 115 ms do eutético Al-6Cu-3Si" width="560"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><em>Dendritas de &alpha;-Al (vermelho) crescendo no líquido (azul) e a frente
+    eutética (amarelo) subindo pela região pastosa até 115 ms; domínio de 90 × 135 µm, GPU.</em></td>
+  </tr>
+</table>
+
+### Escoamento no líquido (Stokes–Brinkman 2D)
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/galeria/escoamento_AlCu_anim.gif" alt="Animação de dendrita Al-Cu com e sem escoamento induzido pela tampa" width="460"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Al–Cu: sem escoamento (acima), com tampa a 3 mm/s e linhas de corrente (meio)
+    e a diferença de Cu entre os dois casos (abaixo).</em></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/galeria/escoamento_AlCuNb_anim.gif" alt="Animação do campo de fase de Al-3Cu-5Nb sem escoamento, com convecção natural e com tampa" width="900"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Al–3Cu–5Nb (campo de fase): sem escoamento, convecção natural e tampa a 3 mm/s.</em></td>
+  </tr>
+</table>
+
+### Espaçamento dendrítico secundário nos lingotes
+
+<p align="center">
+  <img src="docs/galeria/lingote_Nb_P90_bracos.jpg" alt="Evolução dos braços dendríticos de Al-3Cu-5Nb-0,1Fe na posição de 90 mm" width="900">
+</p>
+<p align="center"><em>Al–3Cu–5Nb–0,1Fe a 90 mm do molde: etapa 1 (crescimento sob G e V<sub>L</sub>
+medidos) e etapa 2 (fatia resfriada até o fim de t<sub>SL</sub> = 254 s), em que os braços engrossam
+sem nenhuma lei de engrossamento imposta.</em></p>
+<p align="center">
+  <img src="docs/galeria/lingote_Nb_lambda2_tSL.jpg" alt="Lambda 2 em função do tempo local de solidificação: campo de fases, experimento e modelos" width="560">
+</p>
+<p align="center"><em>&lambda;<sub>2</sub> × t<sub>SL</sub> nas 8 posições do lingote: campo de fases 2D
+(círculos vermelhos), experimento e modelos MRB contínuo e com &Gamma; da dinâmica molecular.
+Scripts em <a href="casos2D/escoamento_ter/costa/">casos2D/escoamento_ter/costa</a>.</em></p>
+
+---
+
 ## ✨ Destaques
 
 - **Um código, dois caminhos.** Detecta a GPU em tempo de execução
@@ -197,6 +255,9 @@ seguintes ficam ao lado como histórico de runs anteriores, e o original fica em
 | 41 | `tipo_inicial  R_semente` | `3  0` | 0 = frente plana (j≤4), 1 = semente esférica central, 2 = 1/8 de semente no canto, 3 = frente plana na base crescendo em +z, 4 = continuação de `restart.dat` (o 2º valor é então o deslocamento em camadas, veja abaixo); nas sementes, o 2º valor é o raio em células |
 | 42 | `taxa  varreduras` | `19.84  2` | resfriamento contínuo TP = T0 − taxa·t (K/s), como no 2D; 2 varreduras da fase por passo, como no 2D |
 | 43 | `h_quintico  ruido_tipo` | `0  0` | h(φ): 1 = quíntico, 0 = cúbico (2D); ruído: 0 = célula a célula de média positiva (2D), 1 = média zero, 2 = suave |
+| 44 *(opcional)* | `ternario  G_z` | ausente | ramo `ternario`: 1 = liga ternária não diluída (`ternario.dat`), com gradiente G_z (K/m). Ver [ternario/README.md](ternario/README.md) |
+| 45 *(opcional)* | `energia  [tau]` | ausente | ramo `energia`: 1 = balanço global de energia (calor latente), 2 = onda relativística com τ (s). Ver [energia/README.md](energia/README.md) |
+| 46 *(opcional)* | `periodico  topo_nominal` | ausente | só no ternário: 1 = contorno periódico em x e y; 1 = topo do restart com a composição nominal |
 
 Os `entrada.dat` das continuações do run6 (run6b, run6c) estão em `docs/run6/`; deles
 só mudam as linhas 5, 38 e 41.

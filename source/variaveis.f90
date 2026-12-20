@@ -61,7 +61,109 @@ logical :: use_gpu = .false.
 ! cada TR_RUIDO passos (ver ruido_suave). Testado no 2D (casos N/O).
 integer, parameter :: LR_RUIDO = 6, TR_RUIDO = 20
 
+! ---------------------------------------------------------------------------
+! Ligas ternarias nao diluidas (entrada.dat linha 44: ternario = 1; dados em
+! ternario.dat). Solvente Al; soluto 1 = conc_soluto_* (Cu), soluto 2 = conc2_* (Nb).
+! Termodinamica de ligas tecnicas (Eiken, Boettger e Steinbach, PRE 73 (2006) 066122):
+!   forca motriz  dS_v*[T_L(cl_1,cl_2) - T],
+!   particao KKS  c_i = cl_i*[1 + (k_i(cl_i)-1) h],  cs_i = k_i(cl_i)*cl_i,
+! com T_L e k_i em tabelas lineares por partes (CALPHAD, fracao molar), validas
+! fora do limite diluido. Com ternario = 0 nada disto e usado (binario do main).
+! ---------------------------------------------------------------------------
+integer :: ternario = 0
+! G_z: gradiente termico congelado (K/m) no modo ternario, T(z) = TP + G_z*z.
+double precision :: G_z = 0.d0
+! Equacao da energia por balanco global (linha opcional 45 do entrada.dat):
+! energia = 1 -> T uniforme no dominio, cp dT/dt = -cp*taxa + L d<h>/dt
+! (extracao de calor rho*cp*taxa; calor latente delta_H liberado pela solidificacao).
+integer :: energia = 0
+double precision :: hm_ant = 0.d0
+! energia = 2: equacao de onda (relativistica, fonte sem tau*dS/dt) no balanco global,
+! tau_T Tddot + Tdot = -taxa + (L/cp) d<h>/dt ; dTdt_en = Tdot (variavel auxiliar).
+double precision :: tau_T = 0.d0, dTdt_en = 0.d0
+! Linha opcional 46 (ternario): periodico = 1 -> contorno periodico em x e y (fase e
+! solutos, periodo n-4 nos dois campos); topo_nominal = 1 -> no restart com deslocamento,
+! as camadas novas do topo recebem a composicao nominal (x0_1, x0_2) em vez da ultima camada.
+integer :: periodico = 0, topo_nominal = 0
+! Linha opcional 47: fator_fase -> a fase avanca M0*DELTA_T*fator_fase por varredura e o ruido
+! escala com sqrt(fator_fase). "1 varredura com fator 2" equivale a "2 varreduras com fator 1"
+! (mesma mobilidade efetiva e mesma variancia do ruido por passo), pela metade do custo.
+double precision :: fator_fase = 1.d0
+integer, parameter :: NTAB = 32
+integer :: nT1 = 0, nT2 = 0, nk1 = 0, nk2 = 0
+double precision :: xT1(NTAB), yT1(NTAB), xT2(NTAB), yT2(NTAB)
+double precision :: xk1(NTAB), yk1(NTAB), xk2(NTAB), yk2(NTAB)
+double precision :: Tshift = 0.d0
+!$omp declare target(nT1,nT2,nk1,nk2,xT1,yT1,xT2,yT2,xk1,yk1,xk2,yk2,Tshift)
+double precision :: x0_1, x0_2, Dliq_1, Dliq_2, Dsol_1, Dsol_2, dS_v
+double precision, allocatable :: conc2_old(:,:,:), conc2_new(:,:,:)
+! tmp_cl, tmp_cs: particao KKS (cl, cs) por celula do soluto em difusao (rascunho).
+double precision, allocatable :: tmp_cl(:,:,:), tmp_cs(:,:,:)
+double precision :: C2P, CL2P, TLP
+!$omp declare target(interp_tab)
+!$omp declare target(k_ter)
+!$omp declare target(cl_ter)
+!$omp declare target(T_liq)
+
 contains
+
+! Interpolacao linear numa tabela crescente xt(1:n); fora do intervalo usa o extremo.
+pure function interp_tab(x, n, xt, yt) result(y)
+implicit none
+double precision, intent(in) :: x, xt(NTAB), yt(NTAB)
+integer, intent(in) :: n
+double precision :: y
+integer :: m
+if (n < 2 .or. x <= xt(1)) then
+  y = yt(1)
+  return
+end if
+if (x >= xt(n)) then
+  y = yt(n)
+  return
+end if
+do m = 2, n
+  if (x <= xt(m)) exit
+end do
+y = yt(m-1) + (yt(m)-yt(m-1))*(x-xt(m-1))/(xt(m)-xt(m-1))
+end function interp_tab
+
+! Coeficiente de particao do soluto comp (1 = Cu, 2 = Nb) na composicao do liquido x.
+pure function k_ter(x, comp) result(kk)
+implicit none
+double precision, intent(in) :: x
+integer, intent(in) :: comp
+double precision :: kk
+if (comp == 1) then
+  kk = interp_tab(x, nk1, xk1, yk1)
+else
+  kk = interp_tab(x, nk2, xk2, yk2)
+end if
+end function k_ter
+
+! Composicao do liquido (KKS) a partir da media c e de h(phi), com k = k(cl):
+! c = cl*[1 + (k(cl)-1) h], resolvido por ponto fixo (k varia pouco com cl).
+pure function cl_ter(c, hh, comp) result(cl)
+implicit none
+double precision, intent(in) :: c, hh
+integer, intent(in) :: comp
+double precision :: cl, kk
+integer :: m
+kk = k_ter(c, comp)
+do m = 1, 2
+  cl = c/(1.d0 + (kk-1.d0)*hh)
+  kk = k_ter(cl, comp)
+end do
+cl = c/(1.d0 + (kk-1.d0)*hh)
+end function cl_ter
+
+! Superficie liquidus: duas secoes CALPHAD somadas (extrapolacao multi-binaria).
+pure function T_liq(x1, x2) result(T)
+implicit none
+double precision, intent(in) :: x1, x2
+double precision :: T
+T = interp_tab(x1, nT1, xT1, yT1) + interp_tab(x2, nT2, xT2, yT2) - Tshift
+end function T_liq
 
 ! Stateless, deterministic per-cell noise generator replacing "call random(ran)".
 ! No shared/mutable state -> race-free under OpenMP, and bit-reproducible regardless

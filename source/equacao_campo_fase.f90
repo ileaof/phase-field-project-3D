@@ -66,6 +66,7 @@ if (use_gpu) then
   !$omp private(phix_B,phiy_B,phiz_B,Q_B,S4_B,eps_B,eyz_B,ezx_B) &
   !$omp private(AA,Cross_xy,Cross_yz,Cross_zx) &
   !$omp private(g_linha,h_linha,CPP,h,CLP,CSP,GG) &
+  !$omp private(C2P,CL2P,TLP) &
   !$omp private(ran,ruidos)
   Do K=3, Nz-2
   Do J=3, Ny-2
@@ -83,6 +84,17 @@ if (use_gpu) then
   ! are O(N^2) -- negligible next to the O(N^3) stencil.
   ! -------------------------------------------------------------------------
   !$omp target
+  if (periodico == 1) then
+  ! periodico em x e y: interior 3..n-2 (periodo n-4), duas camadas fantasma de cada lado
+  Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,ny-3,1:NZ)
+  Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,ny-2,1:NZ)
+  Phase_Field_new(1:NX,ny-1,1:NZ)  = Phase_Field_new(1:NX,3,1:NZ)
+  Phase_Field_new(1:NX,ny,1:NZ)    = Phase_Field_new(1:NX,4,1:NZ)
+  Phase_Field_new(1,1:NY,1:NZ)     = Phase_Field_new(nx-3,1:NY,1:NZ)
+  Phase_Field_new(2,1:NY,1:NZ)     = Phase_Field_new(nx-2,1:NY,1:NZ)
+  Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(3,1:NY,1:NZ)
+  Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(4,1:NY,1:NZ)
+  else
   Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,2,1:NZ)
   Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,3,1:NZ)
   Phase_Field_new(1:NX,ny,1:NZ)    = Phase_Field_new(1:NX,ny-1,1:NZ)
@@ -91,6 +103,7 @@ if (use_gpu) then
   Phase_Field_new(2,1:NY,1:NZ)     = Phase_Field_new(3,1:NY,1:NZ)
   Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(nx-1,1:NY,1:NZ)
   Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(nx-2,1:NY,1:NZ)
+  end if
   Phase_Field_new(1:NX,1:NY,1)     = Phase_Field_new(1:NX,1:NY,2)
   Phase_Field_new(1:NX,1:NY,2)     = Phase_Field_new(1:NX,1:NY,3)
   Phase_Field_new(1:NX,1:NY,nz)    = Phase_Field_new(1:NX,1:NY,nz-1)
@@ -120,8 +133,9 @@ else
 !$omp parallel default(none) &
 !$omp shared(phase_field_old,phase_field_new,conc_soluto_old,DPP) &
 !$omp shared(nx,ny,nz,dx,dy,dz,E0,DELTA_EPSLON,DELTA_T,M0,w0,Tm,Me,Vm,R,Ke,AAA,TP,it) &
-!$omp shared(h_quintico,ruido_tipo) &
+!$omp shared(h_quintico,ruido_tipo,fator_fase) &
 !$omp shared(Cs_eq,Cl_eq) &
+!$omp shared(ternario,conc2_old,dS_v,G_z) &
 !$omp private(i,j,k) &
 !$omp private(PP,PN,PS,PE,PW,PT,PB) &
 !$omp private(PNE,PSE,PNW,PSW,PNT,PNB,PST,PSB,PET,PEB,PWT,PWB) &
@@ -134,6 +148,7 @@ else
 !$omp private(phix_B,phiy_B,phiz_B,Q_B,S4_B,eps_B,eyz_B,ezx_B) &
 !$omp private(AA,Cross_xy,Cross_yz,Cross_zx) &
 !$omp private(g_linha,h_linha,CPP,h,CLP,CSP,GG) &
+!$omp private(C2P,CL2P,TLP) &
 !$omp private(ran,ruidos)
 !$omp do collapse(2) schedule(static)
 Do K=3, Nz-2
@@ -148,6 +163,16 @@ end do
 !$omp end parallel
 
 !=========  Decora��o do Contorno Inclu�do no C�lculo ==============================
+  if (periodico == 1) then
+     Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,ny-3,1:NZ)
+     Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,ny-2,1:NZ)
+     Phase_Field_new(1:NX,ny-1,1:NZ)  = Phase_Field_new(1:NX,3,1:NZ)
+     Phase_Field_new(1:NX,ny,1:NZ)    = Phase_Field_new(1:NX,4,1:NZ)
+     Phase_Field_new(1,1:NY,1:NZ)     = Phase_Field_new(nx-3,1:NY,1:NZ)
+     Phase_Field_new(2,1:NY,1:NZ)     = Phase_Field_new(nx-2,1:NY,1:NZ)
+     Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(3,1:NY,1:NZ)
+     Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(4,1:NY,1:NZ)
+  else
 	 Phase_Field_new(1:NX,1,1:NZ)     = Phase_Field_new(1:NX,2,1:NZ)
 	 Phase_Field_new(1:NX,2,1:NZ)     = Phase_Field_new(1:NX,3,1:NZ)
 
@@ -159,6 +184,7 @@ end do
 
      Phase_Field_new(nx,1:NY,1:NZ)    = Phase_Field_new(nx-1,1:NY,1:NZ)
      Phase_Field_new(nx-1,1:NY,1:NZ)  = Phase_Field_new(nx-2,1:NY,1:NZ)
+  end if
 
      Phase_Field_new(1:NX,1:NY,1)     = Phase_Field_new(1:NX,1:NY,2)
      Phase_Field_new(1:NX,1:NY,2)     = Phase_Field_new(1:NX,1:NY,3)
