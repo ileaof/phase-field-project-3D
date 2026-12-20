@@ -81,13 +81,13 @@ solid, iso-surface &phi; = 0.5 (right). Figure labels in Portuguese.</em></p>
 ### Secondary dendrite arm spacing in the ingots
 
 <p align="center">
-  <img src="docs/galeria/lingote_Nb_P90_bracos.jpg" alt="Evolution of the dendrite arms of Al-3Cu-5Nb-0.1Fe at the 90 mm position" width="900">
+  <img src="docs/galeria/lingote_Nb_P90_bracos_en.jpg" alt="Evolution of the dendrite arms of Al-3Cu-5Nb-0.1Fe at the 90 mm position" width="900">
 </p>
 <p align="center"><em>Al–3Cu–5Nb–0.1Fe at 90 mm from the mould: stage 1 (growth under the measured G
 and V<sub>L</sub>) and stage 2 (slice cooled until the end of t<sub>SL</sub> = 254 s), in which the arms
 coarsen without any imposed coarsening law.</em></p>
 <p align="center">
-  <img src="docs/galeria/lingote_Nb_lambda2_tSL.jpg" alt="Lambda 2 versus local solidification time: phase field, experiment and models" width="560">
+  <img src="docs/galeria/lingote_Nb_lambda2_tSL_en.jpg" alt="Lambda 2 versus local solidification time: phase field, experiment and models" width="560">
 </p>
 <p align="center"><em>&lambda;<sub>2</sub> × t<sub>SL</sub> at the 8 ingot positions: 2D phase field
 (red circles), experiment, and the MRB models with the continuum &Gamma; and with the molecular-dynamics &Gamma;.
